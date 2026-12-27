@@ -1,0 +1,29 @@
+{
+  "queries_executed": [
+    {
+      "question": "What is the lost ARR and churn rate by country?",
+      "title": "Lost Annual Recurring Revenue (EUR) & Churn by European Market",
+      "rows_returned": 5,
+      "chart": "01_market_lost_arr.svg"
+    },
+    {
+      "question": "Which contract types and plan tiers have the highest churn?",
+      "title": "Churn Rate (%) & Lost ARR by Plan and Contract Type",
+      "rows_returned": 6,
+      "chart": "02_contract_churn.svg"
+    },
+    {
+      "question": "How do support tickets affect customer churn?",
+      "title": "Customer Churn Rate by Support Ticket Volume",
+      "rows_returned": 4,
+      "chart": "03_support_tickets.svg"
+    },
+    {
+      "question": "Show the top 10 highest value at-risk active accounts in Ireland",
+      "title": "Top 10 High-Value At-Risk Active Accounts (Ireland)",
+      "rows_returned": 10,
+      "chart": null
+    }
+  ],
+  "sql_injection_guardrail_verified": true
+}

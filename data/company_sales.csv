@@ -1,0 +1,3001 @@
+customer_id,country,plan_tier,contract_type,tenure_months,monthly_fee_eur,weekly_logins,login_change_30d_pct,support_tickets_90d,payment_failures_12m,nps_score,onboarding_completed,churned
+EU-00001,Germany,Starter,Annual,21,58.65,8,-27.9,3,0,3,1,1
+EU-00002,Germany,Growth,Annual,38,126.65,13,-13.9,1,0,7,1,0
+EU-00003,United Kingdom,Starter,Monthly,7,49.0,5,14.2,3,1,5,1,1
+EU-00004,Netherlands,Starter,Monthly,11,49.0,3,-13.0,2,0,4,1,0
+EU-00005,Germany,Growth,Annual,31,143.65,12,20.0,2,0,6,1,0
+EU-00006,Netherlands,Growth,Annual,25,126.65,13,-14.7,2,0,6,1,0
+EU-00007,United Kingdom,Starter,Monthly,1,49.0,5,7.2,1,2,5,1,1
+EU-00008,United Kingdom,Starter,Annual,5,41.65,9,-20.6,4,0,4,1,0
+EU-00009,Ireland,Growth,Monthly,24,149.0,11,-29.9,1,0,6,0,0
+EU-00010,Germany,Starter,Monthly,12,49.0,0,3.5,1,0,6,1,0
+EU-00011,Ireland,Growth,Monthly,8,169.0,16,23.5,2,0,10,1,0
+EU-00012,United Kingdom,Enterprise,Annual,19,424.15,33,-16.7,6,0,4,1,0
+EU-00013,Ireland,Growth,Monthly,2,269.0,27,-9.0,0,0,4,1,0
+EU-00014,Luxembourg,Growth,Monthly,23,149.0,20,-61.4,3,1,7,1,1
+EU-00015,Ireland,Enterprise,Annual,34,424.15,43,-8.3,1,0,6,1,0
+EU-00016,United Kingdom,Enterprise,Annual,16,526.15,21,4.8,0,1,5,1,0
+EU-00017,Netherlands,Enterprise,Annual,11,424.15,7,-45.1,1,0,10,1,0
+EU-00018,Netherlands,Starter,Annual,17,41.65,10,-14.5,0,0,6,1,0
+EU-00019,Ireland,Growth,Annual,24,126.65,16,-24.2,0,0,10,1,0
+EU-00020,United Kingdom,Starter,Monthly,2,49.0,9,9.4,0,1,8,0,0
+EU-00021,Germany,Growth,Annual,17,126.65,25,-75.9,2,0,2,1,0
+EU-00022,United Kingdom,Starter,Monthly,3,49.0,13,12.3,1,0,10,1,0
+EU-00023,Netherlands,Growth,Monthly,2,169.0,14,28.8,0,0,8,0,0
+EU-00024,Luxembourg,Growth,Annual,12,169.15,16,-38.1,0,0,5,1,0
+EU-00025,United Kingdom,Growth,Annual,45,169.15,12,12.5,0,0,7,1,0
+EU-00026,Netherlands,Starter,Annual,23,58.65,8,-8.3,0,2,4,1,0
+EU-00027,Netherlands,Enterprise,Annual,20,424.15,38,19.6,0,1,6,1,0
+EU-00028,Netherlands,Starter,Monthly,2,99.0,5,8.3,2,3,6,1,1
+EU-00029,Ireland,Enterprise,Annual,30,441.15,34,-23.7,0,1,8,0,0
+EU-00030,Ireland,Starter,Monthly,2,69.0,0,-23.0,5,0,7,1,1
+EU-00031,Ireland,Growth,Monthly,16,149.0,6,7.0,1,1,2,1,1
+EU-00032,Ireland,Enterprise,Annual,17,466.65,32,33.0,1,0,5,0,0
+EU-00033,Netherlands,Starter,Monthly,9,49.0,13,-27.7,2,0,2,1,1
+EU-00034,Ireland,Starter,Monthly,3,49.0,7,-12.0,2,0,3,1,1
+EU-00035,Netherlands,Growth,Annual,19,228.65,10,8.0,2,0,8,1,0
+EU-00036,United Kingdom,Starter,Monthly,6,69.0,3,34.2,0,0,4,1,0
+EU-00037,Luxembourg,Growth,Monthly,1,169.0,16,-6.4,1,0,5,1,0
+EU-00038,Netherlands,Growth,Annual,41,126.65,25,-0.3,2,0,5,1,0
+EU-00039,United Kingdom,Growth,Annual,12,126.65,10,2.9,3,0,6,1,0
+EU-00040,United Kingdom,Growth,Annual,16,126.65,9,-38.8,2,0,6,1,0
+EU-00041,United Kingdom,Starter,Monthly,13,169.0,3,-5.9,1,0,3,1,0
+EU-00042,Germany,Enterprise,Annual,16,526.15,36,51.9,2,2,3,1,0
+EU-00043,Germany,Starter,Monthly,6,49.0,12,2.8,3,0,4,0,0
+EU-00044,Ireland,Starter,Monthly,10,49.0,10,-26.6,2,0,8,0,1
+EU-00045,Netherlands,Growth,Monthly,6,149.0,9,-71.6,2,0,5,1,0
+EU-00046,Ireland,Starter,Monthly,10,69.0,8,13.2,3,2,9,1,1
+EU-00047,Ireland,Starter,Monthly,10,49.0,7,-51.4,2,1,2,1,0
+EU-00048,Netherlands,Growth,Annual,12,143.65,21,5.8,2,1,5,1,0
+EU-00049,Luxembourg,Growth,Annual,15,169.15,21,38.0,3,0,1,1,0
+EU-00050,United Kingdom,Starter,Monthly,19,49.0,5,-5.6,0,0,5,1,0
+EU-00051,United Kingdom,Starter,Monthly,8,99.0,4,-47.8,3,0,1,1,1
+EU-00052,United Kingdom,Starter,Annual,9,41.65,9,11.4,0,2,7,1,1
+EU-00053,Ireland,Growth,Monthly,3,169.0,16,22.1,1,1,4,1,0
+EU-00054,United Kingdom,Growth,Annual,11,126.65,20,8.4,1,0,7,1,0
+EU-00055,Ireland,Starter,Monthly,28,69.0,9,33.8,0,0,4,1,0
+EU-00056,Luxembourg,Starter,Monthly,17,169.0,9,-2.8,2,0,3,1,0
+EU-00057,Germany,Starter,Monthly,18,49.0,5,-34.3,2,0,5,0,1
+EU-00058,Netherlands,Starter,Annual,14,41.65,10,-15.3,1,2,5,1,0
+EU-00059,Luxembourg,Starter,Monthly,9,69.0,8,30.0,3,2,3,1,1
+EU-00060,Ireland,Growth,Monthly,9,269.0,15,-0.3,1,0,5,1,0
+EU-00061,United Kingdom,Starter,Monthly,8,49.0,10,-58.2,2,0,6,1,1
+EU-00062,Ireland,Growth,Monthly,10,149.0,20,-2.2,1,0,6,1,0
+EU-00063,Luxembourg,Enterprise,Annual,9,526.15,42,-16.1,0,1,5,1,0
+EU-00064,United Kingdom,Starter,Annual,11,58.65,3,6.9,2,2,10,0,1
+EU-00065,United Kingdom,Growth,Monthly,13,149.0,22,28.4,2,0,2,1,0
+EU-00066,Germany,Growth,Monthly,7,149.0,14,-1.9,0,2,9,0,1
+EU-00067,Netherlands,Starter,Monthly,16,49.0,12,9.7,1,0,7,0,0
+EU-00068,Germany,Starter,Monthly,2,169.0,14,-17.6,3,2,3,1,1
+EU-00069,Luxembourg,Starter,Monthly,9,49.0,8,2.2,3,0,2,1,0
+EU-00070,United Kingdom,Starter,Monthly,14,99.0,10,-12.5,1,2,10,1,0
+EU-00071,Netherlands,Growth,Monthly,16,199.0,11,-15.6,1,0,7,1,0
+EU-00072,Ireland,Starter,Monthly,1,99.0,5,-2.5,1,0,7,0,1
+EU-00073,Netherlands,Growth,Annual,20,143.65,23,29.3,2,0,5,1,0
+EU-00074,Luxembourg,Enterprise,Annual,29,424.15,19,-28.1,7,0,6,1,0
+EU-00075,United Kingdom,Growth,Monthly,5,149.0,11,-5.7,3,1,3,1,0
+EU-00076,Ireland,Starter,Monthly,5,69.0,9,-8.2,2,0,3,1,1
+EU-00077,United Kingdom,Growth,Monthly,10,169.0,24,40.2,3,0,6,1,0
+EU-00078,Germany,Growth,Annual,31,126.65,14,-36.3,1,1,8,1,0
+EU-00079,Ireland,Starter,Monthly,7,49.0,7,45.6,0,0,2,1,0
+EU-00080,Germany,Starter,Monthly,9,69.0,8,-3.9,1,0,5,1,1
+EU-00081,Ireland,Starter,Monthly,10,99.0,10,-19.7,1,1,9,0,1
+EU-00082,United Kingdom,Growth,Monthly,3,169.0,32,46.4,0,0,4,1,0
+EU-00083,United Kingdom,Growth,Annual,21,143.65,18,-41.0,2,0,3,0,0
+EU-00084,Ireland,Enterprise,Annual,17,424.15,50,50.9,0,0,10,1,0
+EU-00085,United Kingdom,Starter,Monthly,4,99.0,5,59.9,1,0,6,0,1
+EU-00086,Ireland,Starter,Monthly,22,49.0,13,7.5,1,0,8,0,0
+EU-00087,Germany,Starter,Annual,21,41.65,6,-3.3,1,0,9,1,0
+EU-00088,United Kingdom,Starter,Monthly,1,169.0,3,23.1,2,0,4,1,1
+EU-00089,Ireland,Starter,Monthly,15,49.0,8,-7.2,4,2,4,0,1
+EU-00090,Ireland,Starter,Monthly,7,69.0,0,-60.4,1,1,3,0,1
+EU-00091,Netherlands,Starter,Monthly,1,99.0,12,-48.1,1,0,6,1,1
+EU-00092,Germany,Growth,Annual,10,228.65,0,-13.7,0,1,5,1,0
+EU-00093,Germany,Starter,Monthly,20,49.0,6,-4.6,1,0,7,1,1
+EU-00094,Ireland,Starter,Monthly,10,169.0,16,9.1,3,0,6,1,0
+EU-00095,Luxembourg,Starter,Monthly,8,49.0,11,-40.2,0,0,10,1,0
+EU-00096,Luxembourg,Growth,Monthly,17,149.0,21,-14.6,2,1,7,1,0
+EU-00097,Germany,Enterprise,Monthly,13,549.0,31,37.3,2,0,2,1,0
+EU-00098,Ireland,Growth,Monthly,24,269.0,19,-56.4,2,2,3,1,1
+EU-00099,Ireland,Starter,Monthly,10,69.0,8,10.4,4,0,9,1,0
+EU-00100,United Kingdom,Growth,Annual,41,126.65,9,19.1,1,0,6,1,0
+EU-00101,United Kingdom,Growth,Monthly,19,149.0,18,-42.9,1,0,10,1,0
+EU-00102,United Kingdom,Starter,Annual,15,58.65,8,60.4,2,0,4,1,0
+EU-00103,Germany,Growth,Annual,7,126.65,16,27.5,3,0,2,1,0
+EU-00104,United Kingdom,Growth,Annual,30,143.65,21,-42.4,0,0,5,1,0
+EU-00105,Germany,Starter,Monthly,2,99.0,4,-19.9,1,0,6,1,1
+EU-00106,Germany,Starter,Monthly,13,49.0,1,-51.1,4,3,1,0,1
+EU-00107,Germany,Starter,Monthly,1,49.0,11,4.7,2,0,7,0,0
+EU-00108,Germany,Enterprise,Annual,18,424.15,25,-53.9,1,0,3,1,0
+EU-00109,United Kingdom,Growth,Annual,30,126.65,15,-15.0,0,0,4,1,0
+EU-00110,Luxembourg,Starter,Monthly,8,49.0,10,-4.4,1,0,8,0,1
+EU-00111,Ireland,Growth,Annual,18,126.65,0,22.4,0,0,4,0,0
+EU-00112,Netherlands,Enterprise,Annual,23,424.15,15,-5.5,0,0,4,1,0
+EU-00113,United Kingdom,Growth,Annual,23,169.15,15,-1.8,2,1,6,1,0
+EU-00114,Netherlands,Growth,Monthly,19,199.0,26,6.5,2,0,5,1,0
+EU-00115,Germany,Starter,Annual,7,41.65,0,14.2,1,0,8,1,0
+EU-00116,Luxembourg,Starter,Monthly,7,69.0,10,-53.3,4,0,7,1,1
+EU-00117,Germany,Starter,Annual,6,41.65,10,-10.4,2,1,5,1,0
+EU-00118,Netherlands,Growth,Monthly,5,149.0,15,20.4,0,0,6,0,0
+EU-00119,Germany,Starter,Monthly,39,99.0,9,-35.6,3,0,4,1,1
+EU-00120,Germany,Growth,Monthly,8,169.0,16,-20.3,1,0,8,1,1
+EU-00121,Luxembourg,Starter,Monthly,5,99.0,9,-6.5,3,0,2,1,0
+EU-00122,United Kingdom,Starter,Monthly,2,99.0,6,-20.2,2,0,4,1,1
+EU-00123,United Kingdom,Growth,Annual,10,143.65,8,-25.8,1,0,6,1,0
+EU-00124,United Kingdom,Growth,Monthly,5,199.0,7,43.8,3,0,8,1,0
+EU-00125,United Kingdom,Enterprise,Annual,36,424.15,31,24.4,0,0,7,1,0
+EU-00126,Ireland,Growth,Monthly,5,269.0,18,-12.5,2,2,5,1,0
+EU-00127,Luxembourg,Starter,Monthly,10,49.0,11,22.1,4,0,3,1,0
+EU-00128,Luxembourg,Enterprise,Annual,20,466.65,32,12.2,2,0,4,1,0
+EU-00129,Ireland,Enterprise,Annual,20,424.15,23,14.5,0,0,6,1,0
+EU-00130,Netherlands,Starter,Annual,7,41.65,4,35.6,2,0,7,1,0
+EU-00131,Ireland,Growth,Annual,9,143.65,20,46.6,1,0,9,1,0
+EU-00132,United Kingdom,Growth,Annual,6,169.15,22,-25.9,1,0,5,1,0
+EU-00133,Ireland,Growth,Annual,28,126.65,20,-36.5,0,1,6,0,0
+EU-00134,Netherlands,Starter,Annual,1,58.65,12,-12.9,1,0,2,1,0
+EU-00135,United Kingdom,Enterprise,Annual,30,424.15,23,-28.2,1,1,6,0,0
+EU-00136,Netherlands,Enterprise,Annual,3,441.15,6,-25.1,1,0,6,1,0
+EU-00137,Germany,Growth,Annual,8,126.65,12,0.6,1,0,5,1,0
+EU-00138,Ireland,Starter,Monthly,6,49.0,15,-41.5,1,0,9,1,0
+EU-00139,Germany,Starter,Monthly,6,69.0,6,-26.6,0,1,8,1,0
+EU-00140,Germany,Starter,Annual,14,58.65,7,-22.6,1,0,8,1,0
+EU-00141,Germany,Starter,Monthly,14,169.0,9,-4.8,0,0,8,1,0
+EU-00142,United Kingdom,Growth,Annual,27,126.65,17,-17.4,1,0,5,1,0
+EU-00143,Netherlands,Starter,Monthly,17,49.0,16,-25.4,2,0,6,1,1
+EU-00144,United Kingdom,Starter,Monthly,9,69.0,7,-54.7,3,0,6,1,1
+EU-00145,Netherlands,Starter,Annual,16,41.65,1,-11.3,0,0,4,1,0
+EU-00146,United Kingdom,Starter,Monthly,2,49.0,12,17.8,2,1,6,0,0
+EU-00147,United Kingdom,Growth,Annual,11,126.65,26,3.2,0,0,8,1,0
+EU-00148,Netherlands,Enterprise,Monthly,11,499.0,38,1.6,1,1,6,0,0
+EU-00149,United Kingdom,Growth,Monthly,8,149.0,30,-18.7,2,2,5,0,0
+EU-00150,Ireland,Growth,Monthly,21,199.0,13,71.7,2,0,7,1,0
+EU-00151,United Kingdom,Growth,Monthly,10,269.0,18,-26.7,2,0,8,1,0
+EU-00152,Ireland,Starter,Annual,13,143.65,4,-12.4,0,1,7,1,0
+EU-00153,Ireland,Growth,Monthly,1,169.0,15,-17.1,1,0,4,1,1
+EU-00154,United Kingdom,Starter,Monthly,7,69.0,6,-9.0,3,2,6,1,1
+EU-00155,Netherlands,Enterprise,Annual,11,424.15,28,-6.7,4,1,2,1,0
+EU-00156,Ireland,Enterprise,Annual,9,424.15,46,-29.9,0,1,6,1,0
+EU-00157,Luxembourg,Growth,Annual,26,126.65,5,-24.8,0,0,5,1,0
+EU-00158,United Kingdom,Starter,Monthly,10,49.0,11,-70.6,0,0,6,1,1
+EU-00159,Ireland,Growth,Monthly,12,199.0,20,21.4,2,0,4,1,0
+EU-00160,United Kingdom,Growth,Monthly,11,149.0,31,23.2,0,0,9,1,0
+EU-00161,Germany,Starter,Annual,14,84.15,7,-28.9,1,0,5,1,0
+EU-00162,Luxembourg,Starter,Annual,41,41.65,10,6.3,1,0,6,1,0
+EU-00163,United Kingdom,Starter,Monthly,1,49.0,9,24.0,1,0,6,1,0
+EU-00164,Luxembourg,Starter,Annual,43,41.65,1,-9.3,2,0,9,1,0
+EU-00165,Germany,Growth,Annual,3,169.15,18,29.9,4,0,7,1,0
+EU-00166,Ireland,Enterprise,Monthly,7,499.0,23,-72.3,0,0,7,1,0
+EU-00167,Germany,Growth,Monthly,5,169.0,20,27.4,2,0,6,1,0
+EU-00168,Ireland,Starter,Monthly,5,69.0,10,-23.5,3,0,4,0,1
+EU-00169,Ireland,Growth,Monthly,19,169.0,10,-21.7,3,0,4,1,1
+EU-00170,United Kingdom,Enterprise,Annual,6,424.15,16,-1.1,2,0,4,1,0
+EU-00171,Luxembourg,Enterprise,Annual,30,441.15,58,-14.5,3,0,6,0,0
+EU-00172,Netherlands,Starter,Monthly,1,49.0,4,-8.3,1,0,5,1,1
+EU-00173,Netherlands,Enterprise,Monthly,13,549.0,28,-60.9,2,2,4,1,1
+EU-00174,Ireland,Growth,Monthly,23,149.0,17,-4.1,1,0,5,1,0
+EU-00175,Netherlands,Enterprise,Annual,27,441.15,39,9.6,3,0,4,1,0
+EU-00176,Netherlands,Enterprise,Monthly,8,519.0,34,-51.9,2,2,5,1,1
+EU-00177,Ireland,Starter,Monthly,5,49.0,11,2.9,2,0,4,1,0
+EU-00178,Luxembourg,Enterprise,Annual,30,441.15,22,-12.7,1,0,3,0,0
+EU-00179,United Kingdom,Growth,Monthly,16,149.0,26,6.1,2,2,4,1,0
+EU-00180,United Kingdom,Starter,Monthly,24,49.0,8,6.7,1,0,9,1,0
+EU-00181,Germany,Growth,Annual,21,126.65,18,13.5,5,2,4,1,1
+EU-00182,United Kingdom,Growth,Monthly,20,149.0,9,-9.5,0,0,3,1,0
+EU-00183,United Kingdom,Starter,Monthly,17,49.0,15,-23.2,2,0,5,1,1
+EU-00184,Netherlands,Starter,Monthly,8,169.0,13,29.8,0,0,8,1,0
+EU-00185,United Kingdom,Growth,Annual,18,126.65,12,4.2,2,0,8,1,0
+EU-00186,Luxembourg,Starter,Monthly,12,49.0,6,-13.7,2,0,5,1,1
+EU-00187,Netherlands,Starter,Monthly,7,49.0,14,10.2,0,1,9,1,0
+EU-00188,Germany,Starter,Monthly,7,49.0,1,-39.8,0,1,6,0,1
+EU-00189,Netherlands,Growth,Annual,32,169.15,21,29.2,4,1,4,1,0
+EU-00190,United Kingdom,Growth,Monthly,10,149.0,8,0.9,1,0,5,1,0
+EU-00191,United Kingdom,Growth,Monthly,2,169.0,12,-4.7,2,3,8,1,1
+EU-00192,Ireland,Starter,Monthly,18,69.0,8,17.0,0,0,3,1,0
+EU-00193,United Kingdom,Enterprise,Annual,32,441.15,8,-18.9,1,1,2,1,0
+EU-00194,United Kingdom,Growth,Annual,18,143.65,33,11.6,2,0,4,1,0
+EU-00195,Ireland,Growth,Monthly,5,149.0,25,-7.0,3,0,6,1,0
+EU-00196,Ireland,Starter,Monthly,3,49.0,9,44.3,1,0,5,1,0
+EU-00197,United Kingdom,Growth,Monthly,1,149.0,21,19.6,1,2,4,1,1
+EU-00198,Luxembourg,Growth,Annual,11,228.65,22,-31.9,1,2,7,0,0
+EU-00199,Netherlands,Enterprise,Monthly,4,619.0,21,-21.4,2,0,8,1,0
+EU-00200,Luxembourg,Starter,Monthly,3,69.0,11,-25.9,2,0,9,0,0
+EU-00201,United Kingdom,Starter,Monthly,9,49.0,4,-19.0,0,0,7,1,0
+EU-00202,Luxembourg,Enterprise,Monthly,9,549.0,24,-26.9,0,0,5,0,1
+EU-00203,Netherlands,Starter,Monthly,5,49.0,12,-19.0,1,2,6,1,1
+EU-00204,Germany,Growth,Annual,24,143.65,26,47.3,1,0,6,1,0
+EU-00205,Germany,Starter,Monthly,2,69.0,6,20.4,0,1,5,1,0
+EU-00206,Ireland,Growth,Annual,39,126.65,14,-7.7,2,0,8,1,0
+EU-00207,United Kingdom,Starter,Annual,10,41.65,9,1.2,2,1,4,1,0
+EU-00208,Luxembourg,Growth,Annual,34,126.65,15,-20.4,4,0,3,1,0
+EU-00209,Ireland,Growth,Annual,15,143.65,26,2.2,2,1,10,1,0
+EU-00210,Ireland,Growth,Monthly,21,149.0,29,-47.3,2,0,5,1,1
+EU-00211,Netherlands,Growth,Annual,14,126.65,23,6.6,5,0,4,1,0
+EU-00212,Luxembourg,Starter,Annual,18,58.65,4,6.0,0,2,7,1,0
+EU-00213,Netherlands,Starter,Monthly,5,49.0,7,9.6,1,0,8,1,0
+EU-00214,Ireland,Growth,Annual,14,126.65,13,29.0,2,1,6,1,0
+EU-00215,Luxembourg,Starter,Annual,6,58.65,13,-28.0,0,0,4,1,0
+EU-00216,United Kingdom,Starter,Monthly,15,99.0,5,0.3,3,0,9,1,0
+EU-00217,Netherlands,Growth,Annual,14,143.65,23,-6.0,2,0,4,1,0
+EU-00218,Germany,Enterprise,Monthly,4,499.0,18,-39.0,2,0,6,0,0
+EU-00219,Luxembourg,Enterprise,Annual,13,526.15,20,-18.7,0,0,9,1,0
+EU-00220,Ireland,Growth,Monthly,10,149.0,18,19.4,2,1,4,1,0
+EU-00221,United Kingdom,Starter,Monthly,1,49.0,8,11.3,1,0,7,1,0
+EU-00222,United Kingdom,Starter,Monthly,17,49.0,11,-53.3,1,0,7,1,1
+EU-00223,United Kingdom,Growth,Monthly,3,149.0,13,-42.1,1,1,4,1,0
+EU-00224,Netherlands,Growth,Annual,14,143.65,13,26.9,0,0,8,1,0
+EU-00225,Ireland,Growth,Annual,10,126.65,19,-40.9,2,2,6,1,0
+EU-00226,Ireland,Enterprise,Annual,28,424.15,22,38.3,0,2,6,1,0
+EU-00227,United Kingdom,Starter,Monthly,3,49.0,9,9.6,4,1,4,1,0
+EU-00228,United Kingdom,Starter,Monthly,3,49.0,9,-34.6,1,1,7,1,1
+EU-00229,Netherlands,Growth,Annual,18,169.15,3,-35.7,1,0,5,1,0
+EU-00230,Netherlands,Starter,Monthly,2,69.0,7,-32.8,1,0,7,1,0
+EU-00231,Ireland,Growth,Monthly,13,149.0,22,23.3,3,0,4,0,0
+EU-00232,United Kingdom,Starter,Monthly,7,169.0,13,17.7,0,0,7,1,0
+EU-00233,Netherlands,Enterprise,Annual,17,466.65,27,-56.8,1,0,6,1,0
+EU-00234,Netherlands,Growth,Monthly,15,199.0,14,3.2,0,0,5,0,0
+EU-00235,Germany,Growth,Annual,13,228.65,9,0.6,0,0,7,1,0
+EU-00236,United Kingdom,Enterprise,Annual,21,441.15,9,-45.4,1,0,7,1,0
+EU-00237,Luxembourg,Starter,Annual,13,41.65,10,-4.7,2,0,2,1,0
+EU-00238,Netherlands,Starter,Monthly,12,49.0,6,25.5,4,0,5,1,0
+EU-00239,Ireland,Enterprise,Annual,16,424.15,28,-0.8,2,0,5,1,0
+EU-00240,United Kingdom,Growth,Annual,51,126.65,5,35.3,3,0,5,1,0
+EU-00241,Ireland,Starter,Monthly,19,49.0,7,23.4,0,0,3,1,0
+EU-00242,Germany,Starter,Monthly,3,49.0,11,-1.1,1,0,7,0,1
+EU-00243,Germany,Enterprise,Annual,16,424.15,34,-40.7,4,2,6,0,0
+EU-00244,Germany,Growth,Annual,21,126.65,7,-30.7,1,1,6,1,1
+EU-00245,Germany,Growth,Monthly,14,169.0,17,42.1,2,0,7,1,0
+EU-00246,Luxembourg,Enterprise,Annual,16,526.15,27,-3.6,2,0,2,1,0
+EU-00247,Netherlands,Starter,Monthly,25,99.0,13,5.9,2,0,7,1,0
+EU-00248,Netherlands,Enterprise,Annual,13,441.15,40,-25.3,2,1,2,1,0
+EU-00249,United Kingdom,Starter,Annual,29,41.65,4,-8.8,2,0,6,1,0
+EU-00250,Ireland,Starter,Monthly,5,99.0,10,1.2,1,0,10,1,0
+EU-00251,Netherlands,Starter,Monthly,4,49.0,8,33.7,1,0,10,1,0
+EU-00252,United Kingdom,Starter,Monthly,2,49.0,9,18.6,1,0,6,1,0
+EU-00253,Ireland,Starter,Monthly,1,99.0,13,-23.6,0,0,7,1,0
+EU-00254,Germany,Growth,Annual,10,143.65,20,16.4,3,1,4,1,0
+EU-00255,Luxembourg,Starter,Monthly,4,69.0,3,35.8,0,3,7,1,0
+EU-00256,United Kingdom,Starter,Monthly,7,99.0,5,-3.9,2,0,5,1,0
+EU-00257,United Kingdom,Starter,Monthly,13,49.0,1,-42.1,0,0,8,1,0
+EU-00258,United Kingdom,Growth,Annual,10,228.65,7,8.0,2,0,2,1,0
+EU-00259,Luxembourg,Starter,Monthly,2,169.0,5,-24.7,1,0,6,1,0
+EU-00260,Netherlands,Growth,Monthly,9,149.0,10,17.5,0,0,7,1,0
+EU-00261,Germany,Growth,Monthly,10,169.0,17,2.9,1,1,5,1,0
+EU-00262,Ireland,Growth,Annual,6,126.65,4,13.7,2,0,4,1,1
+EU-00263,Germany,Starter,Monthly,5,69.0,8,-39.6,1,0,8,1,1
+EU-00264,United Kingdom,Growth,Monthly,17,199.0,13,-41.6,0,0,9,0,0
+EU-00265,Netherlands,Starter,Monthly,1,49.0,14,47.1,2,2,5,1,0
+EU-00266,Luxembourg,Growth,Monthly,14,269.0,8,19.5,1,0,6,1,0
+EU-00267,Netherlands,Starter,Monthly,12,49.0,7,-18.8,1,0,5,0,0
+EU-00268,Germany,Growth,Monthly,8,199.0,13,-11.2,2,0,4,1,0
+EU-00269,Ireland,Growth,Annual,18,169.15,14,-42.7,1,0,6,1,0
+EU-00270,United Kingdom,Starter,Monthly,4,49.0,7,-1.4,1,1,5,1,0
+EU-00271,Luxembourg,Growth,Monthly,3,169.0,27,4.8,1,0,5,1,0
+EU-00272,United Kingdom,Starter,Monthly,2,49.0,7,35.4,0,0,5,1,0
+EU-00273,Netherlands,Starter,Monthly,2,69.0,5,13.6,4,0,6,1,1
+EU-00274,Ireland,Starter,Monthly,3,49.0,14,63.8,1,0,6,1,0
+EU-00275,United Kingdom,Starter,Annual,9,41.65,9,20.9,0,0,4,1,0
+EU-00276,Luxembourg,Growth,Annual,22,143.65,19,-2.1,2,0,6,1,0
+EU-00277,United Kingdom,Growth,Monthly,8,169.0,32,-5.9,1,0,2,0,0
+EU-00278,Netherlands,Starter,Annual,26,84.15,8,-26.5,2,0,2,1,0
+EU-00279,Netherlands,Enterprise,Monthly,7,499.0,37,5.2,2,0,4,1,0
+EU-00280,Germany,Starter,Monthly,6,169.0,11,-23.0,0,1,5,1,1
+EU-00281,United Kingdom,Growth,Annual,16,143.65,19,-27.5,2,0,9,0,0
+EU-00282,United Kingdom,Growth,Annual,22,126.65,6,-47.2,1,2,7,0,0
+EU-00283,Luxembourg,Starter,Monthly,4,49.0,17,-4.5,2,0,5,0,0
+EU-00284,Germany,Starter,Monthly,9,49.0,8,7.2,2,0,5,1,0
+EU-00285,Netherlands,Starter,Annual,13,41.65,9,7.6,3,0,5,1,0
+EU-00286,Luxembourg,Growth,Annual,15,126.65,23,20.1,3,0,2,0,0
+EU-00287,Ireland,Starter,Monthly,13,49.0,11,18.9,1,0,6,1,0
+EU-00288,Ireland,Growth,Monthly,24,169.0,19,11.6,1,0,5,1,0
+EU-00289,Netherlands,Starter,Monthly,3,49.0,11,-6.5,1,0,4,1,1
+EU-00290,Netherlands,Starter,Annual,41,41.65,5,4.5,2,0,5,1,0
+EU-00291,Netherlands,Growth,Monthly,6,199.0,18,-27.5,0,0,7,0,1
+EU-00292,Ireland,Starter,Annual,7,41.65,10,-35.9,2,1,7,1,0
+EU-00293,United Kingdom,Growth,Annual,25,126.65,1,-26.0,1,0,10,1,0
+EU-00294,Ireland,Enterprise,Monthly,18,619.0,34,-32.1,2,0,1,1,0
+EU-00295,United Kingdom,Growth,Annual,17,126.65,21,27.4,4,1,5,1,0
+EU-00296,Germany,Enterprise,Annual,27,466.65,13,-23.3,1,0,5,0,0
+EU-00297,Luxembourg,Starter,Monthly,13,99.0,9,-6.2,1,0,4,1,0
+EU-00298,Luxembourg,Growth,Annual,26,126.65,25,-11.5,0,1,3,0,0
+EU-00299,United Kingdom,Growth,Monthly,11,149.0,12,20.3,1,0,7,1,0
+EU-00300,Ireland,Growth,Monthly,11,169.0,21,-10.7,1,0,1,0,1
+EU-00301,Ireland,Growth,Annual,18,126.65,13,-48.1,1,0,7,1,0
+EU-00302,Germany,Starter,Monthly,4,49.0,9,-4.0,0,0,7,1,1
+EU-00303,United Kingdom,Growth,Annual,19,126.65,20,-19.2,1,0,6,1,0
+EU-00304,United Kingdom,Starter,Monthly,13,99.0,15,-37.4,1,0,4,1,1
+EU-00305,Germany,Enterprise,Monthly,8,499.0,21,6.0,4,0,5,1,1
+EU-00306,Germany,Starter,Monthly,32,49.0,10,-14.4,2,2,5,1,1
+EU-00307,United Kingdom,Growth,Annual,32,126.65,5,-7.7,1,1,7,1,0
+EU-00308,United Kingdom,Growth,Annual,6,169.15,17,31.9,3,0,4,1,0
+EU-00309,Ireland,Starter,Monthly,8,49.0,6,2.9,1,0,6,1,0
+EU-00310,Germany,Starter,Monthly,11,49.0,13,17.4,2,0,6,1,0
+EU-00311,United Kingdom,Growth,Monthly,11,169.0,21,-15.8,2,0,1,1,0
+EU-00312,United Kingdom,Starter,Monthly,23,49.0,6,-10.9,1,0,10,1,0
+EU-00313,Germany,Starter,Monthly,19,69.0,12,11.1,1,0,4,1,0
+EU-00314,Ireland,Growth,Monthly,10,169.0,21,6.9,5,0,2,1,1
+EU-00315,Luxembourg,Starter,Monthly,11,49.0,7,-64.3,2,1,3,1,0
+EU-00316,Germany,Starter,Monthly,13,49.0,8,31.6,2,2,5,0,1
+EU-00317,Netherlands,Growth,Monthly,7,149.0,22,-37.2,1,0,9,1,0
+EU-00318,United Kingdom,Starter,Monthly,3,49.0,4,15.3,1,0,4,1,1
+EU-00319,Ireland,Starter,Annual,11,84.15,6,-23.3,2,0,6,1,0
+EU-00320,Germany,Starter,Monthly,11,49.0,10,-0.7,0,0,8,0,0
+EU-00321,Ireland,Growth,Annual,7,228.65,18,25.2,2,0,7,1,0
+EU-00322,United Kingdom,Starter,Monthly,13,99.0,2,-16.8,1,0,5,1,0
+EU-00323,United Kingdom,Growth,Annual,37,143.65,20,-2.8,0,0,6,1,0
+EU-00324,Ireland,Starter,Annual,54,41.65,6,-19.4,1,2,10,1,0
+EU-00325,Ireland,Growth,Monthly,11,149.0,21,-23.6,3,0,6,1,0
+EU-00326,Luxembourg,Growth,Monthly,5,269.0,15,-5.2,3,0,3,1,0
+EU-00327,Netherlands,Starter,Monthly,9,49.0,5,-49.4,1,0,10,0,0
+EU-00328,Luxembourg,Enterprise,Annual,18,441.15,34,0.2,2,0,4,1,0
+EU-00329,Germany,Starter,Monthly,4,49.0,3,-9.5,2,0,4,1,0
+EU-00330,United Kingdom,Starter,Monthly,15,49.0,2,3.5,2,0,4,1,0
+EU-00331,Luxembourg,Growth,Monthly,26,169.0,13,4.0,0,0,5,0,0
+EU-00332,United Kingdom,Starter,Monthly,11,49.0,8,-12.2,0,0,6,1,1
+EU-00333,Luxembourg,Starter,Monthly,8,49.0,8,-9.3,2,0,2,1,0
+EU-00334,United Kingdom,Starter,Monthly,10,69.0,5,-19.3,1,0,9,1,0
+EU-00335,Germany,Growth,Monthly,10,169.0,28,-13.5,1,0,4,1,0
+EU-00336,Germany,Growth,Monthly,11,149.0,5,-40.9,1,0,3,1,1
+EU-00337,United Kingdom,Enterprise,Annual,31,466.65,22,-3.3,2,0,3,1,0
+EU-00338,United Kingdom,Growth,Annual,19,169.15,17,-70.0,2,1,5,1,0
+EU-00339,Netherlands,Growth,Annual,17,169.15,3,-40.8,2,0,4,1,0
+EU-00340,Germany,Starter,Monthly,1,49.0,8,20.3,1,0,6,1,0
+EU-00341,Germany,Growth,Monthly,1,149.0,12,-10.3,1,0,7,1,0
+EU-00342,Ireland,Enterprise,Monthly,2,499.0,12,-37.6,1,0,7,1,1
+EU-00343,Netherlands,Growth,Monthly,12,149.0,17,40.6,1,0,3,1,0
+EU-00344,United Kingdom,Growth,Monthly,11,169.0,2,-2.0,3,0,3,1,1
+EU-00345,Germany,Starter,Monthly,20,69.0,2,-5.4,1,0,8,1,0
+EU-00346,Luxembourg,Starter,Annual,43,41.65,11,-29.5,0,1,6,1,0
+EU-00347,Netherlands,Starter,Monthly,5,49.0,6,-8.5,2,0,7,1,0
+EU-00348,Netherlands,Enterprise,Annual,21,424.15,35,-29.3,2,2,4,1,0
+EU-00349,Luxembourg,Starter,Monthly,2,69.0,0,-16.5,4,0,5,1,0
+EU-00350,United Kingdom,Starter,Monthly,5,49.0,3,-5.8,1,2,8,1,1
+EU-00351,Netherlands,Growth,Monthly,4,149.0,17,-48.5,1,3,7,1,1
+EU-00352,United Kingdom,Enterprise,Annual,15,424.15,21,-37.3,1,2,5,1,0
+EU-00353,United Kingdom,Enterprise,Annual,4,441.15,37,31.1,0,0,4,1,0
+EU-00354,Luxembourg,Enterprise,Monthly,11,499.0,2,34.4,0,0,5,1,0
+EU-00355,Ireland,Starter,Monthly,9,49.0,7,-14.9,1,0,8,0,1
+EU-00356,Netherlands,Enterprise,Annual,13,441.15,22,-5.4,2,0,6,1,0
+EU-00357,Ireland,Starter,Monthly,7,49.0,13,-31.3,1,2,7,1,1
+EU-00358,United Kingdom,Starter,Monthly,38,49.0,5,-28.6,2,0,4,1,0
+EU-00359,Luxembourg,Starter,Monthly,8,69.0,15,12.4,1,0,7,1,0
+EU-00360,Netherlands,Growth,Monthly,12,149.0,17,-1.7,4,0,5,1,0
+EU-00361,Ireland,Enterprise,Annual,35,424.15,29,40.4,5,0,5,1,0
+EU-00362,Luxembourg,Starter,Annual,7,41.65,9,-29.3,1,0,8,0,0
+EU-00363,Germany,Growth,Annual,17,126.65,25,-52.7,2,0,10,1,0
+EU-00364,United Kingdom,Starter,Monthly,3,69.0,10,5.2,1,0,6,0,1
+EU-00365,Ireland,Starter,Monthly,2,169.0,8,-45.2,1,0,7,1,0
+EU-00366,Germany,Starter,Monthly,20,49.0,11,21.9,3,2,5,1,0
+EU-00367,Luxembourg,Enterprise,Annual,55,424.15,25,-28.7,0,2,6,0,0
+EU-00368,Germany,Growth,Monthly,59,149.0,18,-28.5,1,0,9,1,0
+EU-00369,Germany,Starter,Monthly,13,99.0,10,10.9,3,0,3,1,1
+EU-00370,Netherlands,Starter,Monthly,9,49.0,7,51.3,1,0,8,1,0
+EU-00371,United Kingdom,Starter,Monthly,12,49.0,10,64.0,1,1,6,0,0
+EU-00372,Luxembourg,Growth,Annual,43,143.65,16,-12.7,1,1,4,0,0
+EU-00373,Ireland,Growth,Annual,4,143.65,20,-46.7,2,0,10,1,0
+EU-00374,Netherlands,Starter,Monthly,27,49.0,4,18.3,1,1,6,1,0
+EU-00375,Ireland,Growth,Monthly,23,269.0,15,-19.8,3,0,7,1,0
+EU-00376,Luxembourg,Enterprise,Monthly,31,499.0,31,51.9,2,2,7,1,0
+EU-00377,Ireland,Growth,Monthly,6,169.0,22,30.3,0,0,7,1,0
+EU-00378,Luxembourg,Starter,Monthly,26,49.0,2,-27.2,2,0,7,1,0
+EU-00379,Germany,Growth,Monthly,8,199.0,23,-48.4,0,2,8,1,0
+EU-00380,Netherlands,Starter,Annual,28,58.65,8,-37.9,1,0,6,1,0
+EU-00381,Netherlands,Starter,Annual,6,41.65,4,24.5,1,0,6,1,1
+EU-00382,Netherlands,Enterprise,Annual,37,424.15,9,-5.0,2,0,9,0,0
+EU-00383,United Kingdom,Growth,Annual,32,126.65,14,-33.8,3,0,6,1,0
+EU-00384,Luxembourg,Growth,Annual,9,126.65,20,20.8,2,0,8,1,0
+EU-00385,Netherlands,Starter,Monthly,7,49.0,8,-19.2,2,0,7,1,0
+EU-00386,Ireland,Starter,Monthly,3,49.0,4,0.8,3,0,2,1,1
+EU-00387,Ireland,Enterprise,Annual,10,441.15,35,-26.6,1,0,7,1,0
+EU-00388,Ireland,Starter,Monthly,10,49.0,4,-29.0,2,0,6,1,0
+EU-00389,Germany,Starter,Annual,24,41.65,11,-8.4,0,0,6,0,0
+EU-00390,Ireland,Growth,Annual,25,143.65,19,-41.1,0,1,9,1,0
+EU-00391,Netherlands,Starter,Annual,28,84.15,8,7.3,2,0,6,0,0
+EU-00392,Ireland,Growth,Monthly,7,149.0,16,0.8,2,0,5,1,0
+EU-00393,Ireland,Enterprise,Annual,24,441.15,13,-10.1,3,0,4,0,0
+EU-00394,Ireland,Starter,Annual,26,58.65,9,14.6,1,0,7,1,0
+EU-00395,United Kingdom,Starter,Monthly,25,69.0,12,-4.2,1,0,7,1,0
+EU-00396,Germany,Starter,Annual,4,143.65,5,-48.6,5,0,1,1,1
+EU-00397,Netherlands,Enterprise,Annual,23,424.15,26,4.9,4,0,4,1,0
+EU-00398,Germany,Growth,Annual,14,126.65,13,-28.5,2,0,7,1,0
+EU-00399,Netherlands,Growth,Annual,59,126.65,13,-21.1,3,0,3,1,0
+EU-00400,United Kingdom,Enterprise,Annual,60,424.15,25,-4.2,0,1,8,1,0
+EU-00401,United Kingdom,Growth,Monthly,1,169.0,23,-41.4,1,0,6,1,1
+EU-00402,Ireland,Starter,Monthly,15,69.0,11,14.3,1,2,3,1,1
+EU-00403,Ireland,Growth,Monthly,3,269.0,10,-9.3,1,1,7,1,0
+EU-00404,Ireland,Starter,Annual,18,41.65,13,12.4,0,2,10,1,0
+EU-00405,United Kingdom,Growth,Annual,6,169.15,12,-5.6,2,0,8,1,0
+EU-00406,Ireland,Enterprise,Annual,60,424.15,18,7.5,4,1,2,1,0
+EU-00407,Netherlands,Starter,Monthly,16,49.0,7,3.6,2,0,3,1,1
+EU-00408,United Kingdom,Starter,Monthly,6,49.0,4,1.8,1,0,2,0,1
+EU-00409,Germany,Starter,Monthly,8,69.0,14,16.5,2,0,8,1,1
+EU-00410,Netherlands,Enterprise,Annual,19,441.15,43,29.6,2,0,6,1,0
+EU-00411,Netherlands,Enterprise,Annual,22,466.65,30,-3.4,0,0,6,1,0
+EU-00412,Luxembourg,Enterprise,Annual,19,424.15,46,6.3,0,2,6,1,0
+EU-00413,Ireland,Starter,Annual,17,84.15,15,8.1,1,1,6,1,0
+EU-00414,United Kingdom,Growth,Monthly,22,149.0,17,12.1,0,0,7,0,0
+EU-00415,United Kingdom,Starter,Monthly,46,49.0,4,-30.8,0,2,8,1,1
+EU-00416,Germany,Growth,Annual,9,126.65,21,2.9,1,0,7,1,0
+EU-00417,United Kingdom,Growth,Monthly,58,149.0,20,-54.6,2,0,7,0,0
+EU-00418,United Kingdom,Enterprise,Annual,52,424.15,18,-6.4,2,1,5,1,0
+EU-00419,Ireland,Starter,Monthly,2,69.0,14,-9.8,1,0,6,1,1
+EU-00420,United Kingdom,Starter,Annual,16,41.65,3,2.3,0,0,4,1,0
+EU-00421,United Kingdom,Enterprise,Annual,10,466.65,25,7.5,0,0,8,1,0
+EU-00422,Netherlands,Growth,Monthly,7,169.0,4,-8.1,3,0,7,0,0
+EU-00423,United Kingdom,Starter,Monthly,4,49.0,11,-26.6,2,0,3,1,1
+EU-00424,Ireland,Growth,Monthly,4,149.0,7,51.7,2,0,4,1,0
+EU-00425,United Kingdom,Starter,Annual,26,41.65,10,14.0,1,0,4,1,0
+EU-00426,Ireland,Growth,Monthly,3,149.0,6,-26.7,2,0,3,1,0
+EU-00427,Germany,Growth,Annual,16,126.65,19,24.5,4,0,3,1,0
+EU-00428,Luxembourg,Growth,Monthly,4,149.0,14,0.1,3,1,4,1,1
+EU-00429,United Kingdom,Growth,Monthly,1,149.0,19,32.0,2,0,3,1,0
+EU-00430,Luxembourg,Starter,Annual,47,58.65,16,-5.2,3,2,8,1,0
+EU-00431,Ireland,Growth,Monthly,28,169.0,4,-13.9,2,0,6,1,0
+EU-00432,United Kingdom,Growth,Monthly,34,149.0,3,-12.8,2,0,6,0,0
+EU-00433,United Kingdom,Growth,Monthly,1,149.0,22,-44.6,3,0,7,1,1
+EU-00434,Netherlands,Growth,Annual,31,143.65,10,-0.2,1,0,6,1,0
+EU-00435,United Kingdom,Starter,Monthly,4,69.0,12,1.8,1,1,5,1,0
+EU-00436,Germany,Growth,Annual,20,126.65,15,21.0,0,0,7,1,0
+EU-00437,Netherlands,Growth,Annual,8,126.65,12,27.8,0,0,9,1,0
+EU-00438,Ireland,Growth,Monthly,6,149.0,22,-20.0,0,0,4,0,0
+EU-00439,United Kingdom,Growth,Annual,13,169.15,8,8.0,1,0,7,1,0
+EU-00440,Netherlands,Starter,Monthly,26,49.0,0,11.8,2,0,3,1,0
+EU-00441,Germany,Starter,Monthly,9,49.0,4,-56.4,3,0,4,1,1
+EU-00442,Germany,Starter,Monthly,1,169.0,13,-44.5,1,0,7,1,1
+EU-00443,United Kingdom,Growth,Monthly,17,199.0,14,-1.1,1,3,6,1,0
+EU-00444,Ireland,Growth,Monthly,1,149.0,3,6.6,1,1,6,1,0
+EU-00445,Ireland,Growth,Annual,17,169.15,16,6.7,3,0,7,1,0
+EU-00446,Ireland,Starter,Annual,17,41.65,7,-13.7,2,0,7,1,0
+EU-00447,Netherlands,Growth,Annual,29,126.65,15,-14.9,0,0,4,1,0
+EU-00448,United Kingdom,Growth,Monthly,8,149.0,18,-4.3,1,0,4,0,0
+EU-00449,Netherlands,Growth,Monthly,7,169.0,13,-11.0,2,0,6,0,0
+EU-00450,Germany,Growth,Annual,51,126.65,15,13.9,2,0,7,1,0
+EU-00451,United Kingdom,Starter,Monthly,10,49.0,14,5.5,0,0,9,0,0
+EU-00452,Ireland,Starter,Monthly,9,49.0,15,-4.2,2,0,5,1,1
+EU-00453,United Kingdom,Starter,Annual,32,58.65,12,-11.7,0,1,4,1,0
+EU-00454,Ireland,Growth,Annual,22,126.65,4,-28.4,1,0,6,0,0
+EU-00455,Netherlands,Enterprise,Annual,19,424.15,18,-25.5,2,1,6,0,0
+EU-00456,Germany,Growth,Monthly,24,149.0,21,0.6,2,0,6,1,0
+EU-00457,Netherlands,Enterprise,Annual,9,466.65,32,2.1,2,0,6,1,0
+EU-00458,United Kingdom,Starter,Monthly,6,69.0,14,-44.6,0,0,4,1,0
+EU-00459,Netherlands,Starter,Monthly,6,99.0,8,43.3,3,0,5,1,1
+EU-00460,United Kingdom,Starter,Monthly,8,49.0,10,-16.6,2,3,5,1,1
+EU-00461,United Kingdom,Growth,Monthly,8,149.0,4,-48.9,2,0,6,1,0
+EU-00462,United Kingdom,Starter,Annual,24,84.15,11,30.0,2,0,3,1,0
+EU-00463,United Kingdom,Starter,Monthly,2,49.0,8,13.5,1,0,6,1,0
+EU-00464,Ireland,Growth,Monthly,5,149.0,8,35.7,3,1,4,1,1
+EU-00465,United Kingdom,Growth,Monthly,7,149.0,17,16.9,2,0,3,1,0
+EU-00466,Ireland,Growth,Monthly,16,149.0,10,-34.6,0,0,6,1,0
+EU-00467,Netherlands,Growth,Monthly,8,169.0,14,-15.7,0,0,5,0,0
+EU-00468,Luxembourg,Growth,Monthly,7,169.0,19,45.6,3,0,2,1,0
+EU-00469,Ireland,Starter,Monthly,2,99.0,7,-34.4,1,0,8,1,0
+EU-00470,United Kingdom,Starter,Monthly,5,49.0,12,38.0,0,0,7,1,0
+EU-00471,Luxembourg,Starter,Monthly,8,69.0,13,-20.4,1,0,8,1,0
+EU-00472,Luxembourg,Starter,Monthly,2,69.0,11,46.0,4,0,7,1,0
+EU-00473,United Kingdom,Growth,Monthly,8,169.0,20,-8.0,1,0,7,1,0
+EU-00474,United Kingdom,Growth,Annual,16,143.65,13,-21.7,0,0,10,1,0
+EU-00475,Netherlands,Starter,Annual,35,58.65,8,-38.6,1,0,4,1,0
+EU-00476,Netherlands,Starter,Annual,13,41.65,7,6.0,2,0,5,1,0
+EU-00477,United Kingdom,Enterprise,Annual,28,424.15,22,26.6,3,0,5,1,0
+EU-00478,Ireland,Starter,Monthly,5,49.0,5,61.7,3,0,4,1,0
+EU-00479,Germany,Starter,Annual,20,41.65,7,34.7,0,0,5,0,0
+EU-00480,Ireland,Starter,Monthly,21,169.0,7,48.8,1,1,6,1,0
+EU-00481,Ireland,Starter,Monthly,25,49.0,7,9.5,0,0,8,0,0
+EU-00482,United Kingdom,Starter,Monthly,2,49.0,5,-17.6,0,0,3,1,0
+EU-00483,United Kingdom,Starter,Monthly,3,49.0,12,-33.4,3,0,5,1,1
+EU-00484,United Kingdom,Enterprise,Monthly,12,619.0,36,-32.7,3,0,6,1,0
+EU-00485,Germany,Growth,Annual,8,126.65,6,-9.6,1,0,3,1,1
+EU-00486,Netherlands,Growth,Monthly,10,149.0,13,-24.3,3,0,4,1,1
+EU-00487,Luxembourg,Enterprise,Annual,30,526.15,49,22.6,2,0,7,1,0
+EU-00488,United Kingdom,Growth,Monthly,24,149.0,25,-38.8,2,0,3,1,0
+EU-00489,Luxembourg,Growth,Annual,6,143.65,12,-16.5,2,1,7,1,0
+EU-00490,Ireland,Growth,Monthly,14,149.0,13,-33.2,0,0,4,0,1
+EU-00491,United Kingdom,Starter,Monthly,1,49.0,8,-44.7,0,0,6,1,0
+EU-00492,United Kingdom,Growth,Annual,21,126.65,11,17.5,0,3,9,1,0
+EU-00493,Ireland,Starter,Monthly,6,49.0,4,11.6,0,0,4,1,1
+EU-00494,Ireland,Starter,Monthly,13,49.0,10,23.9,0,3,8,1,1
+EU-00495,United Kingdom,Growth,Annual,20,126.65,11,13.5,2,0,1,0,0
+EU-00496,Germany,Growth,Annual,37,126.65,19,-13.3,3,1,7,1,0
+EU-00497,Netherlands,Starter,Monthly,3,69.0,12,-19.3,0,0,4,1,0
+EU-00498,Netherlands,Growth,Annual,34,143.65,15,7.7,2,0,7,1,0
+EU-00499,Germany,Starter,Monthly,6,169.0,11,0.6,3,0,3,1,0
+EU-00500,Ireland,Starter,Monthly,6,49.0,6,-19.6,3,0,7,1,0
+EU-00501,Germany,Starter,Annual,15,41.65,13,-0.2,2,2,6,1,1
+EU-00502,Luxembourg,Growth,Monthly,15,199.0,17,-42.3,1,0,5,1,0
+EU-00503,Netherlands,Growth,Monthly,9,169.0,18,-16.4,3,0,3,1,0
+EU-00504,Luxembourg,Starter,Annual,38,41.65,8,-32.3,2,0,6,0,1
+EU-00505,Ireland,Growth,Annual,16,126.65,17,-15.6,1,1,5,1,0
+EU-00506,Luxembourg,Growth,Annual,27,126.65,10,-0.8,3,1,7,1,0
+EU-00507,Netherlands,Growth,Monthly,30,199.0,23,-30.4,1,0,7,0,0
+EU-00508,Netherlands,Enterprise,Annual,10,441.15,29,-12.6,0,0,9,0,0
+EU-00509,Germany,Growth,Monthly,12,149.0,20,48.1,1,0,3,1,0
+EU-00510,Germany,Starter,Monthly,20,49.0,7,31.0,0,0,8,1,0
+EU-00511,Ireland,Growth,Monthly,7,149.0,10,3.6,2,2,4,1,1
+EU-00512,Germany,Starter,Monthly,11,49.0,6,-11.8,2,0,5,1,0
+EU-00513,Ireland,Starter,Monthly,2,69.0,12,32.9,2,0,8,1,0
+EU-00514,Netherlands,Starter,Monthly,27,49.0,7,-32.9,1,1,6,1,1
+EU-00515,Ireland,Starter,Monthly,22,49.0,0,-2.4,2,0,3,1,1
+EU-00516,Netherlands,Starter,Monthly,9,49.0,10,33.8,2,0,4,0,0
+EU-00517,United Kingdom,Starter,Monthly,8,49.0,9,-16.1,3,0,5,0,0
+EU-00518,Ireland,Starter,Monthly,1,49.0,12,-25.4,1,3,3,1,1
+EU-00519,Luxembourg,Growth,Annual,23,143.65,9,-17.2,4,1,2,1,1
+EU-00520,United Kingdom,Enterprise,Annual,26,441.15,26,25.4,1,0,8,1,0
+EU-00521,Ireland,Starter,Monthly,3,49.0,10,-35.2,3,0,5,1,0
+EU-00522,Netherlands,Starter,Monthly,24,99.0,6,-5.5,0,0,9,1,0
+EU-00523,United Kingdom,Growth,Monthly,9,149.0,17,6.5,3,2,5,1,0
+EU-00524,United Kingdom,Growth,Monthly,6,269.0,19,22.9,1,2,6,0,0
+EU-00525,Netherlands,Starter,Annual,14,41.65,12,-64.8,1,0,7,1,0
+EU-00526,Netherlands,Starter,Annual,8,41.65,9,22.9,2,0,2,1,0
+EU-00527,United Kingdom,Growth,Monthly,5,149.0,19,44.1,2,1,6,1,0
+EU-00528,United Kingdom,Starter,Monthly,6,69.0,6,-43.0,1,0,8,1,1
+EU-00529,United Kingdom,Growth,Monthly,10,199.0,26,-17.4,1,1,4,1,0
+EU-00530,Germany,Starter,Annual,27,41.65,11,-19.6,2,0,5,1,0
+EU-00531,Luxembourg,Growth,Monthly,19,149.0,20,-31.2,0,1,5,1,0
+EU-00532,United Kingdom,Growth,Monthly,3,149.0,22,3.1,1,0,5,1,0
+EU-00533,Germany,Starter,Annual,15,41.65,7,-47.3,1,0,6,1,0
+EU-00534,Ireland,Starter,Monthly,8,69.0,2,-9.3,3,0,7,1,0
+EU-00535,Ireland,Growth,Monthly,16,199.0,10,8.8,2,0,2,1,0
+EU-00536,Germany,Starter,Monthly,2,69.0,9,2.5,1,0,4,1,0
+EU-00537,United Kingdom,Growth,Monthly,10,149.0,22,-21.0,0,0,10,1,1
+EU-00538,Ireland,Growth,Annual,27,126.65,3,-24.9,0,0,8,0,0
+EU-00539,United Kingdom,Starter,Monthly,16,69.0,6,29.0,4,0,5,1,0
+EU-00540,Ireland,Enterprise,Annual,34,424.15,19,-24.2,0,0,9,1,0
+EU-00541,Luxembourg,Starter,Monthly,6,99.0,8,37.7,3,1,3,0,1
+EU-00542,Ireland,Starter,Monthly,5,69.0,1,8.3,1,0,7,1,0
+EU-00543,Ireland,Starter,Monthly,1,49.0,10,-11.9,2,0,6,1,0
+EU-00544,Netherlands,Starter,Monthly,1,49.0,8,30.4,1,1,6,0,1
+EU-00545,Ireland,Growth,Monthly,7,149.0,14,-35.2,3,1,4,0,1
+EU-00546,Ireland,Enterprise,Annual,11,441.15,17,11.7,1,0,3,0,0
+EU-00547,Germany,Starter,Monthly,3,99.0,11,-21.6,4,0,6,1,1
+EU-00548,United Kingdom,Growth,Monthly,20,149.0,29,55.4,3,0,7,1,0
+EU-00549,Ireland,Enterprise,Annual,33,424.15,34,7.1,3,0,2,1,0
+EU-00550,United Kingdom,Growth,Annual,9,143.65,9,-14.1,3,0,5,0,1
+EU-00551,Ireland,Starter,Monthly,6,169.0,5,17.3,2,0,3,0,1
+EU-00552,Netherlands,Starter,Monthly,5,49.0,6,42.2,0,0,8,1,0
+EU-00553,Ireland,Enterprise,Monthly,4,499.0,34,-43.5,3,0,2,1,1
+EU-00554,United Kingdom,Starter,Annual,19,58.65,5,-50.9,2,0,2,1,0
+EU-00555,United Kingdom,Starter,Monthly,4,69.0,10,12.6,2,0,6,1,0
+EU-00556,United Kingdom,Starter,Monthly,1,49.0,8,4.9,1,0,7,1,0
+EU-00557,Netherlands,Enterprise,Annual,42,424.15,25,13.5,1,0,7,1,0
+EU-00558,Ireland,Starter,Annual,30,58.65,4,2.0,2,0,5,1,0
+EU-00559,Ireland,Starter,Annual,24,41.65,6,-18.2,1,2,7,1,0
+EU-00560,Ireland,Starter,Monthly,1,49.0,5,-9.2,1,0,6,0,1
+EU-00561,Luxembourg,Growth,Annual,12,126.65,6,16.9,2,0,7,1,0
+EU-00562,Netherlands,Starter,Annual,31,58.65,8,-42.7,1,2,6,1,0
+EU-00563,Ireland,Enterprise,Annual,36,424.15,32,20.7,1,0,6,1,0
+EU-00564,Netherlands,Starter,Annual,22,41.65,13,11.2,5,0,5,1,0
+EU-00565,Luxembourg,Growth,Monthly,14,149.0,11,-31.7,2,0,8,1,0
+EU-00566,Luxembourg,Starter,Monthly,14,69.0,9,-40.3,2,0,9,1,0
+EU-00567,Ireland,Starter,Annual,29,41.65,0,-27.1,2,0,7,1,0
+EU-00568,Germany,Starter,Monthly,17,49.0,5,34.1,1,0,8,1,0
+EU-00569,Netherlands,Starter,Monthly,14,49.0,11,8.7,1,0,7,1,0
+EU-00570,Netherlands,Growth,Monthly,14,149.0,14,-24.6,0,0,5,1,1
+EU-00571,Germany,Starter,Monthly,26,99.0,11,57.2,0,0,4,1,0
+EU-00572,Netherlands,Starter,Monthly,12,69.0,6,-8.5,2,0,6,1,0
+EU-00573,Luxembourg,Growth,Monthly,10,169.0,27,11.7,0,0,5,1,0
+EU-00574,Germany,Growth,Monthly,12,169.0,24,-13.9,4,0,6,1,0
+EU-00575,Luxembourg,Enterprise,Annual,26,424.15,20,-29.3,1,1,7,0,0
+EU-00576,Ireland,Starter,Annual,21,58.65,7,-15.9,1,1,4,1,0
+EU-00577,Germany,Starter,Monthly,2,69.0,9,-22.7,0,0,9,0,0
+EU-00578,Netherlands,Enterprise,Annual,6,441.15,27,-0.4,2,0,5,1,0
+EU-00579,United Kingdom,Starter,Annual,16,41.65,7,15.9,5,1,2,1,0
+EU-00580,United Kingdom,Enterprise,Annual,22,424.15,17,-6.0,0,1,6,1,0
+EU-00581,United Kingdom,Growth,Monthly,2,269.0,12,-3.8,3,0,6,1,0
+EU-00582,United Kingdom,Enterprise,Annual,5,424.15,21,11.2,1,0,8,1,0
+EU-00583,Ireland,Enterprise,Monthly,20,499.0,9,38.1,1,0,5,1,0
+EU-00584,Netherlands,Growth,Annual,23,143.65,21,-39.5,2,0,9,1,0
+EU-00585,United Kingdom,Enterprise,Annual,23,441.15,21,-18.7,2,0,6,1,0
+EU-00586,Netherlands,Starter,Monthly,31,49.0,8,36.8,2,0,9,1,0
+EU-00587,Germany,Growth,Annual,26,126.65,11,10.0,3,0,5,1,0
+EU-00588,Germany,Growth,Monthly,8,149.0,20,-25.7,3,0,7,1,1
+EU-00589,Luxembourg,Starter,Annual,27,41.65,9,44.3,1,0,5,1,0
+EU-00590,Luxembourg,Starter,Monthly,8,49.0,14,37.0,2,3,7,1,1
+EU-00591,Ireland,Growth,Annual,16,126.65,20,-19.9,0,0,6,1,0
+EU-00592,Germany,Starter,Monthly,2,169.0,11,7.3,3,0,5,0,1
+EU-00593,Ireland,Growth,Monthly,19,149.0,24,-7.3,0,1,3,1,0
+EU-00594,Ireland,Starter,Monthly,18,49.0,14,18.5,0,0,5,1,0
+EU-00595,Ireland,Growth,Annual,16,126.65,13,-13.0,0,1,3,1,0
+EU-00596,Netherlands,Enterprise,Annual,19,424.15,46,-13.1,1,1,7,1,0
+EU-00597,Germany,Growth,Monthly,11,169.0,24,4.5,4,0,3,1,1
+EU-00598,United Kingdom,Starter,Monthly,17,49.0,5,-13.9,2,1,8,1,1
+EU-00599,Ireland,Enterprise,Annual,10,441.15,15,8.7,2,0,2,1,0
+EU-00600,United Kingdom,Growth,Annual,8,126.65,24,12.8,3,0,5,1,0
+EU-00601,United Kingdom,Starter,Monthly,6,99.0,12,-19.6,6,1,2,1,1
+EU-00602,United Kingdom,Starter,Monthly,9,69.0,12,32.7,0,2,4,1,1
+EU-00603,Netherlands,Starter,Monthly,24,69.0,12,-22.3,0,0,8,1,0
+EU-00604,Germany,Growth,Annual,26,228.65,15,11.6,1,1,9,1,0
+EU-00605,Ireland,Starter,Annual,28,58.65,7,4.2,2,1,5,1,1
+EU-00606,United Kingdom,Enterprise,Annual,8,424.15,41,-7.3,0,0,8,1,0
+EU-00607,Germany,Starter,Annual,19,58.65,9,-40.7,1,0,4,1,0
+EU-00608,Germany,Starter,Annual,16,41.65,3,-42.9,1,0,5,1,0
+EU-00609,Netherlands,Starter,Annual,14,58.65,9,-24.7,2,2,6,1,0
+EU-00610,United Kingdom,Starter,Annual,39,84.15,10,-37.2,1,0,7,1,0
+EU-00611,Netherlands,Starter,Monthly,13,49.0,9,-46.7,2,0,6,1,0
+EU-00612,United Kingdom,Starter,Monthly,16,69.0,9,30.0,3,1,4,1,1
+EU-00613,Ireland,Enterprise,Annual,15,441.15,25,-45.9,2,3,6,1,0
+EU-00614,Ireland,Starter,Monthly,12,49.0,15,-42.2,2,0,6,1,0
+EU-00615,Ireland,Growth,Annual,30,126.65,14,-13.8,4,1,3,0,0
+EU-00616,United Kingdom,Growth,Annual,8,143.65,5,16.9,3,0,5,1,0
+EU-00617,Ireland,Starter,Monthly,23,49.0,2,-0.3,2,0,3,0,0
+EU-00618,Germany,Enterprise,Annual,25,526.15,42,9.0,2,0,3,1,0
+EU-00619,United Kingdom,Starter,Monthly,2,69.0,8,35.1,1,0,9,1,0
+EU-00620,Ireland,Starter,Monthly,2,49.0,5,-18.0,1,0,9,1,0
+EU-00621,United Kingdom,Growth,Annual,18,126.65,7,15.9,1,0,9,1,0
+EU-00622,United Kingdom,Growth,Monthly,26,149.0,22,-59.9,4,1,7,1,1
+EU-00623,United Kingdom,Growth,Monthly,14,169.0,18,-36.7,2,0,4,0,1
+EU-00624,Netherlands,Starter,Monthly,1,49.0,14,-36.9,1,3,9,0,1
+EU-00625,Ireland,Starter,Monthly,22,49.0,3,20.2,2,0,8,1,0
+EU-00626,Ireland,Starter,Annual,51,143.65,7,-12.3,1,0,3,1,0
+EU-00627,Germany,Growth,Annual,4,143.65,19,1.4,1,0,9,1,0
+EU-00628,Ireland,Enterprise,Annual,15,424.15,28,21.1,1,2,6,1,0
+EU-00629,Ireland,Growth,Annual,26,228.65,0,-51.2,2,1,8,1,0
+EU-00630,United Kingdom,Starter,Annual,22,58.65,10,28.2,3,0,5,1,0
+EU-00631,United Kingdom,Starter,Monthly,22,99.0,6,11.7,1,0,6,1,0
+EU-00632,Luxembourg,Starter,Monthly,6,99.0,10,8.7,2,0,7,1,0
+EU-00633,Ireland,Enterprise,Monthly,17,499.0,8,-29.4,0,0,8,0,0
+EU-00634,United Kingdom,Starter,Monthly,4,99.0,7,-11.9,0,2,7,1,0
+EU-00635,United Kingdom,Starter,Monthly,19,49.0,6,-42.3,1,0,6,1,1
+EU-00636,Luxembourg,Enterprise,Annual,26,466.65,30,-7.3,2,0,7,1,0
+EU-00637,Netherlands,Starter,Monthly,12,69.0,6,9.2,1,0,6,1,0
+EU-00638,Netherlands,Growth,Monthly,3,199.0,13,-6.9,2,0,2,1,0
+EU-00639,Ireland,Starter,Monthly,10,69.0,8,-34.3,4,0,7,1,1
+EU-00640,Luxembourg,Starter,Monthly,3,49.0,13,21.8,3,0,5,1,0
+EU-00641,Netherlands,Starter,Annual,35,58.65,6,-28.9,3,0,1,1,1
+EU-00642,Germany,Growth,Monthly,3,149.0,17,-30.9,2,0,4,1,0
+EU-00643,Germany,Starter,Monthly,20,69.0,16,-43.9,2,0,5,1,1
+EU-00644,Netherlands,Enterprise,Annual,9,424.15,33,-0.6,1,2,6,1,0
+EU-00645,Netherlands,Starter,Monthly,8,49.0,8,-8.5,2,0,7,1,0
+EU-00646,Ireland,Starter,Monthly,4,49.0,9,35.7,4,0,4,1,0
+EU-00647,Luxembourg,Enterprise,Annual,18,526.15,8,-8.8,0,0,8,1,0
+EU-00648,Netherlands,Growth,Monthly,8,169.0,17,-51.1,0,0,7,1,0
+EU-00649,Ireland,Enterprise,Annual,24,424.15,20,-2.8,0,0,6,1,0
+EU-00650,Ireland,Growth,Monthly,10,149.0,12,13.8,2,0,4,0,0
+EU-00651,United Kingdom,Growth,Annual,14,126.65,17,-17.2,1,0,4,1,1
+EU-00652,United Kingdom,Growth,Annual,14,143.65,10,-3.8,2,1,5,1,0
+EU-00653,Netherlands,Starter,Monthly,5,49.0,6,78.9,0,0,3,1,0
+EU-00654,Germany,Enterprise,Annual,17,424.15,38,7.1,3,0,7,1,0
+EU-00655,Netherlands,Starter,Monthly,4,49.0,8,-12.6,4,0,2,1,1
+EU-00656,Ireland,Growth,Annual,28,126.65,3,-10.4,1,0,4,1,0
+EU-00657,Luxembourg,Starter,Monthly,7,69.0,13,15.9,2,1,7,0,0
+EU-00658,United Kingdom,Growth,Monthly,3,149.0,13,-31.4,1,2,5,1,1
+EU-00659,United Kingdom,Growth,Monthly,10,169.0,12,-27.1,2,0,8,1,0
+EU-00660,United Kingdom,Growth,Monthly,12,269.0,16,44.7,1,0,3,1,0
+EU-00661,Ireland,Growth,Monthly,4,149.0,7,-14.9,0,3,6,1,1
+EU-00662,Germany,Enterprise,Annual,10,441.15,14,16.4,0,0,7,1,0
+EU-00663,Ireland,Growth,Annual,4,126.65,7,47.1,1,2,6,1,0
+EU-00664,Ireland,Starter,Monthly,5,49.0,11,-1.2,2,1,6,1,0
+EU-00665,Germany,Starter,Annual,7,84.15,3,-32.8,2,0,5,1,0
+EU-00666,United Kingdom,Starter,Monthly,4,49.0,12,24.7,4,0,3,1,0
+EU-00667,Ireland,Growth,Annual,21,126.65,24,-3.8,1,0,4,1,0
+EU-00668,Ireland,Growth,Monthly,17,149.0,20,39.2,2,1,7,1,0
+EU-00669,Germany,Starter,Monthly,13,69.0,6,9.3,0,0,6,1,0
+EU-00670,Netherlands,Starter,Monthly,16,49.0,14,-1.0,1,0,8,0,1
+EU-00671,Ireland,Starter,Annual,39,143.65,11,2.4,1,1,6,1,0
+EU-00672,United Kingdom,Growth,Monthly,20,149.0,20,43.2,2,0,4,0,1
+EU-00673,United Kingdom,Starter,Annual,14,41.65,10,17.9,1,0,8,0,0
+EU-00674,United Kingdom,Starter,Monthly,15,69.0,17,-69.4,1,2,9,1,1
+EU-00675,Germany,Growth,Annual,12,143.65,20,26.8,1,0,10,1,0
+EU-00676,Germany,Starter,Annual,18,41.65,9,28.0,1,0,2,0,0
+EU-00677,Netherlands,Growth,Monthly,5,149.0,13,22.8,1,0,9,1,0
+EU-00678,United Kingdom,Starter,Monthly,4,69.0,2,19.6,1,0,8,1,0
+EU-00679,Netherlands,Starter,Annual,4,84.15,6,-53.2,0,0,4,1,0
+EU-00680,Ireland,Enterprise,Monthly,1,499.0,22,-17.8,1,3,4,1,1
+EU-00681,Germany,Growth,Monthly,12,149.0,26,16.3,4,0,5,1,0
+EU-00682,Ireland,Starter,Monthly,6,49.0,10,-56.7,1,0,7,1,1
+EU-00683,Luxembourg,Starter,Monthly,7,69.0,10,-22.2,0,0,7,1,0
+EU-00684,Ireland,Starter,Monthly,1,169.0,8,12.2,4,0,1,0,1
+EU-00685,Netherlands,Growth,Monthly,1,149.0,16,11.7,2,0,3,1,0
+EU-00686,Ireland,Starter,Monthly,2,69.0,3,-14.9,0,0,6,1,0
+EU-00687,United Kingdom,Starter,Monthly,13,99.0,8,-52.2,1,0,9,1,1
+EU-00688,Ireland,Enterprise,Annual,27,466.65,23,-50.3,1,0,6,0,0
+EU-00689,Ireland,Enterprise,Monthly,21,499.0,13,-26.1,1,0,8,0,0
+EU-00690,United Kingdom,Starter,Monthly,10,99.0,8,9.3,1,0,4,1,1
+EU-00691,Ireland,Starter,Monthly,32,169.0,8,38.8,3,0,5,1,1
+EU-00692,Germany,Starter,Monthly,4,49.0,10,8.1,3,0,9,1,0
+EU-00693,Germany,Starter,Annual,39,41.65,9,-47.1,4,0,6,0,0
+EU-00694,Ireland,Growth,Monthly,11,169.0,1,-14.7,1,0,8,1,0
+EU-00695,United Kingdom,Starter,Annual,12,41.65,9,-11.7,0,0,6,1,0
+EU-00696,Germany,Starter,Monthly,19,69.0,0,-8.1,1,0,6,1,0
+EU-00697,Netherlands,Growth,Monthly,17,149.0,18,16.3,4,0,8,1,0
+EU-00698,United Kingdom,Starter,Annual,10,41.65,3,-12.0,1,0,3,1,0
+EU-00699,Ireland,Starter,Monthly,4,169.0,9,21.3,2,0,5,0,0
+EU-00700,Luxembourg,Starter,Monthly,13,49.0,11,11.4,1,1,4,1,1
+EU-00701,Ireland,Growth,Monthly,35,149.0,5,25.5,1,0,6,0,0
+EU-00702,Ireland,Starter,Annual,8,84.15,10,5.6,2,0,4,1,0
+EU-00703,Netherlands,Growth,Monthly,9,169.0,4,-35.4,4,3,4,1,1
+EU-00704,United Kingdom,Growth,Monthly,1,149.0,7,-7.7,2,0,8,0,0
+EU-00705,Luxembourg,Starter,Monthly,1,99.0,1,0.5,3,1,5,1,1
+EU-00706,Germany,Starter,Monthly,12,49.0,7,-26.5,1,0,5,1,0
+EU-00707,Luxembourg,Starter,Monthly,2,49.0,10,-32.2,1,0,8,1,1
+EU-00708,Germany,Growth,Monthly,44,169.0,19,-23.8,3,0,7,1,0
+EU-00709,Germany,Enterprise,Monthly,1,499.0,16,-17.2,1,0,6,1,0
+EU-00710,Luxembourg,Starter,Monthly,5,49.0,3,-18.0,1,0,4,1,1
+EU-00711,Netherlands,Starter,Monthly,46,49.0,10,-25.5,2,0,4,1,0
+EU-00712,Ireland,Growth,Monthly,7,149.0,15,-8.6,0,0,6,1,0
+EU-00713,United Kingdom,Growth,Annual,22,143.65,16,-30.4,1,0,6,1,0
+EU-00714,Germany,Growth,Monthly,18,149.0,10,1.5,1,1,5,1,0
+EU-00715,Ireland,Starter,Annual,19,58.65,11,-24.3,3,0,5,1,1
+EU-00716,Ireland,Growth,Annual,7,143.65,14,10.9,2,0,5,1,0
+EU-00717,Netherlands,Growth,Annual,1,169.15,13,-28.3,2,0,8,1,0
+EU-00718,Germany,Starter,Monthly,7,69.0,11,-14.8,1,1,7,0,1
+EU-00719,United Kingdom,Growth,Annual,15,228.65,19,-8.5,2,1,4,1,0
+EU-00720,Germany,Starter,Monthly,16,49.0,13,-37.2,2,0,7,1,0
+EU-00721,United Kingdom,Starter,Monthly,12,99.0,3,19.7,3,0,3,1,0
+EU-00722,United Kingdom,Growth,Monthly,5,149.0,14,-67.6,4,0,3,0,1
+EU-00723,Ireland,Starter,Annual,45,41.65,10,-25.0,3,2,3,1,0
+EU-00724,United Kingdom,Starter,Annual,15,58.65,2,-1.8,1,2,6,1,0
+EU-00725,Netherlands,Growth,Annual,20,228.65,5,-33.8,1,0,5,1,0
+EU-00726,United Kingdom,Starter,Monthly,15,69.0,8,-50.1,2,0,7,1,1
+EU-00727,Ireland,Starter,Annual,21,41.65,13,25.3,1,0,2,1,0
+EU-00728,Germany,Growth,Annual,48,169.15,7,-26.2,1,0,7,1,0
+EU-00729,Germany,Growth,Monthly,5,149.0,17,25.0,3,0,10,1,0
+EU-00730,United Kingdom,Growth,Annual,26,126.65,18,-17.0,0,3,10,1,0
+EU-00731,Germany,Enterprise,Annual,10,424.15,29,27.5,1,0,6,0,0
+EU-00732,Ireland,Growth,Annual,56,126.65,19,-11.1,1,0,7,1,0
+EU-00733,Germany,Growth,Annual,26,169.15,5,-60.6,1,0,8,1,0
+EU-00734,Ireland,Starter,Monthly,5,69.0,9,-32.0,2,0,6,1,0
+EU-00735,Germany,Growth,Monthly,4,149.0,7,-7.1,1,0,8,1,0
+EU-00736,Germany,Starter,Monthly,13,69.0,11,-13.1,1,2,6,1,1
+EU-00737,Germany,Starter,Monthly,5,69.0,15,-36.7,0,0,5,1,0
+EU-00738,Netherlands,Growth,Annual,18,126.65,19,17.6,1,0,7,1,0
+EU-00739,Germany,Growth,Monthly,21,199.0,11,-26.2,2,0,8,1,0
+EU-00740,United Kingdom,Growth,Annual,41,143.65,15,-11.1,1,0,7,1,0
+EU-00741,Luxembourg,Starter,Monthly,7,99.0,12,-45.1,1,1,4,0,1
+EU-00742,Germany,Enterprise,Annual,60,424.15,19,-32.2,2,0,8,1,0
+EU-00743,Ireland,Starter,Monthly,9,49.0,0,19.3,1,1,9,1,0
+EU-00744,Netherlands,Growth,Annual,33,228.65,12,-3.4,3,0,4,1,0
+EU-00745,Germany,Starter,Monthly,17,99.0,7,51.6,4,0,2,0,0
+EU-00746,Germany,Starter,Monthly,18,49.0,9,17.0,5,0,1,1,1
+EU-00747,Ireland,Growth,Annual,24,143.65,17,10.7,2,0,8,1,0
+EU-00748,United Kingdom,Starter,Monthly,2,49.0,1,-90.0,4,1,2,1,1
+EU-00749,Netherlands,Enterprise,Annual,20,424.15,12,-46.0,2,1,3,0,0
+EU-00750,United Kingdom,Enterprise,Annual,27,424.15,32,-41.2,3,0,6,1,0
+EU-00751,Luxembourg,Starter,Monthly,5,169.0,10,-9.8,4,0,4,1,0
+EU-00752,Germany,Starter,Monthly,9,49.0,4,-14.7,2,0,4,1,1
+EU-00753,Netherlands,Starter,Monthly,4,49.0,9,-19.6,2,1,4,0,1
+EU-00754,Ireland,Growth,Monthly,14,169.0,12,25.7,3,1,3,1,1
+EU-00755,Netherlands,Starter,Monthly,12,99.0,7,-10.6,1,0,4,0,1
+EU-00756,Germany,Starter,Monthly,8,49.0,4,15.5,2,0,6,1,0
+EU-00757,Netherlands,Growth,Monthly,15,269.0,20,-56.4,1,0,8,0,0
+EU-00758,Luxembourg,Enterprise,Annual,14,424.15,36,-29.7,0,0,6,1,0
+EU-00759,Ireland,Growth,Monthly,36,149.0,23,-20.7,2,0,7,1,0
+EU-00760,Luxembourg,Growth,Annual,18,126.65,13,6.4,4,0,3,0,0
+EU-00761,United Kingdom,Starter,Monthly,14,99.0,7,-2.9,1,0,8,1,0
+EU-00762,Netherlands,Growth,Monthly,12,149.0,2,59.7,1,0,8,1,0
+EU-00763,Germany,Starter,Monthly,20,99.0,6,40.7,2,1,1,1,1
+EU-00764,United Kingdom,Starter,Monthly,3,49.0,16,-23.4,1,1,9,1,0
+EU-00765,Germany,Growth,Monthly,7,199.0,9,-32.0,1,0,7,1,0
+EU-00766,United Kingdom,Starter,Monthly,13,49.0,16,-10.5,3,0,5,1,0
+EU-00767,Ireland,Starter,Monthly,18,49.0,6,39.5,0,0,6,1,0
+EU-00768,Netherlands,Growth,Monthly,16,199.0,25,-19.0,1,0,7,1,0
+EU-00769,Germany,Growth,Annual,18,143.65,8,4.7,3,1,5,1,0
+EU-00770,Netherlands,Growth,Monthly,22,149.0,16,17.4,1,0,6,0,0
+EU-00771,United Kingdom,Growth,Monthly,34,199.0,18,-15.0,1,0,1,1,0
+EU-00772,Ireland,Growth,Monthly,6,149.0,17,36.1,0,0,9,1,0
+EU-00773,Ireland,Starter,Monthly,10,49.0,13,47.5,3,0,6,1,0
+EU-00774,Netherlands,Growth,Monthly,8,149.0,10,-23.1,2,0,6,1,0
+EU-00775,Netherlands,Starter,Monthly,3,49.0,10,-25.3,2,1,5,1,0
+EU-00776,Ireland,Enterprise,Annual,18,441.15,47,-18.9,2,0,5,1,0
+EU-00777,Netherlands,Enterprise,Annual,21,441.15,22,57.9,0,0,10,1,0
+EU-00778,Germany,Starter,Monthly,9,99.0,13,-19.9,2,0,6,0,1
+EU-00779,United Kingdom,Starter,Monthly,6,49.0,8,11.4,3,0,3,1,1
+EU-00780,Germany,Starter,Monthly,9,49.0,7,-32.3,3,0,6,1,1
+EU-00781,Ireland,Enterprise,Annual,6,466.65,48,-29.9,1,2,3,1,0
+EU-00782,Ireland,Starter,Monthly,1,49.0,9,-67.6,2,0,4,1,0
+EU-00783,United Kingdom,Growth,Monthly,13,199.0,1,15.1,0,0,5,0,0
+EU-00784,United Kingdom,Growth,Monthly,1,149.0,14,30.3,0,0,7,1,0
+EU-00785,Ireland,Starter,Monthly,1,49.0,7,14.9,2,0,8,1,0
+EU-00786,Netherlands,Starter,Monthly,7,69.0,8,-35.3,2,2,9,1,0
+EU-00787,Netherlands,Starter,Monthly,4,49.0,13,18.4,3,2,4,1,1
+EU-00788,Ireland,Growth,Annual,22,126.65,15,-74.8,2,0,3,1,0
+EU-00789,Luxembourg,Growth,Monthly,9,149.0,20,-49.0,1,0,3,1,1
+EU-00790,Netherlands,Starter,Monthly,2,49.0,10,5.0,1,0,6,1,0
+EU-00791,Germany,Starter,Monthly,15,69.0,4,-59.2,2,0,3,1,1
+EU-00792,Netherlands,Growth,Annual,10,169.15,23,-14.1,2,0,8,1,0
+EU-00793,United Kingdom,Growth,Annual,37,143.65,22,-16.0,0,3,5,1,0
+EU-00794,United Kingdom,Growth,Annual,22,143.65,23,-7.2,2,0,3,0,0
+EU-00795,United Kingdom,Starter,Monthly,2,99.0,1,-27.5,1,0,4,1,1
+EU-00796,United Kingdom,Starter,Annual,14,58.65,2,5.4,1,0,9,1,0
+EU-00797,Ireland,Starter,Monthly,3,69.0,4,20.7,2,0,10,1,0
+EU-00798,Netherlands,Starter,Monthly,23,49.0,5,-38.3,3,1,6,1,1
+EU-00799,United Kingdom,Growth,Annual,47,126.65,14,10.3,1,0,6,0,0
+EU-00800,Netherlands,Growth,Annual,7,143.65,18,23.9,2,0,4,1,0
+EU-00801,Germany,Starter,Monthly,9,49.0,8,-27.0,0,0,10,1,0
+EU-00802,Ireland,Growth,Annual,22,143.65,16,-28.8,1,0,6,1,0
+EU-00803,Netherlands,Growth,Monthly,11,149.0,16,6.6,4,0,2,0,0
+EU-00804,United Kingdom,Enterprise,Annual,27,424.15,34,16.6,2,1,5,1,0
+EU-00805,United Kingdom,Starter,Monthly,8,49.0,13,19.9,2,2,6,1,0
+EU-00806,Germany,Growth,Annual,60,126.65,17,11.9,0,0,7,1,0
+EU-00807,United Kingdom,Starter,Monthly,1,49.0,14,80.0,2,1,7,1,1
+EU-00808,Netherlands,Growth,Monthly,8,149.0,11,-21.4,3,2,2,1,0
+EU-00809,Ireland,Growth,Monthly,11,149.0,18,-16.1,0,0,7,1,0
+EU-00810,Ireland,Starter,Monthly,7,49.0,1,-22.8,3,2,5,0,1
+EU-00811,Germany,Growth,Annual,26,126.65,7,-43.8,3,1,3,1,0
+EU-00812,Germany,Growth,Annual,8,228.65,11,-15.1,1,0,6,1,0
+EU-00813,Netherlands,Starter,Annual,17,41.65,8,-2.7,1,0,6,1,0
+EU-00814,United Kingdom,Starter,Monthly,11,49.0,11,36.6,2,0,4,1,0
+EU-00815,Germany,Growth,Monthly,2,149.0,19,-48.2,0,2,8,0,1
+EU-00816,Germany,Starter,Monthly,5,99.0,16,-57.7,1,0,5,1,1
+EU-00817,United Kingdom,Enterprise,Annual,43,424.15,25,-20.6,1,3,8,1,0
+EU-00818,United Kingdom,Starter,Monthly,11,49.0,10,-47.2,1,0,6,1,1
+EU-00819,United Kingdom,Enterprise,Annual,8,424.15,40,23.2,1,0,5,1,0
+EU-00820,Netherlands,Growth,Monthly,18,149.0,12,-27.7,2,0,8,1,0
+EU-00821,Germany,Starter,Monthly,1,49.0,10,-28.2,0,0,6,1,0
+EU-00822,United Kingdom,Enterprise,Monthly,12,499.0,15,-22.3,3,0,6,1,1
+EU-00823,United Kingdom,Starter,Monthly,8,49.0,14,-36.5,0,0,6,1,0
+EU-00824,Netherlands,Growth,Monthly,11,149.0,19,-65.5,0,0,6,1,0
+EU-00825,Ireland,Starter,Monthly,15,69.0,5,36.6,1,0,3,1,0
+EU-00826,United Kingdom,Growth,Annual,12,126.65,22,-0.7,3,0,7,1,0
+EU-00827,Ireland,Growth,Monthly,12,199.0,27,52.5,2,3,5,1,1
+EU-00828,Germany,Starter,Monthly,19,49.0,5,-2.0,2,2,8,1,0
+EU-00829,United Kingdom,Starter,Monthly,19,99.0,17,4.9,0,0,6,1,0
+EU-00830,Ireland,Starter,Monthly,6,49.0,9,-15.5,5,0,4,1,1
+EU-00831,Ireland,Growth,Monthly,14,169.0,12,-19.1,3,0,8,1,1
+EU-00832,United Kingdom,Starter,Monthly,25,99.0,6,12.5,0,2,7,1,0
+EU-00833,Luxembourg,Growth,Annual,21,126.65,6,32.6,2,0,7,1,0
+EU-00834,Ireland,Starter,Annual,20,58.65,8,17.1,2,0,3,1,0
+EU-00835,Ireland,Starter,Annual,16,41.65,4,18.1,4,2,2,1,0
+EU-00836,Ireland,Growth,Annual,7,228.65,11,28.2,4,0,4,1,0
+EU-00837,Germany,Starter,Monthly,15,49.0,10,20.1,2,0,4,1,0
+EU-00838,Netherlands,Starter,Annual,17,41.65,1,3.2,0,0,7,1,0
+EU-00839,United Kingdom,Growth,Annual,21,126.65,16,69.1,3,1,7,1,0
+EU-00840,Ireland,Enterprise,Annual,19,466.65,41,-47.3,2,2,1,1,0
+EU-00841,Ireland,Growth,Annual,11,169.15,13,-22.4,1,0,6,1,0
+EU-00842,Ireland,Enterprise,Annual,14,424.15,32,34.9,2,0,5,1,0
+EU-00843,Netherlands,Growth,Monthly,8,149.0,29,31.8,3,2,2,1,1
+EU-00844,Netherlands,Growth,Annual,27,169.15,16,44.8,1,0,6,1,0
+EU-00845,United Kingdom,Starter,Monthly,13,49.0,1,12.5,2,3,8,1,1
+EU-00846,Ireland,Growth,Monthly,7,199.0,3,31.6,0,0,4,1,0
+EU-00847,United Kingdom,Growth,Annual,13,143.65,17,-26.0,0,1,3,1,1
+EU-00848,Germany,Growth,Monthly,22,149.0,3,-45.3,1,0,7,1,0
+EU-00849,Luxembourg,Starter,Annual,11,58.65,17,-10.1,0,0,7,1,1
+EU-00850,United Kingdom,Growth,Annual,39,143.65,14,-27.3,1,0,4,0,0
+EU-00851,Ireland,Growth,Monthly,3,199.0,23,-0.4,3,0,3,1,0
+EU-00852,Netherlands,Enterprise,Annual,14,441.15,29,-1.4,0,0,9,1,0
+EU-00853,United Kingdom,Enterprise,Annual,13,424.15,35,-28.5,0,0,5,1,0
+EU-00854,Ireland,Starter,Monthly,8,49.0,8,-28.0,1,0,8,1,1
+EU-00855,United Kingdom,Growth,Annual,22,126.65,9,32.8,3,0,1,1,0
+EU-00856,Luxembourg,Starter,Monthly,15,49.0,8,-0.6,1,0,6,1,0
+EU-00857,Germany,Growth,Monthly,27,169.0,17,-15.0,4,0,4,1,0
+EU-00858,United Kingdom,Growth,Annual,20,126.65,19,-27.1,2,3,7,1,0
+EU-00859,Netherlands,Enterprise,Annual,17,424.15,43,-24.5,3,0,5,1,0
+EU-00860,United Kingdom,Growth,Monthly,11,149.0,17,0.3,1,0,6,1,0
+EU-00861,Netherlands,Starter,Monthly,6,49.0,11,-43.3,1,0,4,1,1
+EU-00862,Netherlands,Starter,Annual,13,41.65,7,-16.1,0,0,7,1,0
+EU-00863,Luxembourg,Starter,Monthly,1,49.0,3,-16.2,0,0,9,1,0
+EU-00864,United Kingdom,Growth,Annual,19,143.65,11,-9.1,3,1,2,1,0
+EU-00865,United Kingdom,Growth,Monthly,9,169.0,17,0.8,2,0,4,1,0
+EU-00866,Ireland,Starter,Annual,13,58.65,6,-19.9,2,3,7,0,1
+EU-00867,Germany,Enterprise,Monthly,3,499.0,25,51.6,1,0,7,1,0
+EU-00868,Ireland,Enterprise,Annual,27,424.15,20,-41.6,2,0,6,1,0
+EU-00869,Netherlands,Starter,Monthly,16,49.0,10,-34.3,1,0,6,1,0
+EU-00870,Netherlands,Growth,Annual,26,126.65,12,0.5,1,0,6,1,0
+EU-00871,Germany,Starter,Monthly,4,69.0,3,-11.5,1,2,4,0,1
+EU-00872,Germany,Growth,Monthly,15,149.0,26,-35.1,1,0,5,1,0
+EU-00873,Netherlands,Growth,Annual,47,126.65,23,8.0,0,0,8,1,0
+EU-00874,United Kingdom,Growth,Annual,16,143.65,8,-13.4,2,0,10,1,0
+EU-00875,Ireland,Starter,Annual,25,58.65,7,19.9,2,0,3,0,0
+EU-00876,Netherlands,Starter,Monthly,2,99.0,10,40.2,2,0,8,1,0
+EU-00877,United Kingdom,Enterprise,Annual,30,466.65,24,19.6,2,0,5,1,0
+EU-00878,United Kingdom,Starter,Monthly,15,99.0,9,3.7,2,0,4,1,0
+EU-00879,Ireland,Enterprise,Annual,12,466.65,23,12.5,0,0,3,1,0
+EU-00880,Ireland,Starter,Monthly,13,69.0,5,55.3,1,0,6,1,0
+EU-00881,United Kingdom,Growth,Annual,13,126.65,18,-1.9,2,0,5,0,0
+EU-00882,United Kingdom,Starter,Annual,17,84.15,9,-11.7,3,0,3,1,0
+EU-00883,Germany,Growth,Monthly,5,149.0,14,-20.2,1,0,3,1,0
+EU-00884,Luxembourg,Starter,Monthly,1,49.0,8,21.9,3,1,4,1,0
+EU-00885,Germany,Growth,Monthly,14,169.0,16,2.8,3,0,4,1,0
+EU-00886,United Kingdom,Starter,Annual,11,41.65,12,-17.6,1,0,7,1,0
+EU-00887,Ireland,Starter,Monthly,6,69.0,3,-52.2,2,0,9,1,0
+EU-00888,Netherlands,Enterprise,Monthly,3,499.0,29,-13.8,1,0,6,1,0
+EU-00889,Luxembourg,Growth,Annual,20,126.65,11,-13.8,2,0,10,1,0
+EU-00890,United Kingdom,Growth,Annual,14,228.65,12,-3.9,2,0,10,1,0
+EU-00891,Netherlands,Growth,Annual,14,126.65,10,9.2,1,0,5,1,0
+EU-00892,Germany,Enterprise,Annual,20,466.65,12,-20.5,0,0,5,1,0
+EU-00893,Netherlands,Growth,Monthly,10,149.0,12,-35.7,3,0,7,1,1
+EU-00894,Ireland,Enterprise,Monthly,4,499.0,19,-5.5,0,0,5,1,0
+EU-00895,Ireland,Growth,Monthly,7,169.0,21,5.2,2,1,7,1,0
+EU-00896,Germany,Starter,Monthly,4,69.0,0,-47.4,1,1,7,1,1
+EU-00897,Netherlands,Starter,Monthly,2,169.0,5,31.8,1,0,9,1,0
+EU-00898,United Kingdom,Enterprise,Monthly,23,499.0,29,-11.5,1,0,6,1,0
+EU-00899,United Kingdom,Enterprise,Annual,30,466.65,46,-0.2,1,2,4,1,0
+EU-00900,Netherlands,Growth,Annual,15,126.65,14,-27.2,0,0,5,1,0
+EU-00901,Netherlands,Growth,Monthly,14,149.0,11,-4.8,2,0,7,0,0
+EU-00902,Germany,Starter,Annual,13,41.65,13,5.2,2,1,4,1,0
+EU-00903,United Kingdom,Starter,Monthly,14,69.0,7,4.6,2,0,7,1,0
+EU-00904,United Kingdom,Growth,Monthly,1,149.0,23,6.3,5,0,7,1,1
+EU-00905,United Kingdom,Starter,Monthly,5,69.0,14,0.1,1,2,5,1,1
+EU-00906,Netherlands,Growth,Monthly,5,199.0,22,15.0,1,0,6,1,0
+EU-00907,Netherlands,Growth,Annual,12,126.65,16,-27.0,1,0,6,1,0
+EU-00908,Germany,Starter,Monthly,2,49.0,7,14.3,5,0,7,1,0
+EU-00909,Ireland,Starter,Monthly,7,49.0,11,-50.6,1,0,5,1,0
+EU-00910,Ireland,Growth,Monthly,14,169.0,12,-26.3,2,0,7,1,0
+EU-00911,United Kingdom,Starter,Annual,10,41.65,14,0.7,0,0,7,1,0
+EU-00912,Netherlands,Starter,Monthly,1,49.0,12,-49.1,0,0,10,1,0
+EU-00913,United Kingdom,Growth,Monthly,5,149.0,17,-63.8,2,3,6,1,1
+EU-00914,Luxembourg,Growth,Monthly,1,269.0,24,24.5,2,0,6,1,0
+EU-00915,Ireland,Starter,Annual,16,41.65,8,-2.5,0,0,7,1,0
+EU-00916,Ireland,Growth,Monthly,2,199.0,20,-12.1,1,0,10,1,0
+EU-00917,Netherlands,Growth,Monthly,16,149.0,23,-17.6,3,0,5,1,0
+EU-00918,United Kingdom,Starter,Monthly,18,169.0,6,-27.1,2,0,5,1,0
+EU-00919,United Kingdom,Growth,Monthly,5,149.0,20,-13.6,2,0,5,1,0
+EU-00920,United Kingdom,Starter,Monthly,1,69.0,7,-13.7,1,0,10,1,0
+EU-00921,Germany,Starter,Monthly,25,99.0,13,-15.5,2,3,7,1,1
+EU-00922,Germany,Enterprise,Annual,17,424.15,32,19.8,2,0,2,0,0
+EU-00923,Ireland,Starter,Annual,14,41.65,9,-17.0,2,0,4,1,0
+EU-00924,Germany,Starter,Annual,27,84.15,7,-19.3,3,1,6,1,1
+EU-00925,Netherlands,Growth,Monthly,43,199.0,14,-18.7,2,0,3,1,0
+EU-00926,Ireland,Enterprise,Annual,24,424.15,3,-38.6,1,0,10,1,0
+EU-00927,Netherlands,Growth,Annual,12,228.65,21,-32.8,2,1,7,1,0
+EU-00928,Ireland,Starter,Monthly,10,99.0,4,-13.3,0,0,7,1,0
+EU-00929,Ireland,Starter,Annual,9,41.65,13,22.1,3,0,6,0,0
+EU-00930,Germany,Starter,Monthly,8,169.0,8,-26.2,1,0,4,1,1
+EU-00931,Netherlands,Starter,Monthly,7,49.0,2,0.5,1,0,8,1,0
+EU-00932,Ireland,Starter,Monthly,13,49.0,1,18.3,2,0,1,1,1
+EU-00933,United Kingdom,Enterprise,Monthly,17,499.0,26,10.5,0,0,7,1,0
+EU-00934,Netherlands,Starter,Monthly,1,69.0,8,-11.2,2,0,7,1,0
+EU-00935,United Kingdom,Enterprise,Annual,9,424.15,56,-17.7,3,0,8,1,0
+EU-00936,Ireland,Starter,Annual,13,143.65,10,-52.7,1,0,7,1,0
+EU-00937,United Kingdom,Starter,Monthly,10,169.0,9,-3.5,1,1,6,1,0
+EU-00938,Luxembourg,Growth,Monthly,24,199.0,26,2.6,3,0,2,1,1
+EU-00939,United Kingdom,Starter,Monthly,6,49.0,5,-20.6,0,0,7,1,0
+EU-00940,Ireland,Growth,Annual,18,143.65,15,11.3,3,0,7,1,0
+EU-00941,United Kingdom,Growth,Monthly,27,149.0,13,-38.6,3,0,5,1,0
+EU-00942,Germany,Growth,Annual,18,126.65,15,40.8,2,0,7,1,0
+EU-00943,United Kingdom,Growth,Annual,34,126.65,11,-15.9,0,0,9,1,0
+EU-00944,United Kingdom,Starter,Annual,24,84.15,6,-10.8,2,0,10,1,0
+EU-00945,Netherlands,Enterprise,Annual,22,441.15,27,-7.5,1,0,6,1,0
+EU-00946,Netherlands,Starter,Monthly,8,69.0,10,-19.9,2,0,6,0,1
+EU-00947,Luxembourg,Growth,Monthly,4,169.0,16,-3.0,3,0,6,1,0
+EU-00948,Germany,Growth,Annual,18,126.65,22,22.7,3,0,4,1,0
+EU-00949,Germany,Starter,Annual,13,41.65,9,21.3,2,0,5,1,0
+EU-00950,Ireland,Enterprise,Annual,52,466.65,40,-33.2,2,0,5,1,0
+EU-00951,United Kingdom,Enterprise,Annual,41,466.65,21,21.9,2,3,5,1,1
+EU-00952,Netherlands,Starter,Monthly,12,49.0,1,41.5,3,0,9,0,0
+EU-00953,Luxembourg,Growth,Annual,30,126.65,19,-9.0,1,0,8,1,0
+EU-00954,Germany,Starter,Monthly,8,49.0,2,-4.7,2,0,3,1,0
+EU-00955,United Kingdom,Growth,Monthly,19,169.0,7,-24.0,3,0,6,1,0
+EU-00956,Germany,Starter,Monthly,8,49.0,16,0.3,1,0,3,1,0
+EU-00957,Germany,Growth,Annual,35,143.65,11,14.8,1,0,5,1,0
+EU-00958,Ireland,Starter,Monthly,11,69.0,14,31.0,0,0,8,0,0
+EU-00959,Ireland,Starter,Annual,29,41.65,14,17.8,4,0,5,1,0
+EU-00960,United Kingdom,Growth,Monthly,4,149.0,17,-26.2,1,0,5,1,0
+EU-00961,Luxembourg,Starter,Monthly,13,99.0,11,40.0,2,0,1,1,0
+EU-00962,Netherlands,Starter,Monthly,5,99.0,12,-17.6,2,0,4,1,1
+EU-00963,Germany,Growth,Annual,13,143.65,0,26.1,0,0,5,1,0
+EU-00964,Germany,Growth,Monthly,6,169.0,5,-12.0,2,0,3,1,1
+EU-00965,Luxembourg,Starter,Monthly,2,49.0,10,-11.7,2,0,7,1,0
+EU-00966,Luxembourg,Enterprise,Annual,32,466.65,14,19.0,1,0,5,1,0
+EU-00967,United Kingdom,Enterprise,Annual,22,441.15,44,35.2,3,0,6,1,0
+EU-00968,Ireland,Growth,Monthly,4,149.0,7,-5.6,0,0,7,1,0
+EU-00969,United Kingdom,Growth,Annual,19,126.65,28,-1.0,2,0,4,0,0
+EU-00970,Netherlands,Starter,Monthly,23,69.0,14,-5.7,5,0,6,1,0
+EU-00971,United Kingdom,Starter,Monthly,7,69.0,11,-36.2,1,1,5,1,0
+EU-00972,United Kingdom,Enterprise,Monthly,33,499.0,19,14.1,1,2,5,1,0
+EU-00973,United Kingdom,Starter,Monthly,6,49.0,6,-23.6,3,0,6,0,1
+EU-00974,United Kingdom,Growth,Monthly,21,149.0,6,62.3,0,0,5,1,0
+EU-00975,Germany,Starter,Monthly,12,69.0,9,3.7,1,1,8,0,1
+EU-00976,Germany,Growth,Monthly,12,269.0,22,-3.5,1,0,8,1,0
+EU-00977,Germany,Enterprise,Annual,23,526.15,39,-22.9,0,0,4,1,0
+EU-00978,Luxembourg,Growth,Annual,5,126.65,19,-10.2,2,0,4,1,0
+EU-00979,Germany,Growth,Monthly,9,169.0,9,-3.6,2,2,5,1,0
+EU-00980,United Kingdom,Growth,Monthly,20,149.0,13,-51.8,3,2,3,1,1
+EU-00981,Ireland,Starter,Monthly,7,49.0,5,11.0,2,1,5,1,1
+EU-00982,Germany,Starter,Monthly,12,49.0,2,32.6,5,0,1,1,1
+EU-00983,United Kingdom,Growth,Monthly,20,169.0,16,7.3,1,0,7,0,0
+EU-00984,Ireland,Starter,Monthly,4,49.0,11,-18.2,4,0,3,1,0
+EU-00985,United Kingdom,Starter,Annual,18,58.65,7,0.5,2,2,1,0,1
+EU-00986,Germany,Growth,Annual,31,169.15,14,21.9,4,0,3,1,0
+EU-00987,United Kingdom,Starter,Monthly,4,99.0,7,-7.7,1,0,4,1,1
+EU-00988,Luxembourg,Growth,Monthly,4,269.0,13,31.2,2,0,6,1,0
+EU-00989,Ireland,Starter,Monthly,4,49.0,11,5.7,1,0,6,0,0
+EU-00990,Germany,Growth,Annual,18,143.65,26,-48.8,1,0,2,1,0
+EU-00991,Ireland,Starter,Monthly,4,99.0,7,-26.9,2,0,4,0,0
+EU-00992,Germany,Enterprise,Monthly,3,519.0,31,-54.1,6,0,7,0,1
+EU-00993,United Kingdom,Starter,Monthly,5,99.0,3,12.3,0,0,6,0,0
+EU-00994,Luxembourg,Starter,Annual,7,58.65,15,14.4,2,0,10,1,0
+EU-00995,Germany,Growth,Annual,38,143.65,10,-18.8,4,0,1,1,0
+EU-00996,Luxembourg,Starter,Monthly,7,49.0,10,-9.5,0,0,6,1,1
+EU-00997,Ireland,Starter,Monthly,5,49.0,12,-24.0,1,0,9,1,0
+EU-00998,Luxembourg,Starter,Monthly,19,69.0,14,20.3,1,0,5,1,0
+EU-00999,Netherlands,Enterprise,Annual,19,441.15,22,-33.9,1,0,8,1,0
+EU-01000,Ireland,Growth,Monthly,2,149.0,19,-5.8,1,0,7,1,0
+EU-01001,Ireland,Enterprise,Annual,5,441.15,14,-24.7,2,0,4,1,0
+EU-01002,Germany,Growth,Annual,27,169.15,9,-0.2,0,0,10,0,0
+EU-01003,Germany,Starter,Annual,29,41.65,8,53.8,1,0,7,1,0
+EU-01004,United Kingdom,Growth,Monthly,18,149.0,17,-5.2,2,1,4,1,0
+EU-01005,Germany,Growth,Annual,19,143.65,16,-0.3,1,1,2,1,0
+EU-01006,United Kingdom,Starter,Monthly,7,69.0,6,-0.2,3,0,2,1,0
+EU-01007,Netherlands,Starter,Monthly,9,69.0,15,0.8,1,0,6,1,0
+EU-01008,Germany,Starter,Annual,36,41.65,6,-24.8,0,0,5,1,0
+EU-01009,Ireland,Starter,Monthly,11,49.0,15,23.2,2,0,4,1,0
+EU-01010,United Kingdom,Growth,Monthly,6,149.0,13,-5.7,1,0,5,0,0
+EU-01011,United Kingdom,Growth,Annual,10,126.65,16,-7.0,0,0,8,1,0
+EU-01012,Germany,Enterprise,Annual,38,526.15,37,15.9,1,0,7,1,0
+EU-01013,United Kingdom,Starter,Monthly,10,49.0,16,-14.7,1,0,10,1,1
+EU-01014,United Kingdom,Growth,Monthly,2,199.0,13,-6.0,1,0,4,1,0
+EU-01015,United Kingdom,Starter,Monthly,29,99.0,6,-8.5,0,1,8,1,0
+EU-01016,Netherlands,Starter,Annual,17,41.65,16,19.4,3,0,2,1,0
+EU-01017,Germany,Starter,Monthly,15,49.0,9,24.1,4,0,6,0,1
+EU-01018,Germany,Starter,Monthly,5,99.0,5,16.0,4,0,8,0,1
+EU-01019,Ireland,Starter,Annual,28,84.15,12,14.5,1,0,4,1,0
+EU-01020,United Kingdom,Enterprise,Annual,23,424.15,18,-8.9,2,1,5,1,0
+EU-01021,Luxembourg,Growth,Annual,52,169.15,4,5.2,3,0,8,1,0
+EU-01022,Ireland,Starter,Annual,9,41.65,9,9.4,1,0,6,0,0
+EU-01023,Germany,Growth,Annual,49,169.15,24,-2.4,0,0,4,1,0
+EU-01024,Netherlands,Growth,Annual,22,169.15,13,0.3,0,0,8,1,0
+EU-01025,Germany,Growth,Monthly,18,149.0,17,20.2,1,1,5,1,0
+EU-01026,Netherlands,Starter,Annual,60,58.65,15,-26.3,1,0,2,1,0
+EU-01027,Netherlands,Starter,Monthly,37,49.0,14,-54.5,1,0,5,0,0
+EU-01028,United Kingdom,Starter,Monthly,20,49.0,7,15.9,0,0,8,1,0
+EU-01029,Germany,Growth,Annual,9,143.65,16,-15.1,2,0,4,1,0
+EU-01030,Luxembourg,Starter,Annual,59,41.65,15,40.6,2,0,5,1,0
+EU-01031,Germany,Starter,Monthly,3,49.0,3,18.6,2,1,7,0,1
+EU-01032,Ireland,Growth,Monthly,14,149.0,18,31.2,1,1,3,1,1
+EU-01033,United Kingdom,Starter,Monthly,8,69.0,13,-8.1,1,0,9,1,0
+EU-01034,Germany,Starter,Annual,6,58.65,8,-2.2,1,1,6,1,0
+EU-01035,Netherlands,Growth,Monthly,7,149.0,18,-8.4,2,0,4,0,0
+EU-01036,Netherlands,Growth,Monthly,16,169.0,9,5.3,3,0,5,1,0
+EU-01037,United Kingdom,Starter,Monthly,18,69.0,9,-30.3,2,0,5,1,1
+EU-01038,Ireland,Starter,Monthly,17,69.0,13,-6.6,0,1,10,0,0
+EU-01039,Ireland,Enterprise,Annual,34,424.15,20,-16.8,2,0,5,0,0
+EU-01040,Ireland,Starter,Monthly,12,169.0,15,41.6,3,0,7,0,0
+EU-01041,Germany,Starter,Monthly,12,69.0,4,-30.0,1,0,7,1,1
+EU-01042,Ireland,Growth,Monthly,2,199.0,12,-38.3,0,0,5,0,0
+EU-01043,Ireland,Enterprise,Annual,17,424.15,20,10.0,1,0,4,0,0
+EU-01044,Ireland,Starter,Monthly,6,49.0,14,47.5,5,0,5,0,1
+EU-01045,Luxembourg,Starter,Monthly,15,49.0,10,3.8,2,0,3,1,0
+EU-01046,Ireland,Starter,Monthly,13,99.0,9,-42.2,2,0,5,1,0
+EU-01047,Netherlands,Enterprise,Annual,4,424.15,42,-37.2,2,0,7,1,0
+EU-01048,Ireland,Growth,Monthly,10,149.0,15,-6.0,1,1,5,1,0
+EU-01049,Germany,Starter,Monthly,9,49.0,13,17.9,2,2,9,1,0
+EU-01050,Luxembourg,Starter,Monthly,8,69.0,3,-20.4,1,0,5,1,0
+EU-01051,Ireland,Growth,Monthly,17,199.0,11,-37.6,3,0,6,1,1
+EU-01052,United Kingdom,Starter,Monthly,8,69.0,11,29.9,2,0,7,0,0
+EU-01053,United Kingdom,Growth,Annual,6,126.65,25,-38.8,2,1,5,1,1
+EU-01054,United Kingdom,Starter,Monthly,25,169.0,6,-31.6,1,0,9,1,1
+EU-01055,Netherlands,Growth,Monthly,9,199.0,20,13.0,0,2,7,1,0
+EU-01056,Ireland,Growth,Annual,20,126.65,12,-32.0,1,0,3,1,0
+EU-01057,United Kingdom,Growth,Annual,17,143.65,8,22.6,1,2,2,0,0
+EU-01058,Germany,Growth,Annual,19,126.65,26,2.4,2,3,4,1,0
+EU-01059,Ireland,Starter,Monthly,17,49.0,4,7.9,0,1,5,1,0
+EU-01060,United Kingdom,Growth,Monthly,29,149.0,18,-10.7,1,0,4,1,0
+EU-01061,Netherlands,Starter,Monthly,6,49.0,10,44.5,2,0,6,0,0
+EU-01062,United Kingdom,Growth,Monthly,23,149.0,12,-24.5,2,1,6,0,0
+EU-01063,United Kingdom,Starter,Monthly,5,49.0,9,9.4,0,0,7,1,0
+EU-01064,Netherlands,Growth,Annual,28,126.65,0,7.5,5,0,3,1,0
+EU-01065,United Kingdom,Starter,Annual,18,41.65,7,10.2,1,0,8,1,0
+EU-01066,Ireland,Growth,Monthly,3,149.0,15,-23.0,0,0,5,1,0
+EU-01067,Germany,Enterprise,Monthly,13,519.0,42,-5.3,0,0,9,1,1
+EU-01068,Luxembourg,Starter,Monthly,31,69.0,1,-13.8,3,1,5,0,1
+EU-01069,United Kingdom,Growth,Annual,26,228.65,14,-19.5,4,0,6,1,0
+EU-01070,Netherlands,Starter,Monthly,13,49.0,8,19.0,2,0,5,1,0
+EU-01071,United Kingdom,Starter,Annual,18,41.65,10,-5.6,4,0,6,1,0
+EU-01072,Ireland,Enterprise,Annual,17,424.15,4,34.5,1,3,8,1,0
+EU-01073,Germany,Enterprise,Annual,22,424.15,18,-31.8,0,2,10,1,0
+EU-01074,Luxembourg,Growth,Annual,24,169.15,10,2.8,2,0,6,1,0
+EU-01075,Ireland,Growth,Annual,17,126.65,6,-32.4,3,1,8,0,0
+EU-01076,Ireland,Growth,Monthly,21,199.0,18,-20.3,1,2,9,1,0
+EU-01077,Luxembourg,Enterprise,Annual,8,424.15,48,7.2,1,0,4,1,0
+EU-01078,United Kingdom,Enterprise,Annual,53,424.15,25,16.7,2,0,4,1,0
+EU-01079,Luxembourg,Growth,Annual,24,126.65,20,25.6,2,2,10,1,0
+EU-01080,United Kingdom,Growth,Annual,12,169.15,6,-49.7,0,0,4,0,0
+EU-01081,Ireland,Growth,Monthly,18,149.0,16,2.3,2,1,2,1,0
+EU-01082,Ireland,Growth,Monthly,4,169.0,21,8.9,1,0,8,1,0
+EU-01083,United Kingdom,Starter,Annual,35,58.65,11,3.6,1,0,3,1,0
+EU-01084,United Kingdom,Growth,Annual,13,126.65,20,-8.7,2,0,5,1,0
+EU-01085,Luxembourg,Starter,Annual,42,58.65,6,-14.9,3,0,2,0,1
+EU-01086,Luxembourg,Starter,Monthly,13,69.0,7,18.2,1,0,4,0,1
+EU-01087,Netherlands,Growth,Annual,40,228.65,11,-16.1,1,0,10,0,0
+EU-01088,United Kingdom,Growth,Annual,28,126.65,7,2.7,1,0,8,0,0
+EU-01089,Germany,Enterprise,Annual,7,526.15,51,-3.5,3,0,5,0,0
+EU-01090,United Kingdom,Growth,Monthly,2,269.0,13,22.7,2,2,5,1,1
+EU-01091,Luxembourg,Growth,Monthly,13,269.0,18,15.6,1,0,9,1,0
+EU-01092,Ireland,Growth,Monthly,11,149.0,7,50.3,2,0,1,1,0
+EU-01093,Germany,Growth,Annual,12,143.65,16,1.0,1,3,5,1,0
+EU-01094,United Kingdom,Starter,Monthly,20,49.0,6,30.5,2,0,7,0,0
+EU-01095,Germany,Growth,Annual,16,228.65,8,-50.2,4,0,3,1,0
+EU-01096,United Kingdom,Starter,Monthly,5,49.0,11,7.4,2,0,7,1,0
+EU-01097,Ireland,Enterprise,Annual,25,424.15,41,31.4,1,0,10,1,0
+EU-01098,United Kingdom,Enterprise,Annual,25,526.15,0,-13.6,0,0,1,1,0
+EU-01099,Luxembourg,Growth,Monthly,18,149.0,9,8.3,1,2,7,1,0
+EU-01100,Ireland,Starter,Monthly,3,69.0,10,-26.4,0,3,7,1,1
+EU-01101,Netherlands,Starter,Monthly,3,49.0,10,47.8,3,0,5,1,0
+EU-01102,Ireland,Starter,Monthly,10,69.0,9,11.8,1,0,3,1,0
+EU-01103,Luxembourg,Enterprise,Annual,17,466.65,44,17.6,1,1,3,1,0
+EU-01104,Netherlands,Enterprise,Annual,22,424.15,31,14.6,2,0,8,1,0
+EU-01105,Ireland,Growth,Monthly,5,199.0,16,-38.8,0,2,6,1,1
+EU-01106,Germany,Growth,Annual,22,228.65,13,-4.1,0,2,5,1,0
+EU-01107,Germany,Starter,Monthly,3,69.0,8,-25.5,1,0,7,1,0
+EU-01108,United Kingdom,Starter,Annual,18,41.65,13,32.1,3,0,6,0,0
+EU-01109,Germany,Enterprise,Annual,2,424.15,46,-25.6,2,0,10,1,0
+EU-01110,Netherlands,Growth,Monthly,8,149.0,13,7.9,2,1,5,1,0
+EU-01111,Netherlands,Starter,Monthly,6,69.0,7,-35.4,1,0,5,0,0
+EU-01112,United Kingdom,Growth,Monthly,7,149.0,8,5.3,1,0,6,1,0
+EU-01113,United Kingdom,Starter,Monthly,11,99.0,11,4.9,1,0,3,1,0
+EU-01114,Ireland,Starter,Monthly,1,49.0,14,16.0,3,0,5,1,0
+EU-01115,Germany,Starter,Annual,6,58.65,11,7.0,2,0,5,0,0
+EU-01116,Netherlands,Starter,Monthly,9,49.0,12,41.1,2,0,10,1,0
+EU-01117,United Kingdom,Growth,Annual,6,126.65,11,16.5,1,2,4,1,1
+EU-01118,Netherlands,Starter,Monthly,7,49.0,1,-37.6,1,0,8,0,0
+EU-01119,United Kingdom,Starter,Annual,25,41.65,9,28.0,2,0,5,1,0
+EU-01120,Netherlands,Growth,Annual,12,126.65,12,15.1,1,3,8,1,0
+EU-01121,Netherlands,Starter,Monthly,22,49.0,11,-3.0,3,1,6,1,0
+EU-01122,United Kingdom,Growth,Monthly,15,149.0,18,-8.5,2,0,8,1,0
+EU-01123,Netherlands,Enterprise,Monthly,18,549.0,26,-16.5,0,0,5,1,0
+EU-01124,Germany,Enterprise,Annual,28,424.15,22,49.1,2,1,5,1,0
+EU-01125,United Kingdom,Starter,Monthly,1,49.0,3,32.1,1,0,6,1,1
+EU-01126,Netherlands,Enterprise,Annual,22,424.15,38,2.2,2,2,8,1,0
+EU-01127,United Kingdom,Starter,Annual,18,84.15,2,-13.8,5,0,5,1,0
+EU-01128,United Kingdom,Starter,Annual,10,58.65,8,40.6,1,2,5,1,0
+EU-01129,United Kingdom,Starter,Monthly,3,69.0,8,-5.8,3,0,4,1,0
+EU-01130,United Kingdom,Growth,Monthly,7,149.0,14,-1.8,3,0,6,1,0
+EU-01131,United Kingdom,Growth,Annual,9,126.65,31,-19.9,2,0,9,1,0
+EU-01132,Ireland,Growth,Monthly,20,149.0,14,3.3,0,0,6,1,0
+EU-01133,Luxembourg,Enterprise,Monthly,10,499.0,8,-1.7,2,0,3,1,0
+EU-01134,Germany,Enterprise,Annual,10,424.15,36,10.1,0,1,5,1,0
+EU-01135,Germany,Enterprise,Annual,6,424.15,5,-15.9,1,0,8,1,0
+EU-01136,United Kingdom,Growth,Monthly,6,149.0,15,52.7,1,0,7,1,0
+EU-01137,Luxembourg,Starter,Annual,46,84.15,10,80.0,5,0,3,0,0
+EU-01138,Ireland,Growth,Monthly,10,269.0,8,-11.6,2,0,6,1,0
+EU-01139,Germany,Enterprise,Annual,29,424.15,55,-4.7,2,3,4,0,0
+EU-01140,United Kingdom,Enterprise,Annual,24,424.15,43,16.5,0,0,7,1,0
+EU-01141,Ireland,Growth,Monthly,14,169.0,21,-13.2,2,0,8,1,0
+EU-01142,Ireland,Growth,Monthly,27,199.0,10,-29.7,6,2,3,1,0
+EU-01143,Netherlands,Enterprise,Monthly,11,519.0,25,-27.2,1,0,8,0,0
+EU-01144,Netherlands,Starter,Monthly,7,99.0,6,-11.5,1,0,5,1,0
+EU-01145,Germany,Growth,Monthly,11,169.0,4,-10.0,0,1,5,0,1
+EU-01146,Ireland,Enterprise,Annual,9,424.15,25,-31.7,4,0,5,1,0
+EU-01147,Ireland,Starter,Monthly,6,49.0,5,-2.1,0,1,6,1,0
+EU-01148,Ireland,Starter,Annual,6,84.15,12,0.8,0,0,4,1,0
+EU-01149,United Kingdom,Enterprise,Annual,10,441.15,34,-12.1,2,0,6,1,0
+EU-01150,Netherlands,Growth,Annual,53,143.65,14,-6.0,0,1,9,1,0
+EU-01151,Netherlands,Growth,Annual,43,143.65,6,-30.5,3,2,5,1,0
+EU-01152,Germany,Growth,Annual,20,169.15,18,48.0,1,2,8,1,0
+EU-01153,Netherlands,Growth,Monthly,7,149.0,16,-11.1,1,3,6,1,0
+EU-01154,Luxembourg,Enterprise,Annual,25,424.15,19,43.2,0,0,5,1,0
+EU-01155,United Kingdom,Growth,Annual,20,126.65,15,-36.0,2,0,9,1,0
+EU-01156,Germany,Starter,Monthly,4,49.0,12,27.0,1,1,1,1,1
+EU-01157,Netherlands,Starter,Monthly,25,99.0,8,34.8,2,0,4,1,0
+EU-01158,Luxembourg,Starter,Monthly,2,69.0,8,-17.8,2,1,5,1,1
+EU-01159,United Kingdom,Growth,Monthly,21,149.0,9,3.8,2,1,3,0,1
+EU-01160,United Kingdom,Starter,Monthly,2,49.0,10,8.5,2,1,3,1,0
+EU-01161,United Kingdom,Starter,Annual,20,84.15,10,5.4,1,2,7,1,0
+EU-01162,Germany,Starter,Monthly,20,99.0,11,-39.9,1,0,2,1,1
+EU-01163,Netherlands,Growth,Annual,16,126.65,19,6.3,0,2,8,1,0
+EU-01164,Netherlands,Enterprise,Annual,42,526.15,29,8.0,1,2,9,1,0
+EU-01165,Netherlands,Starter,Monthly,3,49.0,12,27.2,1,0,9,1,0
+EU-01166,United Kingdom,Enterprise,Annual,14,424.15,0,-15.5,2,0,7,1,0
+EU-01167,Germany,Starter,Monthly,15,69.0,2,-30.1,3,0,6,1,1
+EU-01168,Netherlands,Growth,Monthly,22,269.0,16,-12.0,1,0,7,1,0
+EU-01169,United Kingdom,Enterprise,Annual,23,424.15,17,-41.9,1,1,3,1,0
+EU-01170,Netherlands,Enterprise,Monthly,22,499.0,41,41.3,2,0,1,1,0
+EU-01171,Netherlands,Enterprise,Annual,19,424.15,42,-10.0,0,0,6,1,0
+EU-01172,United Kingdom,Growth,Monthly,20,169.0,20,-13.0,2,1,3,1,0
+EU-01173,United Kingdom,Growth,Monthly,16,149.0,4,37.9,3,0,6,1,1
+EU-01174,United Kingdom,Starter,Monthly,4,49.0,13,-60.6,0,0,5,0,1
+EU-01175,Luxembourg,Starter,Monthly,1,69.0,9,-19.1,2,2,7,1,1
+EU-01176,Ireland,Starter,Monthly,19,49.0,10,-43.3,4,0,5,1,0
+EU-01177,Germany,Starter,Monthly,7,169.0,2,-51.3,1,1,6,1,1
+EU-01178,United Kingdom,Starter,Monthly,11,99.0,11,-4.6,1,0,6,1,0
+EU-01179,Ireland,Starter,Monthly,9,49.0,10,5.8,1,0,10,1,0
+EU-01180,Netherlands,Enterprise,Annual,41,424.15,33,-11.4,1,0,6,1,0
+EU-01181,Germany,Growth,Monthly,13,169.0,28,-27.2,4,0,2,1,1
+EU-01182,Luxembourg,Growth,Monthly,6,169.0,17,-4.8,2,1,5,1,1
+EU-01183,United Kingdom,Growth,Monthly,1,149.0,24,22.7,0,0,6,1,0
+EU-01184,Germany,Starter,Monthly,9,69.0,8,-0.4,2,0,6,1,1
+EU-01185,Ireland,Starter,Monthly,1,99.0,10,-4.6,0,0,9,1,0
+EU-01186,United Kingdom,Starter,Monthly,20,69.0,8,-19.8,0,0,5,1,0
+EU-01187,Netherlands,Starter,Annual,16,41.65,9,-19.2,0,0,7,1,0
+EU-01188,United Kingdom,Growth,Annual,24,126.65,0,-26.1,2,0,1,0,1
+EU-01189,Netherlands,Starter,Monthly,1,69.0,7,4.6,1,2,5,1,1
+EU-01190,United Kingdom,Enterprise,Monthly,17,519.0,23,-45.0,1,1,5,1,0
+EU-01191,Netherlands,Starter,Monthly,6,49.0,2,20.8,4,0,6,1,1
+EU-01192,United Kingdom,Starter,Annual,14,58.65,8,-40.9,0,0,5,1,0
+EU-01193,Ireland,Growth,Annual,18,126.65,31,-8.4,0,0,6,0,1
+EU-01194,Netherlands,Starter,Annual,4,84.15,17,0.8,2,0,5,1,0
+EU-01195,Germany,Starter,Monthly,20,49.0,10,2.4,0,3,9,1,0
+EU-01196,Ireland,Growth,Monthly,14,149.0,23,12.6,1,0,5,1,0
+EU-01197,Ireland,Starter,Monthly,8,99.0,5,-12.9,1,0,7,1,0
+EU-01198,United Kingdom,Enterprise,Monthly,5,499.0,33,47.8,4,0,3,1,0
+EU-01199,Luxembourg,Growth,Monthly,18,149.0,30,5.7,2,0,6,1,0
+EU-01200,Germany,Starter,Monthly,21,49.0,1,33.5,1,0,9,1,0
+EU-01201,Germany,Starter,Monthly,4,49.0,6,-20.3,1,0,10,1,0
+EU-01202,Netherlands,Growth,Monthly,7,269.0,14,-34.2,1,0,4,1,1
+EU-01203,Ireland,Enterprise,Annual,28,424.15,32,33.9,3,0,3,1,0
+EU-01204,United Kingdom,Growth,Annual,12,228.65,14,27.2,2,0,9,1,0
+EU-01205,Germany,Starter,Monthly,29,69.0,8,-30.8,1,2,1,1,1
+EU-01206,United Kingdom,Growth,Monthly,12,169.0,19,-7.2,3,0,2,0,1
+EU-01207,United Kingdom,Growth,Monthly,1,199.0,16,-2.9,2,0,5,1,0
+EU-01208,Netherlands,Enterprise,Annual,43,441.15,29,12.9,1,0,8,0,0
+EU-01209,Luxembourg,Growth,Monthly,6,149.0,24,20.7,0,0,6,1,0
+EU-01210,Luxembourg,Starter,Monthly,14,69.0,11,-61.3,0,3,6,1,1
+EU-01211,Germany,Enterprise,Annual,30,424.15,37,47.0,1,0,7,1,0
+EU-01212,Germany,Growth,Annual,10,126.65,13,-40.4,0,0,6,1,0
+EU-01213,Ireland,Starter,Monthly,19,69.0,7,1.8,3,0,6,1,0
+EU-01214,United Kingdom,Starter,Annual,41,41.65,1,-51.1,2,0,5,1,0
+EU-01215,Ireland,Growth,Annual,16,169.15,11,44.3,0,0,6,1,0
+EU-01216,United Kingdom,Starter,Monthly,8,49.0,7,13.1,2,0,4,1,1
+EU-01217,Luxembourg,Enterprise,Monthly,6,519.0,17,3.8,0,0,7,1,0
+EU-01218,Germany,Growth,Monthly,14,269.0,16,-11.3,2,2,7,1,0
+EU-01219,United Kingdom,Starter,Annual,21,58.65,6,-37.4,2,0,5,1,0
+EU-01220,Netherlands,Starter,Monthly,5,49.0,14,10.1,3,0,6,0,1
+EU-01221,Netherlands,Enterprise,Annual,20,441.15,25,-18.1,3,0,6,1,0
+EU-01222,United Kingdom,Enterprise,Annual,32,466.65,44,-40.8,4,0,5,1,0
+EU-01223,Ireland,Starter,Monthly,9,49.0,8,39.4,2,1,9,1,0
+EU-01224,Germany,Enterprise,Annual,39,424.15,54,22.2,0,0,9,0,0
+EU-01225,Netherlands,Growth,Annual,37,169.15,29,4.5,1,0,7,1,0
+EU-01226,United Kingdom,Enterprise,Annual,26,424.15,2,-9.6,0,2,8,1,0
+EU-01227,Ireland,Starter,Monthly,6,69.0,9,-50.1,0,0,8,1,0
+EU-01228,Germany,Growth,Annual,7,126.65,26,26.6,0,0,5,1,0
+EU-01229,Luxembourg,Starter,Monthly,16,49.0,4,18.9,6,0,4,1,1
+EU-01230,Germany,Growth,Monthly,12,149.0,6,-11.7,2,0,5,1,1
+EU-01231,Netherlands,Starter,Monthly,22,69.0,4,14.1,1,0,7,1,0
+EU-01232,Germany,Growth,Monthly,37,149.0,16,11.4,2,0,5,1,0
+EU-01233,Luxembourg,Starter,Monthly,5,169.0,8,-39.7,1,1,7,1,0
+EU-01234,Germany,Enterprise,Annual,23,424.15,51,-25.8,4,0,6,1,0
+EU-01235,Ireland,Enterprise,Annual,13,466.65,27,22.8,2,0,2,1,0
+EU-01236,United Kingdom,Starter,Monthly,9,99.0,14,15.8,3,0,5,1,0
+EU-01237,Ireland,Starter,Annual,34,41.65,7,10.9,0,0,4,0,0
+EU-01238,Ireland,Starter,Annual,5,41.65,10,-2.1,1,1,6,0,0
+EU-01239,Germany,Starter,Monthly,4,49.0,3,7.7,4,0,5,1,1
+EU-01240,United Kingdom,Starter,Monthly,5,99.0,11,9.0,1,0,4,0,1
+EU-01241,United Kingdom,Growth,Monthly,13,169.0,25,-33.7,2,0,7,1,1
+EU-01242,Luxembourg,Starter,Monthly,6,49.0,14,23.6,1,0,4,1,0
+EU-01243,United Kingdom,Starter,Annual,26,41.65,2,-11.4,3,0,6,1,0
+EU-01244,Ireland,Starter,Monthly,6,69.0,7,-11.8,1,0,10,1,1
+EU-01245,Netherlands,Starter,Annual,21,41.65,6,32.2,1,0,7,1,0
+EU-01246,United Kingdom,Starter,Annual,4,41.65,13,30.0,3,0,3,1,0
+EU-01247,United Kingdom,Growth,Annual,26,126.65,11,14.9,1,0,7,1,0
+EU-01248,Ireland,Growth,Annual,13,126.65,15,42.0,1,0,5,1,0
+EU-01249,United Kingdom,Starter,Monthly,4,69.0,10,-10.4,0,0,4,1,1
+EU-01250,Luxembourg,Starter,Annual,54,84.15,11,23.6,2,0,5,1,0
+EU-01251,United Kingdom,Starter,Monthly,34,49.0,7,49.4,4,0,4,1,0
+EU-01252,Germany,Starter,Annual,13,41.65,7,27.1,4,0,5,1,0
+EU-01253,Netherlands,Starter,Annual,22,41.65,3,-23.2,2,0,7,1,0
+EU-01254,Ireland,Enterprise,Annual,21,466.65,46,-22.7,2,0,7,1,0
+EU-01255,United Kingdom,Starter,Monthly,6,99.0,9,25.4,2,2,7,1,1
+EU-01256,Netherlands,Starter,Monthly,6,69.0,3,-34.3,1,0,6,1,0
+EU-01257,United Kingdom,Growth,Monthly,6,169.0,25,15.3,1,0,7,1,0
+EU-01258,United Kingdom,Enterprise,Annual,36,424.15,26,-0.1,3,0,7,0,0
+EU-01259,Netherlands,Starter,Monthly,8,49.0,12,15.9,0,1,8,1,0
+EU-01260,Germany,Growth,Monthly,25,169.0,19,12.6,1,1,7,1,0
+EU-01261,United Kingdom,Starter,Monthly,30,99.0,14,-29.7,3,0,7,1,0
+EU-01262,United Kingdom,Growth,Monthly,35,169.0,21,10.7,2,2,7,1,0
+EU-01263,United Kingdom,Enterprise,Annual,12,424.15,15,-2.2,1,0,1,1,0
+EU-01264,Ireland,Starter,Monthly,15,49.0,7,-6.5,1,1,8,0,0
+EU-01265,Netherlands,Growth,Monthly,17,199.0,15,-46.4,2,1,5,1,1
+EU-01266,United Kingdom,Starter,Monthly,1,49.0,11,-44.5,0,1,6,1,0
+EU-01267,Netherlands,Enterprise,Monthly,14,499.0,0,3.1,2,0,7,1,0
+EU-01268,United Kingdom,Enterprise,Annual,40,466.65,24,-20.6,0,0,6,1,0
+EU-01269,United Kingdom,Enterprise,Annual,31,441.15,30,-10.0,1,0,5,1,0
+EU-01270,Luxembourg,Growth,Monthly,11,149.0,9,-42.2,1,0,4,1,0
+EU-01271,United Kingdom,Growth,Monthly,1,169.0,10,2.9,2,0,4,1,0
+EU-01272,Germany,Growth,Monthly,4,149.0,17,-3.3,0,0,8,0,0
+EU-01273,Germany,Growth,Monthly,11,169.0,15,-20.0,3,0,2,1,1
+EU-01274,Germany,Starter,Monthly,5,169.0,7,33.5,0,0,4,0,0
+EU-01275,Ireland,Starter,Monthly,10,49.0,3,-13.2,0,0,8,1,0
+EU-01276,Ireland,Enterprise,Annual,9,466.65,43,-31.2,2,0,5,1,0
+EU-01277,Luxembourg,Starter,Monthly,13,49.0,8,-32.2,5,3,5,1,1
+EU-01278,United Kingdom,Starter,Monthly,13,49.0,10,6.7,0,1,5,1,0
+EU-01279,Luxembourg,Starter,Monthly,1,99.0,3,-24.5,1,1,7,1,1
+EU-01280,Netherlands,Starter,Monthly,8,49.0,5,7.7,0,0,4,1,1
+EU-01281,Netherlands,Growth,Monthly,2,149.0,20,20.9,2,0,8,1,0
+EU-01282,Germany,Growth,Annual,5,228.65,29,-11.2,3,0,6,1,0
+EU-01283,United Kingdom,Starter,Monthly,2,49.0,11,-35.9,2,0,5,1,1
+EU-01284,Germany,Growth,Monthly,11,169.0,20,1.1,0,2,6,1,0
+EU-01285,Luxembourg,Growth,Annual,16,126.65,14,-38.3,0,0,6,1,0
+EU-01286,United Kingdom,Enterprise,Annual,17,441.15,39,0.6,2,2,7,1,0
+EU-01287,Luxembourg,Growth,Annual,39,126.65,9,-5.3,2,1,6,0,0
+EU-01288,Ireland,Starter,Monthly,14,49.0,12,3.7,4,0,3,1,1
+EU-01289,Netherlands,Starter,Monthly,10,49.0,2,-20.7,3,0,4,1,1
+EU-01290,Netherlands,Starter,Monthly,13,99.0,4,-20.5,0,1,10,1,0
+EU-01291,Netherlands,Starter,Monthly,5,49.0,14,-39.3,2,3,8,1,1
+EU-01292,Germany,Enterprise,Annual,13,424.15,34,41.5,1,0,10,1,0
+EU-01293,United Kingdom,Enterprise,Annual,18,441.15,26,15.9,0,0,9,1,0
+EU-01294,Germany,Growth,Annual,20,143.65,12,-17.9,2,1,4,1,0
+EU-01295,Netherlands,Starter,Monthly,6,69.0,9,34.8,1,0,4,1,0
+EU-01296,Luxembourg,Starter,Monthly,9,49.0,9,-26.1,3,0,6,1,1
+EU-01297,United Kingdom,Growth,Monthly,23,169.0,19,-59.9,1,0,9,1,1
+EU-01298,Germany,Starter,Monthly,1,49.0,10,-9.8,2,0,8,1,0
+EU-01299,Germany,Starter,Monthly,7,49.0,6,-28.5,1,0,4,1,1
+EU-01300,Luxembourg,Starter,Monthly,9,99.0,8,7.1,3,0,6,0,0
+EU-01301,Ireland,Growth,Annual,21,228.65,21,-2.9,3,0,7,1,0
+EU-01302,Luxembourg,Enterprise,Annual,5,466.65,32,15.6,1,0,8,0,0
+EU-01303,Germany,Growth,Annual,21,143.65,14,35.6,1,0,3,1,0
+EU-01304,Ireland,Growth,Annual,29,143.65,14,13.3,2,1,7,1,0
+EU-01305,Netherlands,Growth,Monthly,12,169.0,15,-9.9,1,1,7,0,0
+EU-01306,United Kingdom,Enterprise,Annual,14,424.15,32,-44.5,1,0,8,1,0
+EU-01307,Netherlands,Starter,Monthly,5,69.0,8,-32.2,2,0,4,1,0
+EU-01308,Germany,Growth,Annual,37,169.15,16,-17.6,1,0,6,1,0
+EU-01309,Ireland,Starter,Monthly,14,49.0,8,-30.0,2,2,4,1,1
+EU-01310,Ireland,Starter,Monthly,5,69.0,8,3.6,2,0,9,1,0
+EU-01311,United Kingdom,Enterprise,Annual,25,424.15,29,58.0,1,0,6,1,0
+EU-01312,United Kingdom,Enterprise,Annual,29,466.65,49,33.4,1,0,8,1,0
+EU-01313,Germany,Growth,Monthly,8,149.0,26,-34.0,1,0,9,0,1
+EU-01314,Luxembourg,Starter,Monthly,23,169.0,5,-10.3,1,1,5,0,0
+EU-01315,Netherlands,Growth,Monthly,8,199.0,20,21.4,2,0,8,1,0
+EU-01316,Ireland,Starter,Monthly,13,99.0,13,41.3,1,1,8,0,0
+EU-01317,Netherlands,Growth,Annual,12,143.65,33,-11.0,3,1,6,1,0
+EU-01318,Germany,Growth,Monthly,13,149.0,16,-64.2,1,0,7,1,0
+EU-01319,United Kingdom,Growth,Annual,25,143.65,23,-49.1,0,0,9,1,0
+EU-01320,United Kingdom,Growth,Monthly,3,169.0,3,-22.7,5,1,4,1,0
+EU-01321,United Kingdom,Enterprise,Annual,24,424.15,24,-90.0,1,0,6,1,0
+EU-01322,Ireland,Growth,Monthly,17,149.0,10,16.3,1,0,6,1,0
+EU-01323,Germany,Starter,Monthly,1,99.0,14,-63.6,2,0,5,1,1
+EU-01324,Ireland,Starter,Annual,19,58.65,14,11.1,0,3,4,1,0
+EU-01325,Netherlands,Growth,Monthly,15,199.0,18,4.4,2,1,7,0,0
+EU-01326,Ireland,Growth,Annual,24,228.65,34,30.7,2,0,3,1,0
+EU-01327,Ireland,Starter,Annual,11,41.65,9,12.8,2,0,1,1,0
+EU-01328,Germany,Growth,Annual,8,228.65,18,-21.5,1,0,8,1,0
+EU-01329,Germany,Growth,Monthly,20,169.0,13,-22.2,0,0,4,1,0
+EU-01330,Germany,Starter,Monthly,8,99.0,1,21.7,1,2,10,0,0
+EU-01331,Germany,Growth,Annual,29,126.65,18,-10.4,1,0,5,1,0
+EU-01332,Ireland,Starter,Monthly,6,49.0,7,-16.3,3,0,1,1,0
+EU-01333,Luxembourg,Growth,Monthly,24,169.0,28,3.4,0,1,9,1,0
+EU-01334,United Kingdom,Enterprise,Annual,34,424.15,6,18.7,0,0,6,1,0
+EU-01335,United Kingdom,Growth,Annual,32,228.65,17,9.5,3,0,3,1,0
+EU-01336,Ireland,Growth,Annual,10,126.65,18,-17.1,3,0,5,1,0
+EU-01337,United Kingdom,Enterprise,Annual,12,424.15,37,-15.1,1,0,3,0,0
+EU-01338,Germany,Starter,Monthly,17,69.0,11,-1.2,1,0,9,1,0
+EU-01339,Ireland,Starter,Monthly,23,169.0,9,2.3,1,0,9,1,0
+EU-01340,Netherlands,Starter,Monthly,16,69.0,3,-20.0,1,0,9,1,0
+EU-01341,Germany,Enterprise,Annual,37,424.15,17,-6.0,1,0,8,1,0
+EU-01342,Netherlands,Starter,Monthly,9,169.0,8,-30.6,1,0,5,1,1
+EU-01343,United Kingdom,Growth,Annual,28,126.65,19,9.5,1,0,6,1,0
+EU-01344,Germany,Growth,Annual,36,143.65,19,-12.9,1,1,6,1,0
+EU-01345,Netherlands,Growth,Monthly,2,149.0,11,-23.2,2,0,2,1,1
+EU-01346,Luxembourg,Growth,Monthly,14,149.0,13,-48.3,0,0,8,1,0
+EU-01347,Netherlands,Growth,Annual,49,143.65,14,8.9,0,0,7,0,0
+EU-01348,Ireland,Growth,Monthly,9,149.0,6,14.5,0,0,8,1,0
+EU-01349,Luxembourg,Starter,Monthly,9,99.0,9,-21.4,4,0,4,0,0
+EU-01350,Netherlands,Enterprise,Annual,18,466.65,12,-7.8,3,0,8,1,0
+EU-01351,United Kingdom,Starter,Monthly,27,99.0,17,-64.5,1,0,6,1,0
+EU-01352,United Kingdom,Starter,Monthly,10,169.0,8,-27.5,1,0,8,1,0
+EU-01353,Netherlands,Starter,Monthly,9,49.0,5,51.8,3,0,7,1,0
+EU-01354,Ireland,Growth,Annual,35,143.65,27,-13.9,1,1,10,1,0
+EU-01355,Luxembourg,Starter,Annual,7,41.65,11,-11.3,3,2,1,1,1
+EU-01356,Ireland,Growth,Annual,31,126.65,16,14.4,1,0,5,1,0
+EU-01357,Ireland,Starter,Annual,32,84.15,3,-74.2,1,0,7,0,0
+EU-01358,Ireland,Enterprise,Annual,24,424.15,27,8.3,1,1,7,1,0
+EU-01359,United Kingdom,Growth,Monthly,17,169.0,17,-25.8,2,1,6,1,0
+EU-01360,Netherlands,Starter,Monthly,2,49.0,7,-39.3,1,0,5,1,0
+EU-01361,United Kingdom,Growth,Annual,34,169.15,24,30.9,1,0,4,1,0
+EU-01362,Netherlands,Enterprise,Annual,15,424.15,15,-45.2,0,0,6,1,0
+EU-01363,Germany,Starter,Monthly,6,49.0,8,35.3,1,2,9,1,0
+EU-01364,Germany,Starter,Monthly,5,69.0,6,-36.1,1,1,7,1,0
+EU-01365,Germany,Starter,Monthly,23,49.0,3,-27.2,1,0,4,1,0
+EU-01366,United Kingdom,Growth,Monthly,26,149.0,13,-40.6,3,0,8,1,0
+EU-01367,United Kingdom,Starter,Monthly,3,49.0,1,12.6,0,3,8,0,1
+EU-01368,Netherlands,Starter,Monthly,9,69.0,3,-38.6,2,0,4,1,1
+EU-01369,Germany,Starter,Annual,20,58.65,13,-27.9,0,0,10,1,0
+EU-01370,United Kingdom,Growth,Monthly,3,149.0,29,-9.7,0,0,4,1,0
+EU-01371,Netherlands,Starter,Monthly,1,169.0,18,52.9,2,1,7,0,0
+EU-01372,Ireland,Starter,Annual,22,41.65,13,9.3,3,0,7,0,0
+EU-01373,Germany,Starter,Annual,17,41.65,11,-39.2,2,0,6,1,0
+EU-01374,Netherlands,Growth,Monthly,5,149.0,21,-11.0,6,0,5,1,1
+EU-01375,Luxembourg,Growth,Monthly,2,269.0,11,5.9,4,1,3,1,1
+EU-01376,Ireland,Growth,Annual,6,143.65,24,58.6,3,0,5,1,0
+EU-01377,Ireland,Growth,Monthly,14,149.0,24,5.9,0,0,7,1,0
+EU-01378,Luxembourg,Growth,Monthly,15,149.0,30,8.2,1,0,6,1,1
+EU-01379,Ireland,Growth,Monthly,5,149.0,11,-32.2,2,0,8,1,0
+EU-01380,Germany,Starter,Annual,19,58.65,12,-4.9,3,2,7,1,0
+EU-01381,Germany,Growth,Monthly,6,149.0,13,-10.1,1,2,7,0,1
+EU-01382,Netherlands,Starter,Monthly,7,99.0,11,-12.2,0,0,7,1,1
+EU-01383,United Kingdom,Starter,Monthly,9,49.0,10,-20.7,0,0,5,0,1
+EU-01384,Germany,Enterprise,Annual,60,526.15,51,52.0,1,0,5,1,0
+EU-01385,United Kingdom,Growth,Monthly,11,149.0,19,-43.4,0,0,8,1,0
+EU-01386,Ireland,Starter,Monthly,12,69.0,11,-21.0,3,1,10,0,0
+EU-01387,Ireland,Starter,Monthly,12,49.0,19,26.0,1,3,10,1,1
+EU-01388,United Kingdom,Starter,Annual,42,58.65,7,-0.7,0,0,7,1,0
+EU-01389,Germany,Enterprise,Annual,47,526.15,25,33.7,5,0,4,0,0
+EU-01390,Netherlands,Enterprise,Annual,23,424.15,23,20.5,1,0,6,1,0
+EU-01391,United Kingdom,Growth,Monthly,2,149.0,18,5.5,5,0,5,1,0
+EU-01392,United Kingdom,Enterprise,Monthly,2,519.0,24,21.0,4,0,6,1,0
+EU-01393,Germany,Enterprise,Annual,11,424.15,34,28.9,2,1,5,1,0
+EU-01394,United Kingdom,Enterprise,Monthly,2,499.0,59,8.9,2,0,5,1,0
+EU-01395,Germany,Starter,Monthly,19,169.0,5,-10.1,1,0,5,0,1
+EU-01396,United Kingdom,Enterprise,Annual,17,424.15,41,19.0,2,0,8,1,0
+EU-01397,Germany,Starter,Monthly,3,69.0,3,-48.6,2,0,6,1,0
+EU-01398,Netherlands,Starter,Annual,26,84.15,5,0.0,4,0,1,1,0
+EU-01399,Ireland,Starter,Monthly,8,49.0,6,1.4,0,0,6,1,0
+EU-01400,Ireland,Starter,Monthly,5,49.0,10,-25.0,3,0,6,1,0
+EU-01401,United Kingdom,Growth,Monthly,5,149.0,6,-70.3,1,0,3,1,0
+EU-01402,Germany,Growth,Monthly,2,169.0,20,7.6,0,3,8,0,1
+EU-01403,Netherlands,Starter,Annual,10,41.65,8,-17.7,5,1,4,1,1
+EU-01404,Ireland,Starter,Annual,18,58.65,7,23.7,0,0,5,1,0
+EU-01405,United Kingdom,Enterprise,Annual,31,526.15,28,34.4,0,3,6,1,0
+EU-01406,Luxembourg,Growth,Annual,8,126.65,14,-15.4,0,0,9,1,0
+EU-01407,Netherlands,Enterprise,Monthly,18,499.0,42,3.3,5,0,5,1,0
+EU-01408,Ireland,Enterprise,Annual,14,466.65,32,-10.1,0,0,7,0,0
+EU-01409,United Kingdom,Starter,Monthly,6,49.0,10,-40.9,3,1,3,1,1
+EU-01410,Netherlands,Starter,Annual,40,41.65,10,0.4,0,3,6,1,0
+EU-01411,Germany,Growth,Annual,54,126.65,20,6.9,1,0,1,0,0
+EU-01412,Luxembourg,Starter,Annual,10,84.15,11,-30.4,2,1,6,1,0
+EU-01413,United Kingdom,Growth,Annual,7,143.65,8,-12.1,1,3,6,1,0
+EU-01414,Germany,Growth,Monthly,2,149.0,16,-11.0,0,3,5,1,1
+EU-01415,Luxembourg,Growth,Annual,10,126.65,11,-18.0,1,3,4,0,0
+EU-01416,Germany,Growth,Monthly,4,169.0,17,-19.7,3,0,5,1,1
+EU-01417,Germany,Growth,Annual,8,169.15,13,-59.7,2,0,8,1,0
+EU-01418,United Kingdom,Growth,Annual,13,143.65,19,-32.2,0,0,9,1,0
+EU-01419,Ireland,Starter,Monthly,7,49.0,4,-41.7,1,0,3,1,0
+EU-01420,Luxembourg,Growth,Monthly,17,149.0,16,-12.2,1,0,2,1,0
+EU-01421,United Kingdom,Starter,Annual,42,41.65,4,-4.2,0,0,7,1,0
+EU-01422,United Kingdom,Starter,Annual,5,84.15,8,-27.1,2,0,4,1,1
+EU-01423,United Kingdom,Growth,Monthly,9,169.0,13,-28.9,2,1,6,1,0
+EU-01424,United Kingdom,Growth,Monthly,18,269.0,25,30.7,4,0,3,1,0
+EU-01425,Luxembourg,Enterprise,Monthly,11,499.0,41,33.9,2,0,3,1,0
+EU-01426,Netherlands,Starter,Monthly,13,49.0,14,-3.8,2,0,8,1,0
+EU-01427,Germany,Enterprise,Annual,25,424.15,43,-3.4,0,0,6,1,0
+EU-01428,United Kingdom,Growth,Annual,24,169.15,2,42.6,3,0,6,1,0
+EU-01429,Netherlands,Enterprise,Annual,21,424.15,11,-75.4,1,0,2,1,0
+EU-01430,United Kingdom,Growth,Annual,15,169.15,14,2.9,0,0,7,1,0
+EU-01431,Netherlands,Starter,Annual,21,41.65,4,2.9,0,0,8,1,0
+EU-01432,Netherlands,Starter,Monthly,5,99.0,4,-14.9,2,0,7,1,1
+EU-01433,Ireland,Growth,Annual,6,126.65,8,3.5,1,0,6,1,0
+EU-01434,United Kingdom,Enterprise,Annual,16,424.15,42,-7.9,4,0,2,1,0
+EU-01435,Netherlands,Starter,Monthly,14,49.0,7,-18.6,2,0,4,1,0
+EU-01436,Netherlands,Starter,Monthly,4,49.0,8,-10.2,3,0,5,1,1
+EU-01437,Germany,Starter,Monthly,9,69.0,6,21.5,0,2,9,0,0
+EU-01438,United Kingdom,Growth,Monthly,34,149.0,17,0.9,2,0,5,1,0
+EU-01439,Luxembourg,Starter,Monthly,16,49.0,7,19.3,1,0,5,1,0
+EU-01440,Ireland,Enterprise,Monthly,7,619.0,24,19.0,1,1,5,1,0
+EU-01441,Germany,Enterprise,Annual,14,441.15,15,-24.9,1,0,3,1,0
+EU-01442,Ireland,Starter,Annual,10,41.65,4,-15.5,1,0,8,1,1
+EU-01443,Netherlands,Growth,Monthly,10,199.0,10,-10.7,0,2,8,1,0
+EU-01444,United Kingdom,Starter,Monthly,20,49.0,6,-63.8,1,0,6,0,1
+EU-01445,Netherlands,Starter,Monthly,7,49.0,13,-9.7,1,0,4,1,0
+EU-01446,Ireland,Starter,Annual,13,41.65,15,-34.3,2,0,7,1,0
+EU-01447,Luxembourg,Growth,Monthly,4,149.0,12,-10.2,4,1,4,1,1
+EU-01448,United Kingdom,Growth,Annual,19,126.65,16,22.6,1,0,5,1,0
+EU-01449,Netherlands,Enterprise,Annual,30,424.15,16,-27.7,3,1,7,1,0
+EU-01450,Netherlands,Enterprise,Annual,24,424.15,20,13.4,3,0,8,0,0
+EU-01451,Germany,Enterprise,Annual,12,424.15,19,18.8,3,0,6,1,0
+EU-01452,Ireland,Growth,Annual,27,143.65,15,23.0,0,0,6,1,0
+EU-01453,Netherlands,Growth,Annual,10,126.65,19,9.8,2,0,5,0,0
+EU-01454,United Kingdom,Enterprise,Annual,20,441.15,17,21.0,2,0,6,1,0
+EU-01455,United Kingdom,Starter,Monthly,8,49.0,11,30.2,2,0,6,0,0
+EU-01456,United Kingdom,Enterprise,Annual,20,466.65,41,-16.3,4,0,5,1,0
+EU-01457,Ireland,Growth,Annual,6,126.65,8,-52.7,2,0,6,1,1
+EU-01458,Netherlands,Starter,Annual,57,58.65,4,-10.6,1,0,10,1,0
+EU-01459,Germany,Growth,Annual,38,143.65,18,-52.9,1,0,7,0,0
+EU-01460,Ireland,Starter,Monthly,1,99.0,7,-46.6,0,3,9,1,1
+EU-01461,United Kingdom,Starter,Monthly,15,69.0,11,-22.9,0,0,5,0,1
+EU-01462,United Kingdom,Growth,Monthly,10,169.0,18,-21.9,2,0,6,1,0
+EU-01463,Luxembourg,Growth,Annual,12,126.65,17,7.0,4,3,6,1,0
+EU-01464,Germany,Growth,Annual,6,228.65,3,3.6,1,0,9,1,0
+EU-01465,United Kingdom,Starter,Monthly,4,49.0,11,-13.7,1,0,7,1,1
+EU-01466,Netherlands,Starter,Monthly,11,69.0,15,19.2,3,0,8,1,0
+EU-01467,Germany,Starter,Annual,35,41.65,9,-26.8,3,0,6,1,0
+EU-01468,Germany,Growth,Monthly,14,149.0,7,20.8,2,1,8,1,0
+EU-01469,United Kingdom,Starter,Annual,37,58.65,1,16.0,0,0,5,1,0
+EU-01470,Ireland,Starter,Monthly,10,49.0,5,-48.5,2,1,6,1,1
+EU-01471,Ireland,Growth,Annual,16,126.65,10,-0.1,2,0,4,1,0
+EU-01472,Germany,Starter,Monthly,6,99.0,7,16.9,0,0,7,1,0
+EU-01473,Luxembourg,Growth,Annual,25,126.65,23,-29.7,1,0,2,1,0
+EU-01474,Germany,Growth,Monthly,26,149.0,24,-36.9,1,3,5,1,0
+EU-01475,United Kingdom,Starter,Monthly,15,99.0,14,-73.6,1,0,7,1,0
+EU-01476,Netherlands,Starter,Monthly,5,69.0,5,20.4,2,0,6,1,0
+EU-01477,Germany,Starter,Monthly,1,169.0,4,11.7,2,1,5,1,0
+EU-01478,Netherlands,Starter,Monthly,5,49.0,6,-4.2,3,1,5,1,0
+EU-01479,United Kingdom,Enterprise,Monthly,3,519.0,45,11.2,3,0,6,1,0
+EU-01480,United Kingdom,Enterprise,Annual,6,526.15,39,-20.1,0,0,9,1,0
+EU-01481,Netherlands,Starter,Monthly,13,99.0,7,-18.5,4,3,5,1,1
+EU-01482,Germany,Starter,Monthly,18,69.0,6,-68.7,1,0,6,1,0
+EU-01483,Ireland,Growth,Annual,34,126.65,12,-29.8,1,0,7,1,0
+EU-01484,Ireland,Starter,Monthly,15,69.0,7,18.1,1,0,9,0,0
+EU-01485,Luxembourg,Growth,Annual,17,143.65,16,10.5,0,0,6,0,0
+EU-01486,Ireland,Starter,Monthly,6,99.0,9,14.2,3,0,4,1,0
+EU-01487,United Kingdom,Growth,Annual,4,228.65,20,-10.0,1,0,8,1,0
+EU-01488,Germany,Growth,Monthly,10,149.0,13,-5.3,0,1,10,1,0
+EU-01489,Germany,Starter,Annual,11,143.65,4,-3.7,1,0,5,1,0
+EU-01490,Ireland,Growth,Annual,21,126.65,10,-52.9,1,2,6,1,0
+EU-01491,Luxembourg,Growth,Monthly,3,149.0,22,1.8,2,0,6,1,0
+EU-01492,Ireland,Growth,Annual,24,126.65,22,-24.2,2,1,4,1,0
+EU-01493,Ireland,Starter,Monthly,1,69.0,0,-19.4,2,0,4,1,1
+EU-01494,United Kingdom,Starter,Monthly,3,49.0,7,-32.0,0,0,6,1,0
+EU-01495,United Kingdom,Enterprise,Annual,29,424.15,27,-9.3,0,0,8,1,0
+EU-01496,Luxembourg,Starter,Monthly,7,49.0,5,-66.0,1,0,8,1,0
+EU-01497,United Kingdom,Enterprise,Annual,18,424.15,36,1.1,0,0,7,1,0
+EU-01498,Ireland,Enterprise,Annual,26,441.15,39,9.4,2,1,7,1,0
+EU-01499,Netherlands,Enterprise,Annual,17,526.15,22,-6.9,1,0,6,1,0
+EU-01500,Germany,Starter,Monthly,4,49.0,6,-25.8,2,0,6,1,0
+EU-01501,United Kingdom,Enterprise,Annual,34,424.15,50,26.8,4,3,3,1,0
+EU-01502,Germany,Starter,Monthly,17,49.0,5,-24.5,4,0,4,0,0
+EU-01503,Ireland,Growth,Monthly,32,269.0,22,3.8,0,1,6,1,0
+EU-01504,Ireland,Starter,Monthly,20,49.0,2,17.1,3,0,3,1,1
+EU-01505,Netherlands,Growth,Annual,17,126.65,25,31.7,1,0,4,1,0
+EU-01506,Luxembourg,Starter,Annual,12,41.65,10,22.9,3,0,8,1,0
+EU-01507,Ireland,Growth,Monthly,8,169.0,19,-23.0,4,0,5,1,1
+EU-01508,Ireland,Growth,Monthly,2,149.0,18,-15.1,0,0,3,1,0
+EU-01509,Netherlands,Starter,Monthly,8,49.0,14,2.9,0,1,6,0,1
+EU-01510,Netherlands,Starter,Annual,14,41.65,10,-27.1,1,1,6,1,0
+EU-01511,United Kingdom,Starter,Monthly,9,49.0,6,13.3,1,0,5,0,0
+EU-01512,United Kingdom,Enterprise,Annual,16,441.15,29,4.0,0,0,10,1,0
+EU-01513,Germany,Starter,Monthly,1,49.0,13,40.8,4,0,5,1,0
+EU-01514,Luxembourg,Growth,Annual,24,143.65,16,14.2,1,0,5,0,0
+EU-01515,Germany,Starter,Annual,16,58.65,9,26.4,2,0,7,1,0
+EU-01516,United Kingdom,Growth,Annual,15,169.15,18,-28.9,0,0,6,1,0
+EU-01517,Luxembourg,Enterprise,Annual,28,441.15,16,46.5,1,0,5,1,0
+EU-01518,United Kingdom,Growth,Monthly,23,169.0,15,-34.3,2,0,6,1,0
+EU-01519,United Kingdom,Starter,Monthly,1,49.0,5,-43.5,2,2,7,1,1
+EU-01520,Netherlands,Starter,Annual,13,84.15,14,28.2,3,1,3,1,0
+EU-01521,Ireland,Growth,Annual,19,126.65,20,-14.1,3,0,6,1,0
+EU-01522,Germany,Enterprise,Monthly,8,499.0,38,4.4,2,0,7,1,0
+EU-01523,Netherlands,Starter,Monthly,5,49.0,9,-2.2,2,0,7,1,0
+EU-01524,Germany,Starter,Annual,23,84.15,7,21.0,1,0,5,0,0
+EU-01525,Germany,Growth,Annual,37,126.65,19,8.7,1,0,4,1,0
+EU-01526,Germany,Growth,Annual,26,126.65,22,-31.6,1,0,6,1,0
+EU-01527,Germany,Starter,Monthly,1,49.0,9,2.5,1,1,8,1,1
+EU-01528,Netherlands,Starter,Monthly,7,49.0,5,0.1,1,0,6,1,0
+EU-01529,Germany,Growth,Monthly,12,149.0,14,28.4,0,1,3,0,0
+EU-01530,United Kingdom,Growth,Annual,27,126.65,22,-49.6,2,1,2,1,0
+EU-01531,Luxembourg,Starter,Annual,40,41.65,2,-5.9,1,3,5,1,0
+EU-01532,Netherlands,Growth,Annual,34,126.65,15,-5.0,0,1,6,1,0
+EU-01533,Germany,Enterprise,Annual,5,466.65,23,31.7,1,1,5,1,0
+EU-01534,Netherlands,Growth,Monthly,8,149.0,13,-37.1,2,0,3,1,1
+EU-01535,United Kingdom,Enterprise,Annual,19,424.15,19,2.0,3,1,4,0,0
+EU-01536,Germany,Starter,Monthly,11,99.0,4,21.2,1,0,6,1,1
+EU-01537,Luxembourg,Growth,Annual,19,169.15,16,-5.0,1,2,6,1,0
+EU-01538,Ireland,Starter,Annual,38,58.65,12,-9.6,2,0,5,1,1
+EU-01539,United Kingdom,Starter,Monthly,6,49.0,7,7.6,1,0,4,1,0
+EU-01540,Germany,Starter,Monthly,8,169.0,9,-7.6,1,1,4,1,0
+EU-01541,Germany,Growth,Monthly,7,149.0,10,8.9,2,1,4,1,0
+EU-01542,Netherlands,Starter,Monthly,13,49.0,7,26.0,2,0,5,1,1
+EU-01543,Netherlands,Enterprise,Annual,14,526.15,41,12.9,1,0,6,1,0
+EU-01544,United Kingdom,Starter,Monthly,30,69.0,9,-16.1,0,0,10,0,1
+EU-01545,United Kingdom,Growth,Annual,9,143.65,5,-6.6,1,0,2,1,0
+EU-01546,Luxembourg,Starter,Annual,6,41.65,9,37.5,1,0,6,1,0
+EU-01547,United Kingdom,Enterprise,Annual,23,526.15,13,-54.7,1,0,5,1,0
+EU-01548,Netherlands,Starter,Annual,14,41.65,7,21.3,1,0,8,0,0
+EU-01549,Netherlands,Starter,Monthly,7,49.0,15,7.3,1,0,5,1,0
+EU-01550,Ireland,Starter,Monthly,9,49.0,5,3.3,1,0,8,1,0
+EU-01551,Germany,Starter,Monthly,13,49.0,7,39.8,3,0,5,1,0
+EU-01552,Netherlands,Enterprise,Annual,8,424.15,48,25.8,3,0,4,1,0
+EU-01553,Ireland,Growth,Annual,25,126.65,18,-2.0,1,1,4,1,0
+EU-01554,Netherlands,Growth,Annual,16,169.15,5,13.4,1,0,5,1,0
+EU-01555,United Kingdom,Enterprise,Annual,23,466.65,19,48.3,4,2,6,1,0
+EU-01556,Ireland,Starter,Annual,39,41.65,13,-44.6,0,0,8,1,0
+EU-01557,United Kingdom,Growth,Monthly,9,149.0,9,28.7,0,0,3,1,0
+EU-01558,Ireland,Growth,Monthly,22,169.0,21,-1.9,1,0,6,1,0
+EU-01559,Luxembourg,Starter,Monthly,10,49.0,11,4.2,1,0,8,1,0
+EU-01560,Ireland,Growth,Annual,13,126.65,20,-16.2,1,0,5,1,0
+EU-01561,Netherlands,Starter,Monthly,4,69.0,12,-64.2,4,0,2,0,1
+EU-01562,Ireland,Starter,Monthly,4,49.0,6,0.6,1,0,7,1,0
+EU-01563,Netherlands,Starter,Monthly,13,49.0,9,2.2,3,0,4,1,0
+EU-01564,United Kingdom,Growth,Monthly,7,199.0,24,-40.7,2,0,2,1,0
+EU-01565,Germany,Starter,Monthly,12,99.0,5,-48.7,0,0,6,1,0
+EU-01566,United Kingdom,Growth,Monthly,10,169.0,11,-19.3,2,2,7,1,1
+EU-01567,Netherlands,Starter,Annual,43,58.65,14,-29.3,2,2,7,1,0
+EU-01568,United Kingdom,Starter,Annual,1,84.15,11,-24.0,1,1,6,1,0
+EU-01569,Germany,Starter,Monthly,7,49.0,9,13.8,2,0,10,0,0
+EU-01570,United Kingdom,Starter,Monthly,1,49.0,7,-5.7,3,0,4,1,1
+EU-01571,Ireland,Enterprise,Annual,14,424.15,31,-7.3,2,0,5,1,0
+EU-01572,Ireland,Starter,Monthly,3,69.0,10,-3.9,0,0,7,0,0
+EU-01573,Ireland,Growth,Annual,30,126.65,16,-19.9,4,0,6,1,0
+EU-01574,Ireland,Growth,Annual,16,126.65,0,-6.0,3,2,5,0,0
+EU-01575,Germany,Starter,Monthly,5,49.0,7,11.9,1,0,3,1,1
+EU-01576,Germany,Starter,Monthly,10,69.0,8,-13.9,3,0,7,0,0
+EU-01577,United Kingdom,Starter,Annual,13,58.65,16,-22.8,1,0,4,1,0
+EU-01578,United Kingdom,Starter,Monthly,5,49.0,5,-16.7,4,0,6,1,0
+EU-01579,United Kingdom,Enterprise,Annual,15,424.15,31,-43.9,1,2,5,1,0
+EU-01580,Luxembourg,Starter,Annual,38,41.65,9,3.3,3,0,6,1,0
+EU-01581,United Kingdom,Growth,Monthly,11,269.0,10,34.1,3,1,4,1,0
+EU-01582,Ireland,Starter,Monthly,21,49.0,9,23.5,3,1,7,1,0
+EU-01583,Netherlands,Starter,Monthly,7,69.0,10,-12.0,1,0,5,1,0
+EU-01584,Ireland,Growth,Monthly,23,149.0,27,22.9,1,0,7,1,0
+EU-01585,Luxembourg,Growth,Monthly,4,169.0,9,-64.2,1,0,5,1,1
+EU-01586,Ireland,Growth,Monthly,2,149.0,13,-3.8,0,2,5,1,1
+EU-01587,United Kingdom,Growth,Monthly,13,169.0,10,22.4,1,1,6,0,1
+EU-01588,United Kingdom,Growth,Monthly,6,149.0,13,-7.3,2,0,4,1,0
+EU-01589,Germany,Growth,Annual,26,126.65,26,30.7,1,0,6,0,0
+EU-01590,United Kingdom,Growth,Annual,13,169.15,8,4.4,2,1,7,1,0
+EU-01591,Ireland,Starter,Monthly,4,49.0,8,53.7,1,2,9,1,0
+EU-01592,United Kingdom,Growth,Annual,17,169.15,16,-5.7,0,0,6,1,0
+EU-01593,Ireland,Starter,Monthly,2,49.0,10,-25.8,0,1,5,0,1
+EU-01594,Netherlands,Starter,Monthly,7,49.0,11,-12.6,2,0,6,1,0
+EU-01595,Netherlands,Growth,Monthly,13,149.0,12,-38.8,1,2,4,0,1
+EU-01596,Germany,Starter,Annual,45,41.65,5,-22.6,1,0,8,1,0
+EU-01597,Germany,Starter,Annual,23,143.65,11,10.1,2,1,7,1,0
+EU-01598,Ireland,Starter,Monthly,11,49.0,11,-28.7,0,0,9,1,0
+EU-01599,United Kingdom,Growth,Annual,11,169.15,20,-28.8,0,0,7,1,0
+EU-01600,Netherlands,Growth,Monthly,15,149.0,6,68.6,3,0,5,1,1
+EU-01601,Ireland,Enterprise,Annual,27,526.15,20,-32.1,1,0,3,1,0
+EU-01602,Germany,Starter,Monthly,27,69.0,6,-34.7,1,1,6,1,0
+EU-01603,Ireland,Starter,Monthly,17,49.0,10,-0.6,1,1,8,1,0
+EU-01604,Netherlands,Starter,Monthly,20,49.0,5,21.9,1,0,8,1,1
+EU-01605,Netherlands,Growth,Monthly,3,149.0,22,-35.8,2,0,5,1,1
+EU-01606,Netherlands,Growth,Annual,18,126.65,23,-50.7,2,0,4,1,0
+EU-01607,Netherlands,Starter,Annual,33,41.65,10,-0.7,2,0,6,1,0
+EU-01608,Netherlands,Enterprise,Monthly,18,619.0,8,-1.6,1,0,6,1,0
+EU-01609,Netherlands,Growth,Monthly,4,169.0,28,22.0,3,0,6,1,0
+EU-01610,United Kingdom,Starter,Monthly,13,69.0,10,23.7,0,0,9,0,1
+EU-01611,Netherlands,Starter,Monthly,1,49.0,11,-68.4,2,0,5,1,1
+EU-01612,Germany,Growth,Monthly,8,149.0,11,45.4,1,0,7,1,0
+EU-01613,United Kingdom,Growth,Annual,29,126.65,17,-12.0,3,0,6,1,0
+EU-01614,Ireland,Starter,Monthly,5,49.0,11,4.3,2,0,3,0,0
+EU-01615,United Kingdom,Starter,Monthly,5,69.0,10,25.0,1,2,4,1,0
+EU-01616,Netherlands,Starter,Monthly,12,99.0,11,-8.8,1,0,6,1,0
+EU-01617,Ireland,Starter,Monthly,19,49.0,8,3.8,0,0,8,1,0
+EU-01618,Luxembourg,Growth,Annual,52,126.65,17,-28.1,0,0,7,1,0
+EU-01619,Netherlands,Growth,Monthly,2,149.0,23,-11.3,1,1,6,1,0
+EU-01620,Ireland,Growth,Monthly,7,149.0,4,-11.6,3,0,5,0,1
+EU-01621,Netherlands,Starter,Monthly,5,49.0,16,14.4,2,1,4,1,0
+EU-01622,United Kingdom,Growth,Annual,22,126.65,22,11.5,0,0,8,1,0
+EU-01623,United Kingdom,Starter,Monthly,2,69.0,9,-37.7,4,0,6,1,1
+EU-01624,Luxembourg,Starter,Monthly,18,99.0,15,4.9,0,0,5,1,0
+EU-01625,Netherlands,Starter,Monthly,8,49.0,1,8.5,4,0,6,1,1
+EU-01626,Germany,Enterprise,Annual,30,441.15,15,9.5,3,3,5,1,0
+EU-01627,United Kingdom,Starter,Annual,26,41.65,2,0.3,4,0,6,1,0
+EU-01628,Netherlands,Starter,Annual,28,41.65,8,27.7,1,0,8,1,0
+EU-01629,Ireland,Starter,Monthly,6,169.0,11,-30.0,1,0,2,1,0
+EU-01630,Netherlands,Growth,Monthly,7,169.0,11,-52.5,3,1,5,1,1
+EU-01631,United Kingdom,Growth,Monthly,12,269.0,12,-14.5,4,0,6,1,1
+EU-01632,Germany,Starter,Monthly,10,99.0,10,13.2,1,1,6,1,0
+EU-01633,United Kingdom,Enterprise,Monthly,21,519.0,49,-3.2,2,0,3,1,0
+EU-01634,United Kingdom,Growth,Monthly,9,149.0,15,-4.6,1,0,7,0,0
+EU-01635,United Kingdom,Starter,Monthly,23,49.0,16,-25.7,1,0,3,1,1
+EU-01636,Luxembourg,Starter,Monthly,18,49.0,8,33.4,1,0,4,1,0
+EU-01637,Ireland,Growth,Annual,7,126.65,10,-1.5,1,0,6,1,0
+EU-01638,Netherlands,Starter,Monthly,4,69.0,5,-6.9,2,0,7,0,0
+EU-01639,United Kingdom,Growth,Annual,15,126.65,12,0.9,1,0,5,1,0
+EU-01640,Ireland,Growth,Monthly,11,149.0,21,-5.3,1,0,7,0,0
+EU-01641,United Kingdom,Starter,Monthly,15,49.0,8,-4.4,0,1,7,1,0
+EU-01642,United Kingdom,Enterprise,Annual,28,526.15,22,17.9,1,0,5,1,0
+EU-01643,Luxembourg,Growth,Monthly,1,149.0,3,-7.6,1,0,8,1,1
+EU-01644,Luxembourg,Growth,Monthly,10,149.0,18,53.0,1,0,7,0,0
+EU-01645,Luxembourg,Growth,Monthly,11,199.0,6,-11.0,1,1,8,1,0
+EU-01646,United Kingdom,Growth,Annual,21,169.15,21,16.2,1,0,9,1,0
+EU-01647,United Kingdom,Starter,Monthly,6,99.0,6,5.6,2,0,7,1,0
+EU-01648,Germany,Growth,Annual,13,126.65,10,-0.1,2,0,4,1,0
+EU-01649,Netherlands,Starter,Annual,21,41.65,5,-13.8,3,0,8,1,0
+EU-01650,Netherlands,Growth,Monthly,1,199.0,26,-40.4,3,0,7,1,1
+EU-01651,Luxembourg,Starter,Monthly,9,49.0,13,-53.2,2,0,6,1,1
+EU-01652,United Kingdom,Starter,Monthly,10,99.0,6,58.6,1,0,6,1,0
+EU-01653,Germany,Growth,Monthly,12,149.0,18,-29.9,5,0,3,0,1
+EU-01654,Ireland,Growth,Monthly,6,149.0,13,-17.1,1,1,9,1,1
+EU-01655,Luxembourg,Enterprise,Monthly,6,519.0,33,-53.5,2,2,4,1,1
+EU-01656,Netherlands,Enterprise,Monthly,11,499.0,52,9.3,1,2,4,0,1
+EU-01657,Netherlands,Growth,Annual,8,126.65,13,-31.2,2,0,5,1,0
+EU-01658,Ireland,Starter,Monthly,12,49.0,11,-16.4,2,0,6,1,1
+EU-01659,United Kingdom,Starter,Monthly,26,169.0,9,-1.3,3,0,1,1,1
+EU-01660,United Kingdom,Starter,Annual,18,84.15,9,-6.2,3,0,4,0,0
+EU-01661,United Kingdom,Growth,Monthly,22,169.0,12,11.8,1,0,6,1,0
+EU-01662,United Kingdom,Starter,Monthly,10,49.0,11,-25.2,6,1,3,1,1
+EU-01663,Germany,Growth,Annual,39,169.15,11,-33.5,0,0,8,1,0
+EU-01664,United Kingdom,Growth,Monthly,23,199.0,18,-19.6,3,2,8,1,1
+EU-01665,United Kingdom,Starter,Annual,60,58.65,6,-34.3,1,0,9,1,0
+EU-01666,United Kingdom,Starter,Monthly,9,49.0,7,-14.7,3,1,5,1,1
+EU-01667,Luxembourg,Growth,Annual,10,169.15,22,4.7,2,0,5,0,0
+EU-01668,United Kingdom,Growth,Annual,30,143.65,22,-30.6,1,0,8,1,0
+EU-01669,Netherlands,Starter,Monthly,6,99.0,11,-30.5,0,3,3,1,1
+EU-01670,Luxembourg,Starter,Monthly,1,49.0,11,-15.8,2,1,6,1,0
+EU-01671,United Kingdom,Starter,Monthly,5,49.0,6,-8.9,0,0,4,1,0
+EU-01672,United Kingdom,Starter,Monthly,15,49.0,13,-13.7,4,0,5,1,0
+EU-01673,United Kingdom,Starter,Monthly,9,99.0,7,-9.7,1,0,10,1,0
+EU-01674,Netherlands,Starter,Monthly,12,49.0,3,54.6,0,0,7,1,1
+EU-01675,Germany,Growth,Annual,26,169.15,15,19.0,2,1,5,1,0
+EU-01676,Luxembourg,Starter,Monthly,3,69.0,12,-32.9,4,0,6,1,1
+EU-01677,United Kingdom,Starter,Annual,13,41.65,8,-11.8,4,0,4,1,1
+EU-01678,Luxembourg,Growth,Annual,34,126.65,15,1.4,2,0,9,1,0
+EU-01679,Netherlands,Starter,Annual,22,143.65,9,33.8,1,1,7,1,0
+EU-01680,Netherlands,Starter,Annual,25,143.65,10,-34.3,3,0,6,1,0
+EU-01681,United Kingdom,Starter,Monthly,4,99.0,11,15.4,0,0,8,1,0
+EU-01682,Ireland,Growth,Monthly,12,149.0,13,22.0,1,0,6,1,0
+EU-01683,Ireland,Growth,Annual,4,126.65,20,1.3,1,2,6,0,0
+EU-01684,Ireland,Starter,Annual,11,41.65,8,-19.0,0,1,7,1,0
+EU-01685,Netherlands,Starter,Monthly,24,49.0,0,-1.6,1,0,6,1,0
+EU-01686,Luxembourg,Growth,Annual,44,143.65,12,-37.5,1,0,10,1,0
+EU-01687,Netherlands,Starter,Monthly,14,49.0,6,3.5,1,0,9,1,0
+EU-01688,Germany,Starter,Annual,13,41.65,13,8.2,0,2,5,1,0
+EU-01689,Ireland,Starter,Monthly,18,49.0,3,-34.4,1,0,6,1,0
+EU-01690,Ireland,Enterprise,Monthly,1,549.0,41,-12.7,3,0,6,1,0
+EU-01691,Germany,Starter,Monthly,6,49.0,9,47.2,4,0,1,0,1
+EU-01692,United Kingdom,Enterprise,Annual,20,466.65,21,9.1,1,0,9,1,0
+EU-01693,United Kingdom,Growth,Monthly,12,269.0,17,-48.0,0,1,6,1,1
+EU-01694,Netherlands,Starter,Monthly,16,49.0,13,-29.7,2,0,7,1,1
+EU-01695,Netherlands,Starter,Annual,21,58.65,9,29.3,2,1,7,1,0
+EU-01696,Germany,Growth,Monthly,11,199.0,16,-35.0,0,0,8,0,1
+EU-01697,United Kingdom,Growth,Monthly,11,169.0,16,7.2,1,0,6,1,0
+EU-01698,Germany,Growth,Monthly,19,199.0,4,-26.2,2,2,10,1,0
+EU-01699,Germany,Starter,Monthly,8,69.0,8,-6.4,1,0,3,1,1
+EU-01700,Ireland,Starter,Monthly,4,49.0,9,-32.6,3,0,4,0,1
+EU-01701,Netherlands,Starter,Monthly,15,99.0,8,-20.5,0,0,7,0,0
+EU-01702,Germany,Starter,Monthly,5,69.0,11,12.6,2,0,10,0,0
+EU-01703,Ireland,Starter,Monthly,1,69.0,13,-50.9,3,3,5,1,1
+EU-01704,Luxembourg,Starter,Annual,17,41.65,5,17.7,0,0,7,1,0
+EU-01705,Luxembourg,Starter,Monthly,10,49.0,14,-59.5,1,1,6,1,1
+EU-01706,Netherlands,Growth,Annual,24,169.15,5,-5.9,1,0,5,1,0
+EU-01707,Netherlands,Starter,Monthly,9,99.0,4,-54.4,4,0,5,1,1
+EU-01708,Netherlands,Starter,Monthly,1,49.0,5,10.2,4,0,7,1,0
+EU-01709,United Kingdom,Growth,Annual,21,126.65,11,-34.1,1,1,7,1,0
+EU-01710,Ireland,Starter,Annual,16,41.65,2,14.3,1,0,4,1,0
+EU-01711,Luxembourg,Growth,Annual,23,126.65,17,43.9,1,0,6,1,0
+EU-01712,Ireland,Growth,Annual,45,126.65,21,-53.7,0,0,4,1,0
+EU-01713,Netherlands,Enterprise,Monthly,7,499.0,37,10.9,1,1,7,1,0
+EU-01714,Germany,Growth,Annual,22,143.65,11,9.8,1,3,5,1,0
+EU-01715,Ireland,Growth,Annual,26,126.65,11,-20.7,1,3,9,1,0
+EU-01716,Ireland,Enterprise,Annual,10,441.15,26,-59.6,0,0,4,0,0
+EU-01717,Ireland,Starter,Monthly,12,99.0,2,10.6,4,0,5,1,0
+EU-01718,United Kingdom,Starter,Monthly,17,69.0,8,-58.3,4,1,5,1,1
+EU-01719,Germany,Enterprise,Annual,13,441.15,40,17.8,2,1,6,1,0
+EU-01720,Luxembourg,Starter,Monthly,6,69.0,11,35.7,2,0,6,1,0
+EU-01721,Germany,Growth,Annual,9,228.65,24,-12.1,2,0,6,1,0
+EU-01722,Luxembourg,Growth,Monthly,12,199.0,15,-7.2,4,1,4,1,0
+EU-01723,Luxembourg,Starter,Annual,25,41.65,5,13.4,0,2,4,1,0
+EU-01724,Ireland,Growth,Monthly,31,149.0,3,-2.8,0,0,9,1,0
+EU-01725,United Kingdom,Growth,Annual,19,143.65,12,-19.7,0,0,5,1,0
+EU-01726,Luxembourg,Starter,Monthly,9,169.0,15,-21.8,3,1,1,1,1
+EU-01727,United Kingdom,Starter,Monthly,44,49.0,10,-1.6,3,0,7,0,0
+EU-01728,Luxembourg,Starter,Annual,22,84.15,3,-7.4,2,0,8,1,0
+EU-01729,Ireland,Starter,Monthly,17,49.0,7,-29.1,1,0,1,1,1
+EU-01730,Ireland,Growth,Monthly,2,149.0,18,-5.4,2,0,8,1,0
+EU-01731,Ireland,Starter,Monthly,11,99.0,1,-9.3,1,2,6,1,0
+EU-01732,Netherlands,Starter,Annual,5,84.15,8,31.3,0,0,6,1,0
+EU-01733,United Kingdom,Starter,Monthly,6,49.0,1,-7.0,1,0,7,0,1
+EU-01734,Ireland,Starter,Monthly,3,169.0,1,19.3,2,0,6,0,0
+EU-01735,United Kingdom,Enterprise,Annual,27,441.15,35,-3.9,2,0,6,1,0
+EU-01736,Ireland,Starter,Annual,26,58.65,4,-35.1,0,0,7,1,0
+EU-01737,United Kingdom,Starter,Annual,27,41.65,12,-47.2,3,0,5,1,0
+EU-01738,Ireland,Starter,Monthly,6,69.0,3,-4.5,1,0,6,1,1
+EU-01739,United Kingdom,Starter,Monthly,8,99.0,12,-1.8,0,0,6,0,0
+EU-01740,Netherlands,Starter,Monthly,2,49.0,8,-4.5,1,1,8,1,0
+EU-01741,Ireland,Starter,Monthly,16,99.0,4,-16.4,3,0,4,0,1
+EU-01742,Germany,Starter,Annual,35,58.65,6,-48.2,0,0,3,1,0
+EU-01743,Ireland,Starter,Annual,9,41.65,4,-8.2,4,0,4,1,0
+EU-01744,Ireland,Growth,Monthly,5,169.0,16,1.1,2,0,3,1,1
+EU-01745,United Kingdom,Starter,Annual,24,41.65,11,10.6,3,0,7,0,0
+EU-01746,Luxembourg,Starter,Monthly,5,169.0,5,11.8,0,0,5,1,0
+EU-01747,Luxembourg,Growth,Monthly,2,269.0,17,-52.5,2,1,10,1,1
+EU-01748,Germany,Starter,Monthly,7,169.0,5,14.6,1,0,4,1,1
+EU-01749,United Kingdom,Growth,Monthly,12,169.0,13,-15.1,1,0,5,1,0
+EU-01750,United Kingdom,Growth,Monthly,20,149.0,11,-55.4,1,0,8,1,0
+EU-01751,United Kingdom,Growth,Annual,26,228.65,13,69.5,2,1,3,0,0
+EU-01752,Luxembourg,Growth,Monthly,8,149.0,18,-30.0,2,0,4,1,1
+EU-01753,Netherlands,Growth,Annual,42,126.65,12,-7.7,0,3,10,1,0
+EU-01754,Ireland,Growth,Annual,23,169.15,10,-17.5,3,0,1,1,0
+EU-01755,Germany,Growth,Monthly,9,199.0,19,1.3,0,0,7,1,0
+EU-01756,United Kingdom,Growth,Monthly,4,169.0,8,-2.8,1,0,4,0,0
+EU-01757,Luxembourg,Growth,Monthly,6,149.0,17,-22.6,1,0,8,1,0
+EU-01758,Germany,Starter,Monthly,26,99.0,15,-20.8,3,0,4,1,0
+EU-01759,Ireland,Growth,Annual,7,126.65,13,-8.1,3,0,4,1,0
+EU-01760,Luxembourg,Starter,Monthly,10,99.0,7,70.5,1,0,7,1,0
+EU-01761,Luxembourg,Starter,Annual,35,84.15,3,11.6,1,0,4,1,0
+EU-01762,Ireland,Starter,Monthly,11,169.0,9,3.6,1,0,5,0,1
+EU-01763,Netherlands,Starter,Annual,12,143.65,10,-2.0,0,0,10,1,0
+EU-01764,United Kingdom,Enterprise,Annual,11,424.15,50,-3.2,1,0,7,1,0
+EU-01765,Netherlands,Starter,Monthly,8,49.0,11,16.3,3,0,7,0,0
+EU-01766,Ireland,Growth,Annual,40,169.15,28,-8.6,1,0,4,1,0
+EU-01767,Netherlands,Enterprise,Annual,6,466.65,37,22.2,3,0,5,1,0
+EU-01768,Germany,Growth,Monthly,18,169.0,19,-17.3,1,0,6,1,0
+EU-01769,Ireland,Growth,Annual,26,143.65,9,34.2,2,0,4,1,0
+EU-01770,Ireland,Starter,Monthly,7,69.0,0,-13.4,1,0,6,1,1
+EU-01771,United Kingdom,Starter,Monthly,6,169.0,14,9.4,2,1,1,1,1
+EU-01772,United Kingdom,Growth,Monthly,6,149.0,19,-17.4,2,0,7,1,0
+EU-01773,United Kingdom,Growth,Monthly,27,199.0,18,-15.3,2,0,5,1,0
+EU-01774,Netherlands,Starter,Monthly,12,169.0,13,-35.1,1,1,6,1,0
+EU-01775,Netherlands,Growth,Monthly,3,169.0,32,50.4,2,0,8,1,0
+EU-01776,Netherlands,Enterprise,Annual,34,424.15,32,-31.5,2,2,7,1,0
+EU-01777,Netherlands,Starter,Monthly,17,49.0,11,-27.3,1,0,8,1,0
+EU-01778,Ireland,Starter,Monthly,5,49.0,16,39.4,2,0,5,1,0
+EU-01779,Netherlands,Growth,Annual,24,126.65,6,9.5,6,0,4,0,0
+EU-01780,Germany,Starter,Annual,53,41.65,8,-16.6,1,0,6,1,0
+EU-01781,United Kingdom,Enterprise,Annual,34,466.65,30,4.7,3,1,3,1,0
+EU-01782,Germany,Starter,Monthly,13,69.0,5,-6.0,2,0,7,1,0
+EU-01783,Luxembourg,Growth,Monthly,4,149.0,20,30.7,0,0,4,1,1
+EU-01784,Netherlands,Enterprise,Annual,36,424.15,21,-35.6,4,0,3,1,0
+EU-01785,Ireland,Starter,Monthly,5,49.0,5,-26.8,0,3,7,1,1
+EU-01786,United Kingdom,Starter,Monthly,31,169.0,7,9.7,2,2,3,0,1
+EU-01787,United Kingdom,Growth,Monthly,7,199.0,24,-19.7,0,0,9,0,0
+EU-01788,United Kingdom,Starter,Monthly,21,49.0,12,1.8,1,0,6,1,0
+EU-01789,Ireland,Growth,Annual,20,143.65,30,26.0,1,0,10,1,0
+EU-01790,Ireland,Starter,Annual,26,41.65,7,13.4,0,0,5,1,0
+EU-01791,Germany,Growth,Annual,10,169.15,15,7.9,3,0,5,0,0
+EU-01792,Ireland,Starter,Monthly,2,49.0,3,-48.4,2,0,8,1,1
+EU-01793,United Kingdom,Starter,Monthly,21,49.0,10,-6.9,1,0,7,1,0
+EU-01794,United Kingdom,Growth,Annual,47,228.65,21,20.8,4,2,4,0,0
+EU-01795,Netherlands,Growth,Annual,17,169.15,17,-18.9,4,0,8,1,0
+EU-01796,United Kingdom,Starter,Annual,17,143.65,9,-14.7,1,0,2,1,0
+EU-01797,United Kingdom,Growth,Annual,18,126.65,15,-12.7,3,0,6,0,1
+EU-01798,Ireland,Growth,Annual,3,126.65,13,3.1,3,0,4,1,0
+EU-01799,Germany,Growth,Monthly,6,199.0,20,-29.0,4,0,1,0,1
+EU-01800,United Kingdom,Growth,Monthly,11,169.0,17,-32.8,2,0,5,1,0
+EU-01801,United Kingdom,Starter,Monthly,3,49.0,15,-16.3,5,0,4,1,0
+EU-01802,Netherlands,Starter,Monthly,7,99.0,1,-13.4,1,1,9,0,1
+EU-01803,Germany,Growth,Annual,14,169.15,7,6.7,2,0,1,1,0
+EU-01804,Ireland,Enterprise,Annual,37,441.15,55,-3.0,1,0,8,1,0
+EU-01805,Germany,Starter,Monthly,28,169.0,6,-37.4,4,0,5,1,1
+EU-01806,Ireland,Enterprise,Annual,6,424.15,32,20.5,2,0,3,1,0
+EU-01807,United Kingdom,Starter,Monthly,17,49.0,8,-1.9,2,1,5,1,0
+EU-01808,Netherlands,Starter,Annual,24,84.15,6,-2.7,0,1,4,1,0
+EU-01809,United Kingdom,Starter,Annual,15,41.65,6,-0.1,3,3,5,1,1
+EU-01810,Ireland,Starter,Monthly,10,49.0,4,-0.3,2,1,3,1,1
+EU-01811,Netherlands,Growth,Monthly,1,149.0,13,-6.0,1,0,8,0,1
+EU-01812,Germany,Growth,Annual,13,228.65,19,-9.4,2,0,3,1,0
+EU-01813,United Kingdom,Growth,Annual,30,169.15,7,-5.6,1,1,10,1,0
+EU-01814,United Kingdom,Starter,Monthly,2,69.0,11,24.4,1,1,10,0,1
+EU-01815,Netherlands,Starter,Annual,14,41.65,13,16.0,4,0,6,1,0
+EU-01816,Netherlands,Starter,Annual,22,41.65,5,-14.8,1,0,7,1,0
+EU-01817,United Kingdom,Starter,Monthly,1,49.0,5,-35.7,2,0,4,1,1
+EU-01818,Netherlands,Starter,Monthly,18,99.0,6,15.3,2,1,8,0,0
+EU-01819,Ireland,Growth,Annual,1,169.15,9,15.2,1,2,6,1,0
+EU-01820,United Kingdom,Starter,Monthly,16,49.0,12,-29.1,1,0,10,1,1
+EU-01821,United Kingdom,Starter,Monthly,4,69.0,9,-11.2,1,0,6,0,0
+EU-01822,United Kingdom,Starter,Annual,21,41.65,5,-38.2,3,0,5,1,0
+EU-01823,Ireland,Starter,Monthly,11,49.0,10,23.5,2,0,7,1,0
+EU-01824,Ireland,Starter,Monthly,20,49.0,14,0.5,1,1,8,1,0
+EU-01825,Ireland,Enterprise,Annual,12,424.15,43,-21.5,0,0,8,1,0
+EU-01826,Germany,Enterprise,Annual,31,441.15,34,20.5,2,0,7,1,0
+EU-01827,Netherlands,Growth,Annual,10,126.65,7,2.3,2,1,5,1,0
+EU-01828,Germany,Starter,Monthly,4,49.0,8,3.2,0,1,4,1,0
+EU-01829,Ireland,Starter,Monthly,6,69.0,10,48.4,3,2,6,1,1
+EU-01830,Netherlands,Enterprise,Annual,12,441.15,37,19.8,1,2,1,1,0
+EU-01831,Germany,Starter,Monthly,4,69.0,10,-51.5,0,0,3,1,0
+EU-01832,Germany,Starter,Monthly,18,49.0,9,-7.9,0,0,5,1,0
+EU-01833,Germany,Growth,Annual,53,126.65,18,-17.1,1,0,5,1,0
+EU-01834,Luxembourg,Growth,Monthly,20,169.0,28,33.7,0,0,6,1,0
+EU-01835,Ireland,Starter,Annual,17,84.15,5,-11.6,1,2,5,1,1
+EU-01836,Luxembourg,Growth,Monthly,11,149.0,20,-9.3,3,0,6,1,0
+EU-01837,United Kingdom,Enterprise,Annual,13,466.65,34,2.8,4,0,8,1,0
+EU-01838,Netherlands,Enterprise,Annual,7,424.15,18,-38.4,1,0,6,1,0
+EU-01839,United Kingdom,Growth,Annual,29,126.65,6,-14.0,0,1,5,1,0
+EU-01840,United Kingdom,Enterprise,Annual,13,424.15,24,8.9,4,2,4,1,0
+EU-01841,United Kingdom,Starter,Monthly,3,49.0,7,-1.3,0,0,8,1,0
+EU-01842,United Kingdom,Growth,Annual,6,143.65,4,-21.0,0,1,2,1,0
+EU-01843,Netherlands,Starter,Annual,9,41.65,6,12.9,2,1,3,1,0
+EU-01844,Germany,Growth,Monthly,3,149.0,28,39.3,2,0,8,1,0
+EU-01845,Ireland,Starter,Monthly,6,49.0,7,18.1,3,3,5,1,1
+EU-01846,United Kingdom,Starter,Monthly,1,99.0,17,-25.8,0,0,8,1,0
+EU-01847,Ireland,Starter,Annual,6,58.65,4,-1.8,0,0,10,1,0
+EU-01848,Germany,Starter,Monthly,6,69.0,7,-57.1,2,0,4,1,1
+EU-01849,Ireland,Starter,Annual,31,41.65,4,-3.2,2,1,4,1,0
+EU-01850,Germany,Starter,Monthly,4,49.0,2,-27.3,4,0,1,1,1
+EU-01851,Ireland,Starter,Monthly,6,49.0,14,-0.3,2,0,4,1,0
+EU-01852,Ireland,Growth,Monthly,3,149.0,18,32.8,3,3,2,1,1
+EU-01853,United Kingdom,Growth,Annual,29,143.65,3,75.0,1,0,7,1,0
+EU-01854,Ireland,Growth,Monthly,20,169.0,20,-22.4,1,0,5,1,0
+EU-01855,Netherlands,Starter,Monthly,14,99.0,11,-4.5,2,0,5,1,0
+EU-01856,United Kingdom,Growth,Annual,30,126.65,17,-6.5,1,0,6,0,0
+EU-01857,Luxembourg,Starter,Monthly,3,99.0,14,-56.1,4,0,4,1,1
+EU-01858,Netherlands,Growth,Annual,17,169.15,9,-8.5,0,0,10,1,0
+EU-01859,Luxembourg,Growth,Annual,12,126.65,28,-14.7,0,0,4,1,0
+EU-01860,Germany,Starter,Monthly,3,69.0,0,-26.5,5,0,3,0,1
+EU-01861,United Kingdom,Growth,Annual,60,143.65,7,-7.3,1,2,3,0,0
+EU-01862,Germany,Starter,Monthly,4,169.0,6,26.2,3,0,8,1,0
+EU-01863,United Kingdom,Starter,Monthly,15,99.0,12,-2.4,3,0,3,1,0
+EU-01864,United Kingdom,Growth,Monthly,1,149.0,15,-36.9,2,1,6,1,1
+EU-01865,United Kingdom,Growth,Monthly,1,169.0,32,-31.5,2,0,7,1,0
+EU-01866,United Kingdom,Starter,Annual,15,84.15,9,-8.5,1,0,2,0,0
+EU-01867,Ireland,Starter,Monthly,6,69.0,17,-10.9,2,0,3,1,0
+EU-01868,Netherlands,Starter,Monthly,10,49.0,17,-8.9,2,0,8,1,0
+EU-01869,Ireland,Growth,Annual,32,126.65,26,10.4,4,0,4,1,0
+EU-01870,Netherlands,Starter,Monthly,5,49.0,2,-7.4,1,0,2,1,1
+EU-01871,Germany,Starter,Annual,22,58.65,18,-11.0,1,0,7,1,0
+EU-01872,United Kingdom,Growth,Annual,5,126.65,9,-28.7,1,0,7,1,0
+EU-01873,United Kingdom,Starter,Monthly,22,69.0,12,16.2,2,0,1,1,0
+EU-01874,United Kingdom,Growth,Annual,18,169.15,1,-47.3,3,3,5,1,1
+EU-01875,Netherlands,Starter,Monthly,4,69.0,11,-9.1,2,0,9,1,0
+EU-01876,Ireland,Starter,Monthly,10,49.0,13,-6.6,0,1,9,1,1
+EU-01877,Ireland,Starter,Monthly,10,49.0,5,-32.2,0,1,10,1,0
+EU-01878,United Kingdom,Growth,Annual,14,126.65,0,-7.3,3,1,3,1,0
+EU-01879,Netherlands,Enterprise,Annual,21,424.15,23,16.8,1,0,8,1,0
+EU-01880,United Kingdom,Enterprise,Annual,29,424.15,19,42.6,1,1,10,1,0
+EU-01881,United Kingdom,Growth,Annual,15,126.65,16,-33.6,1,1,7,1,0
+EU-01882,United Kingdom,Starter,Annual,37,41.65,5,7.6,4,0,5,1,0
+EU-01883,Germany,Growth,Monthly,10,199.0,26,21.2,1,2,1,1,0
+EU-01884,Germany,Growth,Monthly,5,149.0,7,16.2,1,1,9,1,0
+EU-01885,Luxembourg,Growth,Annual,16,126.65,17,80.0,2,0,7,0,0
+EU-01886,United Kingdom,Starter,Monthly,11,69.0,4,-40.3,1,0,6,1,0
+EU-01887,Netherlands,Starter,Monthly,3,49.0,9,49.1,0,0,10,0,0
+EU-01888,United Kingdom,Growth,Monthly,16,169.0,14,-35.4,0,0,6,0,0
+EU-01889,Ireland,Growth,Monthly,4,199.0,22,6.4,1,0,4,1,0
+EU-01890,Germany,Starter,Monthly,5,49.0,11,-63.5,1,0,6,1,1
+EU-01891,Netherlands,Enterprise,Annual,32,526.15,31,-23.1,0,1,6,1,0
+EU-01892,Germany,Starter,Monthly,19,169.0,8,-21.2,3,2,5,1,0
+EU-01893,Germany,Starter,Annual,26,41.65,8,-27.7,0,0,4,1,0
+EU-01894,United Kingdom,Starter,Monthly,18,99.0,11,37.4,2,0,5,0,0
+EU-01895,United Kingdom,Enterprise,Annual,16,424.15,35,-10.4,0,0,6,1,0
+EU-01896,Netherlands,Growth,Annual,25,143.65,8,11.0,2,1,4,1,0
+EU-01897,United Kingdom,Starter,Monthly,11,49.0,12,-1.7,2,0,6,1,0
+EU-01898,Germany,Enterprise,Annual,19,424.15,59,-17.4,1,0,8,1,0
+EU-01899,Ireland,Starter,Monthly,17,49.0,10,-68.5,0,2,4,1,1
+EU-01900,United Kingdom,Starter,Monthly,33,99.0,8,46.4,1,0,8,0,0
+EU-01901,United Kingdom,Starter,Monthly,7,49.0,5,9.8,2,0,7,1,0
+EU-01902,Netherlands,Enterprise,Monthly,5,499.0,11,-54.5,4,1,4,0,1
+EU-01903,Netherlands,Starter,Monthly,8,49.0,8,11.5,4,0,4,1,0
+EU-01904,Netherlands,Starter,Annual,29,84.15,8,-11.0,2,0,3,1,0
+EU-01905,Ireland,Growth,Annual,19,126.65,13,46.1,0,0,8,0,0
+EU-01906,Ireland,Enterprise,Annual,19,424.15,21,7.9,2,0,7,1,0
+EU-01907,Ireland,Starter,Monthly,5,69.0,11,-15.9,2,0,4,1,0
+EU-01908,Luxembourg,Growth,Monthly,6,149.0,13,45.6,2,0,7,1,0
+EU-01909,Netherlands,Starter,Monthly,9,49.0,16,-50.5,1,0,6,1,0
+EU-01910,Luxembourg,Growth,Annual,37,228.65,23,-38.0,1,0,4,1,0
+EU-01911,Netherlands,Starter,Monthly,7,49.0,11,11.5,1,0,8,1,0
+EU-01912,United Kingdom,Starter,Monthly,10,69.0,15,-7.7,2,0,3,1,1
+EU-01913,Netherlands,Starter,Monthly,13,69.0,18,3.0,3,0,3,1,0
+EU-01914,United Kingdom,Starter,Monthly,3,49.0,5,54.0,1,0,7,1,0
+EU-01915,Germany,Starter,Monthly,2,49.0,9,-49.1,1,0,5,1,1
+EU-01916,Netherlands,Starter,Annual,28,84.15,9,9.8,1,0,5,0,0
+EU-01917,United Kingdom,Starter,Monthly,5,49.0,10,25.6,3,0,3,1,1
+EU-01918,Germany,Starter,Monthly,2,69.0,11,-23.4,0,0,6,1,0
+EU-01919,United Kingdom,Growth,Annual,17,126.65,16,-8.1,3,0,5,1,0
+EU-01920,Netherlands,Growth,Monthly,7,199.0,26,-18.4,2,1,7,1,0
+EU-01921,Ireland,Enterprise,Monthly,10,519.0,40,21.1,2,0,5,1,0
+EU-01922,United Kingdom,Growth,Annual,39,228.65,13,-89.3,0,0,8,1,0
+EU-01923,Netherlands,Enterprise,Monthly,11,499.0,11,-50.5,0,0,7,1,0
+EU-01924,Ireland,Starter,Monthly,10,69.0,10,10.7,1,1,7,1,0
+EU-01925,Netherlands,Starter,Monthly,5,69.0,9,-3.9,4,0,5,0,0
+EU-01926,Germany,Growth,Monthly,10,169.0,11,-4.3,2,0,5,1,0
+EU-01927,United Kingdom,Starter,Monthly,9,49.0,13,-3.9,0,0,7,1,0
+EU-01928,Ireland,Starter,Annual,40,58.65,6,8.0,3,0,3,1,0
+EU-01929,United Kingdom,Starter,Monthly,20,99.0,7,37.6,0,0,4,1,0
+EU-01930,United Kingdom,Growth,Monthly,5,169.0,10,-12.3,2,1,5,1,1
+EU-01931,Germany,Enterprise,Annual,11,466.65,9,-14.0,1,0,7,1,0
+EU-01932,Germany,Starter,Monthly,17,69.0,19,4.8,1,0,7,1,0
+EU-01933,Ireland,Growth,Annual,6,126.65,35,19.3,2,0,6,1,0
+EU-01934,Netherlands,Starter,Monthly,2,49.0,8,-48.1,2,0,6,1,1
+EU-01935,United Kingdom,Starter,Monthly,10,99.0,10,10.7,1,0,2,0,1
+EU-01936,Germany,Growth,Monthly,17,199.0,19,29.0,2,1,5,1,1
+EU-01937,Germany,Starter,Monthly,8,69.0,13,-0.9,3,0,1,1,0
+EU-01938,Ireland,Growth,Monthly,11,149.0,16,-47.2,2,3,4,1,1
+EU-01939,United Kingdom,Growth,Monthly,13,149.0,16,-0.2,3,0,7,1,0
+EU-01940,Ireland,Starter,Annual,18,143.65,5,-33.7,2,0,5,1,0
+EU-01941,United Kingdom,Growth,Monthly,3,199.0,12,1.0,0,0,6,0,0
+EU-01942,Ireland,Growth,Annual,21,126.65,22,-46.1,2,0,5,1,0
+EU-01943,United Kingdom,Growth,Monthly,26,169.0,7,-17.0,3,0,4,1,0
+EU-01944,United Kingdom,Starter,Annual,18,58.65,0,-7.6,3,0,8,1,0
+EU-01945,Germany,Starter,Monthly,11,99.0,10,-19.9,0,0,4,1,0
+EU-01946,United Kingdom,Growth,Monthly,7,169.0,17,-2.1,2,0,9,1,0
+EU-01947,Luxembourg,Starter,Monthly,5,49.0,5,-6.9,1,0,6,1,0
+EU-01948,Netherlands,Enterprise,Annual,8,466.65,21,-29.5,2,0,4,1,0
+EU-01949,United Kingdom,Enterprise,Annual,37,466.65,13,-34.8,2,0,4,1,0
+EU-01950,Germany,Starter,Monthly,5,69.0,4,-67.9,3,0,4,1,1
+EU-01951,Netherlands,Starter,Annual,14,84.15,8,-1.5,0,0,7,1,0
+EU-01952,United Kingdom,Growth,Annual,11,126.65,27,37.5,0,0,7,1,0
+EU-01953,Netherlands,Starter,Monthly,20,49.0,8,13.6,2,0,5,1,0
+EU-01954,Germany,Starter,Annual,16,41.65,4,47.6,1,1,6,1,0
+EU-01955,Netherlands,Growth,Annual,4,143.65,12,23.4,0,0,7,1,0
+EU-01956,Luxembourg,Enterprise,Annual,22,424.15,31,-1.2,2,0,2,1,0
+EU-01957,Ireland,Growth,Monthly,6,149.0,23,19.7,1,0,5,1,0
+EU-01958,United Kingdom,Starter,Monthly,7,99.0,11,-3.0,1,0,6,1,1
+EU-01959,Netherlands,Growth,Monthly,6,169.0,9,10.0,4,0,6,0,1
+EU-01960,Ireland,Enterprise,Annual,60,441.15,42,-26.1,1,0,3,0,0
+EU-01961,Luxembourg,Enterprise,Annual,15,424.15,38,17.2,1,0,8,1,0
+EU-01962,Netherlands,Starter,Annual,46,84.15,8,-35.2,0,1,7,0,0
+EU-01963,Ireland,Growth,Annual,13,126.65,4,-50.3,2,0,7,1,0
+EU-01964,United Kingdom,Growth,Annual,33,126.65,19,38.3,0,0,6,0,0
+EU-01965,Netherlands,Starter,Monthly,1,99.0,15,13.6,0,0,7,1,1
+EU-01966,Ireland,Starter,Monthly,7,99.0,7,-49.0,1,0,8,1,1
+EU-01967,Germany,Growth,Annual,15,169.15,11,-21.6,2,0,6,1,0
+EU-01968,Ireland,Starter,Annual,14,84.15,6,52.0,0,0,2,1,1
+EU-01969,Netherlands,Starter,Monthly,1,69.0,8,-22.1,2,1,4,1,1
+EU-01970,United Kingdom,Growth,Annual,32,126.65,9,-7.5,2,0,4,1,1
+EU-01971,Germany,Starter,Monthly,10,49.0,10,27.4,5,0,5,0,0
+EU-01972,Luxembourg,Growth,Monthly,1,199.0,21,-26.3,3,0,7,1,0
+EU-01973,Netherlands,Starter,Monthly,1,99.0,15,73.9,2,0,4,0,0
+EU-01974,Ireland,Starter,Annual,6,58.65,11,37.5,3,0,5,1,0
+EU-01975,Germany,Starter,Annual,29,41.65,9,-17.7,0,0,6,1,0
+EU-01976,Germany,Enterprise,Annual,10,526.15,49,-26.8,1,0,3,1,0
+EU-01977,United Kingdom,Starter,Annual,10,41.65,7,-14.2,2,0,7,1,0
+EU-01978,Ireland,Starter,Annual,3,41.65,4,32.0,2,0,6,1,0
+EU-01979,United Kingdom,Enterprise,Monthly,7,549.0,0,-3.9,1,2,6,1,1
+EU-01980,United Kingdom,Growth,Annual,17,169.15,17,-29.6,2,0,5,1,0
+EU-01981,Luxembourg,Enterprise,Annual,19,424.15,33,8.3,1,2,3,1,0
+EU-01982,Netherlands,Starter,Monthly,6,169.0,7,-29.3,2,0,3,0,1
+EU-01983,Luxembourg,Growth,Monthly,2,149.0,10,-36.5,3,0,4,1,1
+EU-01984,Ireland,Starter,Monthly,2,49.0,6,-27.3,4,0,3,1,0
+EU-01985,Netherlands,Starter,Annual,28,41.65,12,-4.1,0,0,8,1,0
+EU-01986,Germany,Enterprise,Monthly,5,549.0,8,-3.0,3,0,2,1,0
+EU-01987,Netherlands,Growth,Monthly,4,149.0,13,2.4,1,1,6,1,0
+EU-01988,Ireland,Growth,Monthly,4,199.0,8,59.3,1,1,2,1,1
+EU-01989,Germany,Enterprise,Annual,17,424.15,58,-42.5,3,2,7,1,0
+EU-01990,United Kingdom,Starter,Monthly,23,49.0,11,-24.9,3,0,2,1,0
+EU-01991,Ireland,Enterprise,Monthly,6,519.0,21,-12.8,0,0,6,1,0
+EU-01992,Netherlands,Starter,Monthly,5,49.0,6,25.4,3,1,3,1,1
+EU-01993,Luxembourg,Starter,Annual,16,84.15,13,-28.1,2,1,8,1,1
+EU-01994,Ireland,Starter,Annual,27,41.65,6,-20.4,1,0,10,1,0
+EU-01995,Germany,Starter,Monthly,19,99.0,8,-22.7,3,0,7,1,1
+EU-01996,Ireland,Growth,Monthly,11,169.0,17,53.1,2,0,5,1,0
+EU-01997,United Kingdom,Enterprise,Annual,18,424.15,45,-41.1,7,0,2,1,0
+EU-01998,Luxembourg,Enterprise,Annual,10,424.15,28,12.1,1,0,7,1,0
+EU-01999,United Kingdom,Growth,Monthly,5,149.0,14,4.5,3,0,3,1,0
+EU-02000,United Kingdom,Growth,Annual,16,126.65,5,-16.5,0,0,7,0,0
+EU-02001,Germany,Enterprise,Annual,21,441.15,29,1.3,2,1,2,1,0
+EU-02002,Netherlands,Starter,Monthly,12,69.0,2,-29.6,0,1,10,1,0
+EU-02003,Ireland,Starter,Annual,49,41.65,10,31.7,3,0,8,1,0
+EU-02004,Luxembourg,Growth,Monthly,1,149.0,20,10.9,2,0,6,1,0
+EU-02005,Netherlands,Starter,Monthly,5,49.0,6,21.8,1,0,5,1,0
+EU-02006,Germany,Starter,Monthly,1,69.0,11,23.4,1,0,7,0,1
+EU-02007,Germany,Starter,Monthly,5,49.0,4,6.7,4,0,7,1,1
+EU-02008,Netherlands,Growth,Monthly,16,199.0,17,7.8,2,0,2,1,0
+EU-02009,Germany,Growth,Monthly,4,149.0,9,-61.0,2,0,4,1,0
+EU-02010,Germany,Enterprise,Annual,29,424.15,30,12.0,3,0,7,0,0
+EU-02011,Netherlands,Starter,Monthly,13,49.0,11,-21.4,0,1,8,1,0
+EU-02012,United Kingdom,Growth,Annual,22,143.65,9,-42.6,0,1,10,1,1
+EU-02013,Germany,Starter,Monthly,23,99.0,12,20.0,1,0,2,1,0
+EU-02014,United Kingdom,Starter,Monthly,8,69.0,13,-25.7,0,1,7,0,0
+EU-02015,United Kingdom,Enterprise,Annual,11,441.15,16,2.5,1,0,10,1,0
+EU-02016,Germany,Growth,Annual,14,126.65,16,2.1,2,0,6,1,0
+EU-02017,United Kingdom,Starter,Monthly,13,49.0,11,-18.6,0,0,7,1,1
+EU-02018,Netherlands,Starter,Annual,3,41.65,8,-30.2,3,0,6,0,0
+EU-02019,Luxembourg,Growth,Monthly,14,169.0,18,4.8,3,0,6,1,0
+EU-02020,United Kingdom,Growth,Monthly,7,169.0,18,2.3,2,0,8,1,0
+EU-02021,Netherlands,Enterprise,Annual,9,424.15,18,35.3,1,0,8,1,0
+EU-02022,United Kingdom,Starter,Annual,29,143.65,12,-37.8,2,0,9,1,0
+EU-02023,Ireland,Starter,Monthly,23,49.0,10,31.6,0,0,5,0,0
+EU-02024,Germany,Growth,Annual,9,143.65,16,18.7,2,3,7,1,0
+EU-02025,Netherlands,Starter,Monthly,15,49.0,10,-65.6,1,1,7,1,0
+EU-02026,Netherlands,Starter,Annual,20,58.65,10,28.8,3,0,7,1,0
+EU-02027,Ireland,Enterprise,Annual,26,424.15,30,5.9,1,0,6,0,0
+EU-02028,United Kingdom,Growth,Monthly,7,149.0,19,-9.0,2,1,8,1,0
+EU-02029,United Kingdom,Starter,Monthly,3,69.0,4,15.4,0,1,10,1,0
+EU-02030,Netherlands,Starter,Annual,15,58.65,7,47.1,1,0,6,1,0
+EU-02031,Ireland,Starter,Annual,6,84.15,3,33.8,1,0,6,1,0
+EU-02032,Netherlands,Growth,Monthly,17,149.0,19,-77.3,0,0,8,1,0
+EU-02033,Ireland,Growth,Monthly,2,169.0,19,10.5,4,0,4,1,0
+EU-02034,Netherlands,Starter,Annual,39,84.15,9,40.3,2,0,5,1,0
+EU-02035,Germany,Growth,Monthly,1,149.0,21,-25.9,3,0,4,0,1
+EU-02036,Ireland,Starter,Monthly,13,49.0,7,-38.3,2,0,4,1,1
+EU-02037,United Kingdom,Growth,Monthly,33,149.0,18,-24.3,1,0,8,0,0
+EU-02038,United Kingdom,Enterprise,Annual,33,424.15,17,57.0,1,0,4,0,0
+EU-02039,Ireland,Starter,Monthly,4,69.0,15,31.2,1,0,3,1,1
+EU-02040,Netherlands,Growth,Annual,36,126.65,11,-1.4,3,0,7,1,0
+EU-02041,Ireland,Growth,Monthly,25,199.0,28,-22.5,0,3,7,0,1
+EU-02042,Germany,Growth,Annual,18,143.65,18,-19.5,1,0,5,0,0
+EU-02043,United Kingdom,Growth,Monthly,15,149.0,21,-3.8,0,0,2,1,0
+EU-02044,Ireland,Enterprise,Annual,24,424.15,33,-29.7,1,0,6,1,0
+EU-02045,Netherlands,Growth,Monthly,2,149.0,11,6.0,0,0,10,1,0
+EU-02046,Germany,Enterprise,Annual,11,424.15,14,36.5,1,0,2,1,0
+EU-02047,Ireland,Starter,Annual,17,143.65,5,22.6,0,0,9,1,0
+EU-02048,Netherlands,Starter,Monthly,4,69.0,16,8.1,2,2,4,0,1
+EU-02049,Germany,Growth,Annual,15,126.65,22,6.3,1,0,6,1,0
+EU-02050,Germany,Starter,Annual,31,41.65,11,-1.3,0,0,6,1,0
+EU-02051,Netherlands,Starter,Monthly,18,49.0,9,27.6,1,0,2,1,0
+EU-02052,Ireland,Starter,Monthly,13,169.0,10,-42.3,0,2,9,1,1
+EU-02053,Ireland,Growth,Monthly,8,269.0,9,13.5,3,0,7,1,0
+EU-02054,Netherlands,Growth,Monthly,19,149.0,10,14.5,3,0,4,1,0
+EU-02055,Netherlands,Starter,Monthly,21,169.0,3,-9.7,0,0,8,0,1
+EU-02056,United Kingdom,Growth,Monthly,13,149.0,15,8.3,0,2,4,1,0
+EU-02057,Germany,Starter,Monthly,17,169.0,17,11.1,3,1,7,1,1
+EU-02058,Netherlands,Growth,Monthly,6,149.0,18,-2.4,0,0,5,1,0
+EU-02059,Ireland,Starter,Monthly,16,49.0,12,-45.3,1,1,4,0,1
+EU-02060,Netherlands,Growth,Monthly,14,149.0,16,-46.2,2,0,6,0,1
+EU-02061,United Kingdom,Enterprise,Annual,50,424.15,33,3.0,1,0,7,1,0
+EU-02062,Ireland,Starter,Annual,60,41.65,11,-15.6,3,0,6,1,0
+EU-02063,Luxembourg,Starter,Monthly,1,49.0,10,48.7,1,0,10,1,0
+EU-02064,Ireland,Starter,Monthly,6,69.0,2,-1.2,2,0,6,1,1
+EU-02065,Netherlands,Enterprise,Monthly,20,549.0,29,7.3,4,0,8,1,0
+EU-02066,Luxembourg,Starter,Monthly,3,49.0,3,-18.4,3,0,4,0,1
+EU-02067,Ireland,Growth,Monthly,2,149.0,14,3.8,0,0,2,1,0
+EU-02068,Germany,Starter,Monthly,18,49.0,11,17.5,3,0,7,0,0
+EU-02069,Germany,Enterprise,Annual,7,424.15,24,47.0,0,2,3,1,0
+EU-02070,United Kingdom,Growth,Monthly,7,269.0,9,0.3,1,1,5,1,0
+EU-02071,Netherlands,Growth,Annual,57,126.65,11,-0.1,1,0,7,1,0
+EU-02072,Germany,Starter,Monthly,4,49.0,7,-3.1,2,0,9,0,0
+EU-02073,United Kingdom,Starter,Monthly,5,99.0,10,19.7,1,0,4,1,1
+EU-02074,Germany,Growth,Annual,17,126.65,10,0.7,2,0,5,1,0
+EU-02075,Luxembourg,Starter,Monthly,2,69.0,6,-52.0,4,0,7,1,0
+EU-02076,Netherlands,Starter,Annual,28,58.65,8,-1.3,2,0,6,1,0
+EU-02077,Netherlands,Starter,Monthly,4,49.0,7,-5.0,2,1,7,1,1
+EU-02078,Luxembourg,Growth,Monthly,4,149.0,14,-10.5,1,0,6,1,0
+EU-02079,Luxembourg,Starter,Monthly,2,49.0,7,-21.3,1,0,5,1,1
+EU-02080,Netherlands,Enterprise,Monthly,4,549.0,40,-83.5,2,0,7,1,0
+EU-02081,United Kingdom,Starter,Monthly,16,169.0,16,-45.0,2,0,5,1,0
+EU-02082,Germany,Enterprise,Annual,30,424.15,20,0.0,3,3,7,1,0
+EU-02083,Luxembourg,Growth,Annual,10,126.65,22,-24.5,3,0,6,1,0
+EU-02084,Luxembourg,Growth,Monthly,18,169.0,9,30.4,1,1,6,1,0
+EU-02085,Germany,Enterprise,Annual,12,424.15,23,16.4,1,0,6,1,0
+EU-02086,United Kingdom,Growth,Monthly,7,149.0,22,19.8,1,0,5,1,0
+EU-02087,Ireland,Enterprise,Annual,11,441.15,51,39.4,2,0,8,1,0
+EU-02088,Germany,Starter,Monthly,1,49.0,15,10.8,1,0,9,1,1
+EU-02089,United Kingdom,Starter,Monthly,7,49.0,0,20.0,0,1,7,1,0
+EU-02090,United Kingdom,Enterprise,Annual,11,424.15,38,31.5,0,0,7,1,0
+EU-02091,Germany,Starter,Annual,22,41.65,16,-20.5,1,0,9,0,0
+EU-02092,Germany,Starter,Monthly,13,49.0,10,-53.7,3,2,3,0,1
+EU-02093,Netherlands,Enterprise,Annual,21,441.15,23,-4.4,5,0,1,1,0
+EU-02094,Germany,Enterprise,Annual,13,466.65,56,-52.3,3,1,2,0,0
+EU-02095,Germany,Starter,Annual,8,41.65,10,-48.3,0,0,9,1,0
+EU-02096,Netherlands,Starter,Annual,16,143.65,8,3.6,1,0,5,1,0
+EU-02097,Germany,Starter,Annual,18,41.65,10,-33.9,2,0,5,1,0
+EU-02098,United Kingdom,Starter,Monthly,17,49.0,10,-40.0,2,0,6,1,1
+EU-02099,United Kingdom,Enterprise,Monthly,15,499.0,32,-9.1,3,0,5,1,0
+EU-02100,United Kingdom,Starter,Annual,31,41.65,7,-22.7,1,0,6,1,0
+EU-02101,Netherlands,Starter,Monthly,23,49.0,10,-12.1,3,3,5,1,1
+EU-02102,Germany,Growth,Monthly,44,169.0,12,-2.3,2,0,6,1,0
+EU-02103,United Kingdom,Starter,Monthly,5,49.0,9,15.0,5,0,6,1,0
+EU-02104,Netherlands,Starter,Monthly,8,69.0,7,-13.8,0,0,9,1,0
+EU-02105,Germany,Growth,Monthly,24,149.0,24,-10.6,2,0,4,1,0
+EU-02106,United Kingdom,Growth,Monthly,4,149.0,14,29.5,0,0,3,1,0
+EU-02107,Netherlands,Enterprise,Annual,22,441.15,27,7.2,2,0,6,1,0
+EU-02108,Ireland,Starter,Monthly,18,49.0,8,-15.2,3,0,4,0,0
+EU-02109,Germany,Enterprise,Annual,12,424.15,22,-31.0,2,1,7,1,1
+EU-02110,United Kingdom,Enterprise,Annual,23,424.15,24,-20.4,1,2,3,0,0
+EU-02111,United Kingdom,Growth,Monthly,5,149.0,11,-18.0,3,0,4,1,0
+EU-02112,Germany,Growth,Monthly,5,169.0,8,-5.4,2,0,5,1,0
+EU-02113,Germany,Enterprise,Annual,33,424.15,33,-65.1,1,0,5,1,0
+EU-02114,Ireland,Starter,Monthly,30,99.0,6,7.9,2,0,9,1,0
+EU-02115,Ireland,Starter,Monthly,16,49.0,6,-43.0,0,0,7,1,0
+EU-02116,United Kingdom,Starter,Annual,13,41.65,3,12.2,0,0,8,1,0
+EU-02117,United Kingdom,Starter,Monthly,9,49.0,9,-31.6,1,0,7,1,0
+EU-02118,Luxembourg,Starter,Monthly,6,99.0,13,-47.2,0,0,7,1,0
+EU-02119,Netherlands,Enterprise,Annual,15,424.15,21,16.0,2,0,9,1,0
+EU-02120,United Kingdom,Growth,Annual,25,126.65,26,-9.8,2,2,6,1,1
+EU-02121,Ireland,Starter,Monthly,5,49.0,3,-26.4,2,0,5,0,1
+EU-02122,Germany,Growth,Monthly,12,149.0,19,-20.9,5,0,6,1,1
+EU-02123,United Kingdom,Enterprise,Monthly,2,499.0,7,-38.0,2,0,5,1,0
+EU-02124,Germany,Starter,Monthly,1,69.0,2,32.7,1,0,6,1,0
+EU-02125,Ireland,Starter,Monthly,6,49.0,9,-54.7,3,1,7,1,1
+EU-02126,Luxembourg,Growth,Monthly,2,149.0,26,-2.6,1,0,8,1,0
+EU-02127,United Kingdom,Starter,Monthly,8,49.0,10,1.7,1,0,6,1,0
+EU-02128,United Kingdom,Growth,Monthly,13,149.0,22,-5.9,4,1,1,0,1
+EU-02129,United Kingdom,Starter,Annual,14,84.15,12,14.6,3,0,7,1,0
+EU-02130,Germany,Enterprise,Monthly,2,549.0,15,-40.4,2,0,6,1,0
+EU-02131,Ireland,Growth,Annual,24,169.15,21,18.2,2,0,7,0,0
+EU-02132,Netherlands,Growth,Annual,14,126.65,11,-33.1,3,0,3,1,0
+EU-02133,Netherlands,Growth,Monthly,12,169.0,17,11.5,0,0,7,0,0
+EU-02134,United Kingdom,Starter,Annual,7,41.65,12,-36.9,1,3,5,1,1
+EU-02135,United Kingdom,Growth,Annual,19,143.65,9,29.7,2,0,3,1,0
+EU-02136,Netherlands,Starter,Monthly,15,69.0,13,-33.7,1,0,6,1,0
+EU-02137,Netherlands,Growth,Annual,52,143.65,14,15.6,1,0,6,1,0
+EU-02138,Ireland,Growth,Annual,10,126.65,11,10.7,1,1,7,1,0
+EU-02139,Germany,Enterprise,Annual,29,441.15,19,17.0,2,0,3,1,0
+EU-02140,Luxembourg,Starter,Monthly,16,69.0,8,47.8,3,0,5,1,0
+EU-02141,Germany,Starter,Monthly,3,49.0,14,34.6,2,0,3,1,0
+EU-02142,Netherlands,Growth,Annual,11,126.65,28,48.2,0,0,5,1,0
+EU-02143,Luxembourg,Starter,Monthly,2,49.0,10,-31.6,0,0,10,1,1
+EU-02144,United Kingdom,Growth,Monthly,5,199.0,22,34.9,1,0,10,1,0
+EU-02145,United Kingdom,Growth,Annual,34,126.65,11,-21.7,0,0,7,1,0
+EU-02146,Germany,Starter,Annual,20,41.65,8,26.2,1,3,4,1,0
+EU-02147,Germany,Starter,Monthly,10,99.0,12,-48.9,0,2,7,1,0
+EU-02148,Ireland,Starter,Monthly,19,49.0,10,28.2,2,0,3,1,0
+EU-02149,Ireland,Growth,Monthly,5,149.0,21,26.6,2,1,9,1,0
+EU-02150,United Kingdom,Starter,Monthly,1,49.0,9,-3.6,2,0,1,1,0
+EU-02151,Netherlands,Growth,Monthly,1,199.0,22,13.1,0,1,6,1,1
+EU-02152,Germany,Starter,Monthly,1,49.0,9,-7.0,3,0,7,1,1
+EU-02153,Germany,Starter,Monthly,2,169.0,12,-50.5,5,2,3,1,1
+EU-02154,Netherlands,Starter,Monthly,17,49.0,12,-26.4,0,0,4,1,0
+EU-02155,Ireland,Starter,Monthly,25,49.0,12,-4.3,1,0,9,1,0
+EU-02156,Luxembourg,Starter,Monthly,7,49.0,9,31.9,2,0,5,1,0
+EU-02157,United Kingdom,Enterprise,Annual,8,424.15,36,24.1,3,0,4,1,0
+EU-02158,Netherlands,Starter,Annual,11,41.65,9,-30.1,0,0,7,0,0
+EU-02159,Netherlands,Starter,Monthly,4,49.0,14,-6.5,2,0,7,0,0
+EU-02160,Germany,Starter,Monthly,12,99.0,6,-18.1,0,0,7,1,0
+EU-02161,Germany,Enterprise,Monthly,13,499.0,29,-34.1,1,0,5,1,0
+EU-02162,Luxembourg,Starter,Annual,12,58.65,6,-20.2,0,1,7,1,1
+EU-02163,United Kingdom,Starter,Monthly,36,49.0,12,18.6,3,0,6,1,0
+EU-02164,United Kingdom,Starter,Annual,18,41.65,7,17.0,4,0,1,1,1
+EU-02165,Ireland,Starter,Monthly,1,69.0,8,-47.8,1,0,6,1,0
+EU-02166,Netherlands,Growth,Monthly,9,149.0,12,27.7,4,0,7,0,0
+EU-02167,United Kingdom,Growth,Annual,20,169.15,24,-3.2,1,0,4,1,0
+EU-02168,United Kingdom,Starter,Annual,16,41.65,9,-35.7,1,0,6,1,0
+EU-02169,Germany,Starter,Monthly,5,169.0,17,-24.3,2,0,4,1,1
+EU-02170,Luxembourg,Starter,Monthly,15,49.0,4,27.2,4,0,4,1,0
+EU-02171,Netherlands,Starter,Monthly,13,169.0,10,-22.3,1,0,5,1,0
+EU-02172,Luxembourg,Growth,Monthly,12,169.0,8,30.2,0,0,5,1,0
+EU-02173,Ireland,Growth,Annual,43,228.65,17,53.6,2,0,6,1,0
+EU-02174,United Kingdom,Enterprise,Annual,26,441.15,18,16.2,2,0,7,1,0
+EU-02175,Netherlands,Starter,Annual,19,58.65,7,-22.7,1,1,6,1,0
+EU-02176,Luxembourg,Growth,Annual,28,228.65,21,29.5,1,0,4,1,0
+EU-02177,United Kingdom,Growth,Monthly,33,149.0,9,-16.8,5,0,3,1,0
+EU-02178,Ireland,Growth,Annual,13,126.65,5,-68.7,2,0,3,1,1
+EU-02179,Germany,Growth,Monthly,10,169.0,13,44.1,1,0,5,0,0
+EU-02180,Germany,Starter,Annual,21,84.15,8,-10.3,0,2,7,0,0
+EU-02181,United Kingdom,Starter,Monthly,8,49.0,6,-7.0,3,0,6,1,1
+EU-02182,Ireland,Enterprise,Monthly,12,499.0,27,-24.2,2,0,7,0,0
+EU-02183,Luxembourg,Growth,Monthly,15,149.0,8,50.8,0,0,6,1,0
+EU-02184,Germany,Starter,Monthly,3,49.0,9,-1.4,2,1,4,1,1
+EU-02185,Ireland,Growth,Annual,9,126.65,18,-12.2,2,0,5,1,0
+EU-02186,United Kingdom,Starter,Monthly,18,69.0,11,-24.8,1,0,4,1,0
+EU-02187,Netherlands,Growth,Monthly,11,149.0,14,5.5,2,0,1,0,1
+EU-02188,Ireland,Growth,Monthly,4,149.0,26,50.2,2,0,3,1,0
+EU-02189,Netherlands,Starter,Annual,38,84.15,6,1.3,2,0,5,1,0
+EU-02190,Ireland,Growth,Annual,31,143.65,12,3.3,1,0,5,0,0
+EU-02191,Ireland,Growth,Annual,52,126.65,16,-45.6,1,0,8,0,0
+EU-02192,Germany,Growth,Annual,13,126.65,15,18.4,5,0,2,0,0
+EU-02193,United Kingdom,Growth,Monthly,6,149.0,25,18.0,0,2,5,1,0
+EU-02194,United Kingdom,Starter,Monthly,9,49.0,6,-1.9,0,0,6,1,0
+EU-02195,Germany,Starter,Annual,25,58.65,9,10.2,2,0,7,1,0
+EU-02196,Ireland,Growth,Monthly,6,149.0,19,-28.8,1,0,7,1,0
+EU-02197,Germany,Growth,Annual,22,169.15,16,-37.4,0,0,6,1,0
+EU-02198,United Kingdom,Growth,Monthly,2,199.0,16,13.9,1,0,3,1,0
+EU-02199,Luxembourg,Starter,Monthly,9,99.0,7,4.7,1,0,9,1,0
+EU-02200,United Kingdom,Starter,Monthly,2,49.0,12,-43.7,1,0,5,1,1
+EU-02201,Netherlands,Growth,Monthly,4,199.0,19,-9.8,1,0,5,1,0
+EU-02202,Luxembourg,Growth,Annual,13,126.65,22,-1.4,3,1,8,0,0
+EU-02203,United Kingdom,Growth,Annual,24,126.65,10,-18.8,2,0,3,1,0
+EU-02204,Ireland,Enterprise,Monthly,12,519.0,24,30.2,0,0,7,1,0
+EU-02205,Ireland,Starter,Monthly,9,49.0,7,42.3,2,1,4,1,0
+EU-02206,Germany,Growth,Annual,7,126.65,19,-29.8,4,0,8,1,1
+EU-02207,Germany,Growth,Monthly,15,149.0,7,-37.4,2,1,6,1,0
+EU-02208,Germany,Starter,Annual,37,84.15,13,-8.0,4,0,3,0,0
+EU-02209,Luxembourg,Starter,Monthly,4,99.0,16,44.1,3,0,7,1,1
+EU-02210,United Kingdom,Growth,Monthly,1,149.0,10,-1.9,4,0,5,1,0
+EU-02211,Ireland,Enterprise,Annual,17,526.15,31,-30.4,2,0,3,1,0
+EU-02212,Ireland,Enterprise,Annual,29,526.15,32,-15.8,2,1,8,1,0
+EU-02213,Ireland,Starter,Monthly,3,69.0,4,-11.0,0,0,10,1,1
+EU-02214,Ireland,Starter,Monthly,9,69.0,15,-26.2,1,2,5,1,0
+EU-02215,United Kingdom,Enterprise,Monthly,3,499.0,22,-26.0,1,0,8,1,0
+EU-02216,United Kingdom,Growth,Annual,33,126.65,19,32.7,0,1,10,1,0
+EU-02217,Germany,Growth,Monthly,9,169.0,0,9.7,2,1,6,1,1
+EU-02218,Luxembourg,Starter,Annual,47,41.65,12,-0.2,2,1,6,1,0
+EU-02219,Netherlands,Starter,Annual,24,41.65,17,29.4,0,0,6,1,0
+EU-02220,Netherlands,Starter,Monthly,12,49.0,3,20.3,2,0,6,1,0
+EU-02221,Germany,Growth,Monthly,6,199.0,16,-5.6,3,0,5,1,0
+EU-02222,Netherlands,Growth,Monthly,5,149.0,18,22.3,0,0,8,1,0
+EU-02223,Germany,Growth,Annual,8,126.65,6,-4.5,1,0,5,0,0
+EU-02224,Netherlands,Starter,Monthly,1,49.0,17,3.2,1,2,8,0,1
+EU-02225,United Kingdom,Starter,Monthly,16,99.0,12,-20.5,1,1,10,1,0
+EU-02226,Germany,Starter,Monthly,31,49.0,9,-2.2,2,0,6,1,0
+EU-02227,Netherlands,Growth,Annual,19,126.65,15,12.2,4,0,3,0,0
+EU-02228,Ireland,Starter,Monthly,8,99.0,10,-31.8,2,0,6,1,1
+EU-02229,Luxembourg,Growth,Monthly,8,169.0,25,-49.1,2,0,10,1,0
+EU-02230,Netherlands,Starter,Monthly,5,69.0,10,-25.8,3,0,7,1,1
+EU-02231,United Kingdom,Growth,Annual,12,143.65,18,-29.0,1,0,4,1,0
+EU-02232,Netherlands,Starter,Monthly,10,99.0,8,-17.0,3,0,3,1,1
+EU-02233,United Kingdom,Growth,Annual,47,126.65,19,-0.8,4,0,7,1,0
+EU-02234,Ireland,Starter,Monthly,1,49.0,6,4.3,2,0,4,1,1
+EU-02235,United Kingdom,Growth,Annual,9,126.65,33,40.6,2,0,7,0,0
+EU-02236,Netherlands,Enterprise,Monthly,3,519.0,15,15.6,3,0,5,1,0
+EU-02237,Germany,Starter,Annual,37,58.65,16,-7.7,3,0,8,1,0
+EU-02238,Germany,Growth,Annual,32,126.65,8,-71.9,0,0,5,1,0
+EU-02239,Ireland,Starter,Monthly,17,99.0,6,-5.1,0,1,10,1,1
+EU-02240,Netherlands,Starter,Monthly,13,69.0,8,-29.2,1,1,7,1,0
+EU-02241,Netherlands,Growth,Monthly,6,149.0,7,54.5,2,0,10,1,0
+EU-02242,Netherlands,Starter,Annual,2,41.65,10,-66.5,1,0,4,1,0
+EU-02243,Netherlands,Starter,Monthly,12,69.0,7,35.8,5,0,4,1,1
+EU-02244,Netherlands,Enterprise,Annual,18,424.15,20,-24.4,1,1,6,1,0
+EU-02245,Netherlands,Starter,Monthly,8,49.0,8,23.1,1,2,6,1,1
+EU-02246,Netherlands,Growth,Monthly,7,169.0,11,-0.2,0,0,4,0,0
+EU-02247,Germany,Enterprise,Annual,23,424.15,34,-6.8,2,3,4,1,0
+EU-02248,Ireland,Starter,Annual,15,41.65,12,29.9,0,0,5,1,0
+EU-02249,Ireland,Growth,Monthly,5,149.0,27,-41.4,2,0,3,1,1
+EU-02250,Germany,Starter,Monthly,9,49.0,5,34.2,0,0,5,0,0
+EU-02251,Germany,Growth,Monthly,1,149.0,13,16.9,3,0,3,1,1
+EU-02252,United Kingdom,Starter,Annual,9,41.65,10,37.5,1,0,8,1,0
+EU-02253,United Kingdom,Starter,Monthly,5,49.0,11,-43.7,0,0,6,1,0
+EU-02254,Netherlands,Growth,Monthly,5,149.0,12,67.2,1,0,9,1,0
+EU-02255,Netherlands,Starter,Monthly,20,49.0,11,-12.1,1,0,9,1,0
+EU-02256,Ireland,Starter,Monthly,3,49.0,10,19.3,2,0,1,1,0
+EU-02257,Germany,Enterprise,Annual,23,424.15,50,12.8,2,0,4,0,0
+EU-02258,United Kingdom,Growth,Monthly,4,169.0,25,9.0,1,0,6,1,0
+EU-02259,Ireland,Enterprise,Annual,44,424.15,33,16.4,1,1,6,1,0
+EU-02260,Ireland,Growth,Monthly,4,149.0,5,-1.6,1,0,7,1,0
+EU-02261,Germany,Growth,Monthly,2,149.0,5,-13.4,1,0,4,1,0
+EU-02262,United Kingdom,Starter,Monthly,6,69.0,10,-90.0,1,0,10,1,1
+EU-02263,Ireland,Growth,Annual,28,228.65,6,11.4,1,3,10,1,0
+EU-02264,Luxembourg,Starter,Monthly,8,49.0,9,18.7,4,0,1,1,0
+EU-02265,Luxembourg,Starter,Annual,26,84.15,12,-14.3,1,0,8,1,0
+EU-02266,Germany,Starter,Monthly,4,69.0,6,5.2,0,0,5,1,1
+EU-02267,United Kingdom,Starter,Monthly,7,169.0,12,-44.5,2,0,1,1,1
+EU-02268,United Kingdom,Starter,Annual,10,41.65,6,-19.8,3,0,4,1,1
+EU-02269,Ireland,Enterprise,Annual,22,424.15,25,7.3,1,0,6,1,0
+EU-02270,Luxembourg,Growth,Monthly,5,169.0,17,-16.4,1,0,6,1,0
+EU-02271,Luxembourg,Starter,Annual,15,41.65,11,26.7,1,0,5,1,0
+EU-02272,Ireland,Growth,Annual,13,126.65,11,-13.7,0,0,6,1,0
+EU-02273,Germany,Starter,Monthly,12,49.0,7,5.9,0,2,7,1,1
+EU-02274,United Kingdom,Starter,Monthly,6,69.0,11,-27.0,2,0,7,1,1
+EU-02275,United Kingdom,Growth,Monthly,2,269.0,20,-16.2,0,0,8,1,0
+EU-02276,Ireland,Starter,Monthly,7,49.0,4,27.1,2,0,9,1,0
+EU-02277,Netherlands,Growth,Annual,20,143.65,12,-7.0,2,0,7,1,0
+EU-02278,United Kingdom,Starter,Annual,28,41.65,4,6.3,1,0,6,1,0
+EU-02279,Ireland,Growth,Monthly,6,269.0,10,-9.8,3,0,1,0,1
+EU-02280,Netherlands,Growth,Monthly,8,199.0,23,-24.6,2,0,5,1,0
+EU-02281,Ireland,Starter,Monthly,2,69.0,14,-34.3,2,0,4,1,1
+EU-02282,United Kingdom,Starter,Monthly,12,49.0,10,22.4,1,0,5,1,0
+EU-02283,Germany,Enterprise,Monthly,18,519.0,39,-17.8,2,1,7,0,1
+EU-02284,Germany,Starter,Monthly,6,169.0,8,13.8,2,0,4,1,1
+EU-02285,United Kingdom,Growth,Annual,14,126.65,20,-4.0,1,0,7,1,0
+EU-02286,Ireland,Starter,Annual,18,41.65,3,-0.8,1,0,8,1,0
+EU-02287,Ireland,Growth,Monthly,8,199.0,25,3.2,1,0,7,1,0
+EU-02288,Germany,Starter,Annual,6,41.65,7,35.2,2,0,4,1,0
+EU-02289,Germany,Growth,Annual,6,169.15,15,-16.8,0,0,9,1,0
+EU-02290,Netherlands,Growth,Annual,8,126.65,14,-0.0,1,0,4,1,0
+EU-02291,Ireland,Growth,Annual,18,228.65,21,-6.9,2,0,9,0,0
+EU-02292,Germany,Enterprise,Monthly,27,519.0,30,-51.8,2,0,6,1,0
+EU-02293,Luxembourg,Starter,Annual,45,143.65,0,50.6,0,1,7,1,0
+EU-02294,Germany,Growth,Monthly,9,199.0,8,20.3,2,0,3,1,0
+EU-02295,Luxembourg,Enterprise,Annual,46,466.65,24,39.1,0,0,7,1,0
+EU-02296,United Kingdom,Growth,Monthly,18,149.0,11,53.9,0,0,5,1,0
+EU-02297,Ireland,Enterprise,Annual,19,424.15,17,36.1,1,0,2,1,0
+EU-02298,Luxembourg,Starter,Annual,19,58.65,5,7.9,4,0,2,1,0
+EU-02299,Ireland,Enterprise,Annual,25,424.15,17,-29.0,0,0,5,0,0
+EU-02300,Ireland,Growth,Annual,34,126.65,17,11.6,2,0,3,1,0
+EU-02301,United Kingdom,Starter,Monthly,25,49.0,7,36.9,0,0,3,1,0
+EU-02302,Ireland,Growth,Monthly,25,149.0,11,-11.7,0,0,7,1,0
+EU-02303,United Kingdom,Starter,Annual,20,84.15,9,6.4,3,0,4,0,1
+EU-02304,Luxembourg,Starter,Monthly,22,69.0,6,-25.4,1,0,6,1,0
+EU-02305,Germany,Starter,Monthly,13,49.0,10,-32.1,3,0,1,1,1
+EU-02306,Ireland,Growth,Monthly,10,169.0,10,42.9,3,0,8,1,0
+EU-02307,Luxembourg,Growth,Monthly,1,149.0,15,11.3,1,0,6,0,0
+EU-02308,Netherlands,Starter,Monthly,22,49.0,13,-14.5,1,0,6,1,1
+EU-02309,Netherlands,Enterprise,Annual,19,441.15,30,-0.7,3,0,7,1,0
+EU-02310,Netherlands,Growth,Monthly,4,169.0,16,-25.0,2,0,4,1,0
+EU-02311,United Kingdom,Growth,Monthly,14,149.0,24,18.8,1,0,8,0,0
+EU-02312,Netherlands,Starter,Monthly,13,99.0,6,-0.2,1,2,6,1,1
+EU-02313,United Kingdom,Starter,Monthly,15,169.0,4,27.8,0,1,9,1,0
+EU-02314,Ireland,Starter,Monthly,8,49.0,10,19.3,1,1,4,1,0
+EU-02315,Ireland,Enterprise,Monthly,1,619.0,21,3.0,3,0,2,1,0
+EU-02316,United Kingdom,Starter,Monthly,2,49.0,11,-0.4,0,0,7,1,0
+EU-02317,United Kingdom,Starter,Monthly,5,69.0,7,26.1,2,0,3,1,0
+EU-02318,Ireland,Growth,Annual,6,126.65,16,15.6,0,0,6,1,0
+EU-02319,Ireland,Starter,Monthly,17,49.0,9,8.9,2,0,6,1,0
+EU-02320,United Kingdom,Growth,Annual,34,143.65,37,-50.8,1,0,10,1,0
+EU-02321,Germany,Enterprise,Monthly,41,519.0,0,14.2,5,0,7,1,0
+EU-02322,Luxembourg,Starter,Annual,17,41.65,4,13.8,0,0,8,1,0
+EU-02323,United Kingdom,Enterprise,Annual,12,424.15,30,-20.5,2,0,5,1,0
+EU-02324,United Kingdom,Enterprise,Monthly,18,619.0,36,24.5,0,0,5,1,0
+EU-02325,United Kingdom,Starter,Monthly,11,49.0,10,9.8,1,0,6,1,0
+EU-02326,Ireland,Enterprise,Annual,14,424.15,34,-24.1,0,0,10,1,0
+EU-02327,Germany,Growth,Monthly,1,149.0,15,-10.7,4,0,3,1,1
+EU-02328,United Kingdom,Starter,Monthly,9,49.0,9,9.5,0,1,10,0,0
+EU-02329,Netherlands,Growth,Monthly,3,169.0,11,6.4,4,0,4,1,0
+EU-02330,Netherlands,Enterprise,Annual,25,424.15,31,-32.1,3,0,5,1,0
+EU-02331,Ireland,Starter,Annual,19,41.65,0,-75.9,3,0,5,1,0
+EU-02332,United Kingdom,Growth,Monthly,5,149.0,25,10.0,1,1,4,1,0
+EU-02333,Germany,Growth,Monthly,11,169.0,8,14.5,1,1,5,1,0
+EU-02334,Ireland,Starter,Monthly,1,49.0,14,12.9,1,0,7,1,0
+EU-02335,United Kingdom,Enterprise,Annual,10,424.15,42,-32.3,2,0,8,1,0
+EU-02336,Germany,Growth,Annual,32,126.65,8,-8.0,1,0,8,1,0
+EU-02337,Ireland,Starter,Monthly,5,99.0,13,-12.5,1,1,4,1,0
+EU-02338,Germany,Starter,Monthly,15,69.0,5,11.9,5,0,2,1,0
+EU-02339,Luxembourg,Growth,Monthly,20,149.0,15,-23.2,2,0,5,1,0
+EU-02340,Ireland,Growth,Annual,25,126.65,17,-35.5,1,0,6,0,0
+EU-02341,Germany,Growth,Annual,19,169.15,13,-17.3,1,0,6,1,0
+EU-02342,Ireland,Starter,Monthly,13,69.0,3,-22.8,1,2,5,1,1
+EU-02343,Ireland,Starter,Monthly,3,49.0,6,34.2,1,0,8,0,0
+EU-02344,Ireland,Starter,Monthly,1,49.0,10,-28.1,0,1,7,1,1
+EU-02345,Ireland,Starter,Monthly,8,169.0,1,-0.5,2,0,2,1,1
+EU-02346,Luxembourg,Starter,Monthly,5,169.0,9,9.5,1,1,6,1,0
+EU-02347,Luxembourg,Enterprise,Annual,11,441.15,25,45.8,0,0,8,1,0
+EU-02348,Ireland,Growth,Annual,5,126.65,12,-15.2,4,0,6,1,0
+EU-02349,Ireland,Starter,Annual,21,84.15,9,9.5,3,0,6,1,1
+EU-02350,United Kingdom,Growth,Annual,12,126.65,26,-9.6,3,0,4,1,0
+EU-02351,Ireland,Growth,Annual,10,143.65,5,30.2,0,0,4,1,0
+EU-02352,Ireland,Starter,Monthly,3,49.0,11,-12.2,3,0,3,1,1
+EU-02353,United Kingdom,Starter,Monthly,22,69.0,9,41.4,2,0,7,1,0
+EU-02354,Germany,Starter,Annual,23,41.65,8,15.1,1,0,7,1,0
+EU-02355,United Kingdom,Enterprise,Annual,36,526.15,3,-7.2,0,0,6,1,0
+EU-02356,United Kingdom,Growth,Monthly,12,199.0,16,45.4,0,0,8,1,0
+EU-02357,Netherlands,Starter,Monthly,10,169.0,10,-13.0,1,0,9,1,0
+EU-02358,United Kingdom,Growth,Annual,23,169.15,10,36.1,3,3,2,1,0
+EU-02359,Germany,Starter,Monthly,5,49.0,5,-24.9,2,0,6,1,0
+EU-02360,Ireland,Starter,Monthly,3,49.0,10,7.1,1,0,7,1,0
+EU-02361,United Kingdom,Enterprise,Annual,17,441.15,32,13.4,2,1,4,1,0
+EU-02362,Germany,Starter,Annual,17,84.15,7,9.8,1,0,1,1,0
+EU-02363,Ireland,Growth,Monthly,5,169.0,26,-22.1,2,1,6,0,0
+EU-02364,Netherlands,Starter,Monthly,12,69.0,8,6.1,3,0,4,1,0
+EU-02365,Germany,Starter,Monthly,15,69.0,9,-34.4,0,0,7,1,0
+EU-02366,Germany,Growth,Monthly,8,149.0,18,-29.1,1,0,5,1,0
+EU-02367,Ireland,Growth,Annual,41,143.65,11,18.0,0,0,2,1,0
+EU-02368,Ireland,Enterprise,Annual,14,441.15,43,32.0,3,1,5,1,0
+EU-02369,Netherlands,Starter,Monthly,8,69.0,12,7.0,1,0,7,0,1
+EU-02370,United Kingdom,Starter,Monthly,13,99.0,6,-1.4,2,0,2,1,1
+EU-02371,Netherlands,Growth,Annual,39,143.65,9,-32.9,3,0,3,1,1
+EU-02372,Germany,Growth,Monthly,9,149.0,2,-55.8,1,1,6,1,1
+EU-02373,Ireland,Starter,Monthly,3,49.0,9,-45.7,2,0,8,1,1
+EU-02374,Netherlands,Starter,Annual,22,84.15,9,-25.0,0,0,7,1,0
+EU-02375,United Kingdom,Starter,Monthly,5,69.0,5,-15.0,2,0,6,1,0
+EU-02376,United Kingdom,Starter,Monthly,28,49.0,7,-32.9,3,0,6,0,1
+EU-02377,Ireland,Starter,Annual,9,84.15,5,-7.7,1,0,9,1,0
+EU-02378,Luxembourg,Starter,Annual,35,58.65,11,-66.7,2,0,3,1,0
+EU-02379,United Kingdom,Starter,Monthly,7,49.0,9,-6.9,2,0,4,1,1
+EU-02380,Ireland,Growth,Annual,7,143.65,17,-59.1,2,0,3,1,0
+EU-02381,Luxembourg,Starter,Monthly,11,49.0,8,5.5,1,1,6,1,0
+EU-02382,Netherlands,Enterprise,Monthly,21,499.0,8,12.8,1,0,5,1,0
+EU-02383,United Kingdom,Growth,Monthly,8,149.0,21,-6.2,4,0,7,1,0
+EU-02384,Germany,Growth,Monthly,7,149.0,17,-23.9,2,0,3,1,0
+EU-02385,Germany,Starter,Monthly,2,49.0,13,4.3,1,0,4,1,0
+EU-02386,Germany,Starter,Monthly,2,69.0,9,35.7,1,0,5,0,1
+EU-02387,Ireland,Growth,Monthly,13,149.0,3,-4.4,2,0,5,1,0
+EU-02388,Ireland,Growth,Monthly,37,149.0,20,-43.3,1,2,5,1,0
+EU-02389,Ireland,Growth,Monthly,1,169.0,25,14.7,2,0,5,0,0
+EU-02390,Germany,Growth,Monthly,22,169.0,16,-2.4,0,0,3,0,0
+EU-02391,Germany,Growth,Monthly,2,169.0,15,-16.9,1,2,5,1,1
+EU-02392,United Kingdom,Starter,Monthly,9,69.0,9,51.3,0,0,9,1,0
+EU-02393,Germany,Enterprise,Annual,21,424.15,21,-34.8,1,0,5,1,0
+EU-02394,Ireland,Enterprise,Annual,19,424.15,14,31.5,1,1,7,1,0
+EU-02395,Netherlands,Starter,Annual,17,41.65,10,14.4,5,0,4,1,0
+EU-02396,Luxembourg,Starter,Monthly,5,49.0,14,-32.4,2,0,7,1,0
+EU-02397,Ireland,Starter,Monthly,1,99.0,9,-37.6,0,1,5,1,1
+EU-02398,United Kingdom,Starter,Monthly,2,49.0,4,-5.3,2,0,3,1,1
+EU-02399,Netherlands,Growth,Annual,5,126.65,23,-14.9,4,0,5,1,0
+EU-02400,United Kingdom,Starter,Annual,26,41.65,13,-8.8,0,0,8,0,0
+EU-02401,United Kingdom,Enterprise,Annual,36,424.15,13,-1.9,0,0,8,0,0
+EU-02402,Luxembourg,Growth,Annual,16,143.65,1,-47.8,0,0,3,1,0
+EU-02403,Germany,Growth,Monthly,14,149.0,15,25.1,1,0,5,1,0
+EU-02404,Netherlands,Starter,Monthly,13,69.0,6,-40.0,2,0,4,1,1
+EU-02405,Netherlands,Enterprise,Annual,23,424.15,38,30.7,3,0,5,1,0
+EU-02406,Ireland,Growth,Annual,49,228.65,17,-31.2,2,1,7,0,0
+EU-02407,Germany,Enterprise,Annual,12,466.65,31,-7.4,0,0,8,1,0
+EU-02408,Luxembourg,Growth,Monthly,6,149.0,19,-9.9,1,2,7,1,1
+EU-02409,United Kingdom,Growth,Annual,13,143.65,0,-1.2,0,2,5,1,1
+EU-02410,United Kingdom,Growth,Monthly,1,169.0,16,12.6,2,0,7,1,0
+EU-02411,Ireland,Starter,Monthly,3,49.0,12,18.8,2,0,8,1,0
+EU-02412,Ireland,Starter,Monthly,13,49.0,19,9.0,1,0,3,1,0
+EU-02413,Netherlands,Starter,Monthly,39,99.0,9,-3.8,4,1,7,1,0
+EU-02414,United Kingdom,Enterprise,Annual,24,441.15,38,-28.9,1,0,8,1,0
+EU-02415,Netherlands,Enterprise,Monthly,1,549.0,50,-68.1,4,0,7,1,1
+EU-02416,Netherlands,Growth,Annual,39,143.65,0,11.2,3,0,8,0,0
+EU-02417,Luxembourg,Starter,Annual,21,143.65,7,-2.4,1,0,7,1,0
+EU-02418,Germany,Enterprise,Annual,13,441.15,9,-24.1,0,0,7,0,0
+EU-02419,Luxembourg,Starter,Monthly,5,49.0,5,-33.2,2,0,6,1,1
+EU-02420,Germany,Enterprise,Annual,18,466.65,42,19.7,2,0,6,1,0
+EU-02421,Netherlands,Starter,Annual,4,84.15,7,-7.6,1,3,3,0,1
+EU-02422,Germany,Growth,Monthly,17,199.0,8,-56.9,3,0,8,1,0
+EU-02423,Luxembourg,Enterprise,Annual,49,441.15,19,-10.9,1,0,8,1,0
+EU-02424,Ireland,Starter,Annual,26,41.65,10,-26.1,2,0,8,1,0
+EU-02425,Ireland,Enterprise,Annual,25,424.15,28,-5.4,1,0,3,1,0
+EU-02426,Netherlands,Starter,Annual,51,58.65,8,-22.6,1,0,5,1,0
+EU-02427,Luxembourg,Starter,Monthly,12,169.0,9,-7.9,2,0,6,1,1
+EU-02428,Luxembourg,Growth,Monthly,6,149.0,20,13.3,1,0,2,1,0
+EU-02429,Ireland,Enterprise,Annual,13,424.15,38,17.8,3,0,6,1,0
+EU-02430,Netherlands,Growth,Annual,32,143.65,5,28.0,3,0,4,1,0
+EU-02431,United Kingdom,Starter,Monthly,9,49.0,6,43.9,1,3,3,1,0
+EU-02432,Germany,Growth,Monthly,24,199.0,17,-22.4,4,0,3,1,1
+EU-02433,Netherlands,Starter,Annual,28,84.15,9,-4.1,1,0,4,1,0
+EU-02434,United Kingdom,Starter,Monthly,8,99.0,11,-16.5,3,0,3,1,1
+EU-02435,United Kingdom,Starter,Annual,16,58.65,10,48.2,4,0,3,1,0
+EU-02436,Netherlands,Enterprise,Monthly,24,499.0,10,-54.6,5,0,2,1,1
+EU-02437,Germany,Starter,Monthly,7,49.0,2,-4.5,2,2,5,1,1
+EU-02438,Netherlands,Starter,Monthly,14,49.0,8,24.4,3,0,8,1,0
+EU-02439,Germany,Growth,Monthly,4,149.0,23,-41.2,2,0,5,1,0
+EU-02440,Netherlands,Starter,Annual,9,143.65,0,-12.5,0,0,5,1,0
+EU-02441,Ireland,Starter,Annual,11,41.65,1,43.0,0,0,7,0,0
+EU-02442,Netherlands,Enterprise,Monthly,24,549.0,26,-50.2,4,2,9,1,1
+EU-02443,Ireland,Growth,Monthly,17,169.0,11,-69.2,2,0,7,1,1
+EU-02444,Germany,Starter,Monthly,17,69.0,14,-10.1,2,0,7,0,1
+EU-02445,Ireland,Growth,Annual,60,126.65,21,-22.5,1,0,5,1,0
+EU-02446,United Kingdom,Starter,Monthly,10,49.0,2,-46.5,1,0,8,1,0
+EU-02447,Germany,Growth,Monthly,7,169.0,30,-42.0,1,0,5,1,0
+EU-02448,United Kingdom,Growth,Monthly,33,149.0,12,1.3,1,0,8,0,0
+EU-02449,Netherlands,Starter,Annual,11,58.65,11,-41.3,0,1,4,1,0
+EU-02450,Ireland,Growth,Monthly,19,149.0,26,-1.4,1,0,9,1,0
+EU-02451,Luxembourg,Growth,Monthly,1,169.0,26,8.7,2,1,4,1,0
+EU-02452,Germany,Starter,Monthly,23,99.0,12,0.7,0,0,8,1,0
+EU-02453,United Kingdom,Starter,Monthly,11,169.0,8,-10.3,3,0,7,1,0
+EU-02454,United Kingdom,Growth,Annual,19,169.15,10,25.8,3,0,6,1,0
+EU-02455,Germany,Starter,Annual,14,41.65,6,-34.4,0,0,5,1,0
+EU-02456,United Kingdom,Growth,Monthly,14,199.0,23,3.7,1,0,5,0,0
+EU-02457,United Kingdom,Starter,Annual,25,58.65,8,-28.8,2,1,2,0,0
+EU-02458,Luxembourg,Starter,Annual,14,41.65,6,-13.6,1,1,6,1,0
+EU-02459,Ireland,Starter,Monthly,4,99.0,10,54.3,4,0,6,1,0
+EU-02460,United Kingdom,Enterprise,Annual,23,424.15,18,-51.7,2,1,3,1,0
+EU-02461,Ireland,Enterprise,Monthly,40,499.0,15,-12.5,2,0,7,0,0
+EU-02462,United Kingdom,Starter,Annual,4,41.65,11,-5.6,2,0,8,1,0
+EU-02463,Netherlands,Growth,Monthly,13,199.0,18,12.0,4,0,4,1,0
+EU-02464,Luxembourg,Starter,Monthly,11,69.0,9,27.6,0,1,10,1,0
+EU-02465,Germany,Growth,Annual,9,126.65,25,8.2,1,0,2,1,0
+EU-02466,United Kingdom,Starter,Monthly,4,69.0,4,-32.5,2,3,5,1,1
+EU-02467,Netherlands,Starter,Monthly,7,69.0,5,25.0,1,0,5,1,0
+EU-02468,Netherlands,Starter,Annual,28,84.15,6,-26.0,1,1,8,1,0
+EU-02469,Ireland,Growth,Monthly,19,169.0,19,42.6,1,1,3,1,0
+EU-02470,Germany,Growth,Monthly,2,169.0,22,-10.0,3,0,4,1,1
+EU-02471,United Kingdom,Growth,Monthly,3,169.0,21,-17.5,2,3,4,1,1
+EU-02472,Germany,Starter,Monthly,8,69.0,2,-52.0,1,0,6,1,0
+EU-02473,United Kingdom,Starter,Annual,12,41.65,2,10.1,0,0,7,1,0
+EU-02474,Ireland,Starter,Annual,19,41.65,12,26.4,1,2,5,1,0
+EU-02475,Netherlands,Growth,Annual,33,228.65,18,14.4,2,0,5,1,0
+EU-02476,United Kingdom,Enterprise,Annual,5,441.15,20,-4.0,0,0,7,1,0
+EU-02477,Germany,Starter,Monthly,9,49.0,3,2.1,2,0,5,1,0
+EU-02478,Ireland,Enterprise,Annual,13,424.15,37,33.6,2,2,7,1,0
+EU-02479,Luxembourg,Enterprise,Monthly,17,519.0,15,-15.3,2,2,3,1,0
+EU-02480,Netherlands,Enterprise,Annual,7,424.15,43,-17.1,3,0,4,1,0
+EU-02481,United Kingdom,Enterprise,Monthly,14,499.0,21,-16.8,1,0,5,1,0
+EU-02482,Ireland,Growth,Annual,12,126.65,22,17.8,2,0,7,1,0
+EU-02483,Ireland,Growth,Monthly,12,169.0,11,21.4,3,0,8,1,0
+EU-02484,United Kingdom,Enterprise,Monthly,4,519.0,0,12.0,0,1,4,1,0
+EU-02485,United Kingdom,Starter,Monthly,11,49.0,7,29.2,2,0,6,1,1
+EU-02486,Ireland,Starter,Monthly,5,49.0,13,45.5,3,0,7,0,0
+EU-02487,Ireland,Enterprise,Annual,29,526.15,19,10.3,1,0,7,0,0
+EU-02488,United Kingdom,Growth,Monthly,2,149.0,17,-7.0,4,2,6,1,1
+EU-02489,Netherlands,Growth,Annual,29,228.65,15,-30.6,0,1,7,1,0
+EU-02490,Netherlands,Growth,Monthly,9,169.0,19,-8.4,3,0,8,1,0
+EU-02491,United Kingdom,Growth,Monthly,9,149.0,13,34.6,1,0,7,1,0
+EU-02492,Netherlands,Growth,Monthly,4,199.0,25,44.5,3,0,5,0,0
+EU-02493,United Kingdom,Growth,Annual,29,126.65,7,5.1,1,0,9,0,0
+EU-02494,Luxembourg,Starter,Annual,20,58.65,0,13.1,1,0,5,0,0
+EU-02495,Netherlands,Growth,Annual,30,126.65,10,2.2,1,0,9,1,0
+EU-02496,United Kingdom,Growth,Monthly,3,149.0,22,-54.0,3,0,5,1,1
+EU-02497,Ireland,Starter,Monthly,10,49.0,14,61.3,1,0,4,1,0
+EU-02498,United Kingdom,Starter,Monthly,7,69.0,8,-26.4,2,0,6,1,1
+EU-02499,Ireland,Enterprise,Annual,57,441.15,18,-21.1,2,1,6,1,0
+EU-02500,United Kingdom,Growth,Annual,45,143.65,22,23.3,3,0,5,1,0
+EU-02501,Netherlands,Growth,Monthly,10,269.0,3,-9.5,1,2,6,1,1
+EU-02502,United Kingdom,Growth,Annual,19,126.65,17,-1.7,3,2,6,0,0
+EU-02503,United Kingdom,Starter,Annual,15,41.65,5,10.9,1,0,6,0,0
+EU-02504,Netherlands,Growth,Annual,15,126.65,13,-2.9,0,0,10,1,0
+EU-02505,Ireland,Enterprise,Annual,32,424.15,30,23.5,1,0,8,1,0
+EU-02506,Ireland,Starter,Monthly,23,49.0,10,-9.1,2,0,5,1,1
+EU-02507,United Kingdom,Starter,Monthly,9,49.0,13,-30.9,1,1,4,1,1
+EU-02508,Netherlands,Starter,Monthly,35,49.0,10,-24.4,2,0,3,1,1
+EU-02509,Germany,Starter,Annual,4,41.65,5,-16.2,6,0,6,1,0
+EU-02510,United Kingdom,Starter,Monthly,4,49.0,7,22.8,0,0,9,0,0
+EU-02511,United Kingdom,Growth,Annual,2,126.65,14,6.5,3,0,7,1,0
+EU-02512,United Kingdom,Starter,Monthly,27,49.0,17,-47.7,0,0,6,1,0
+EU-02513,United Kingdom,Starter,Monthly,4,99.0,0,-6.3,3,0,3,0,1
+EU-02514,Ireland,Starter,Monthly,6,99.0,5,63.0,3,0,5,1,0
+EU-02515,Netherlands,Enterprise,Monthly,7,619.0,33,-15.1,1,1,3,1,0
+EU-02516,Luxembourg,Starter,Annual,33,41.65,8,9.5,3,0,8,1,0
+EU-02517,United Kingdom,Growth,Monthly,9,149.0,16,15.8,2,0,4,1,0
+EU-02518,Germany,Enterprise,Annual,31,424.15,27,3.9,4,0,4,0,0
+EU-02519,Ireland,Growth,Monthly,6,169.0,10,-0.1,2,0,8,1,0
+EU-02520,United Kingdom,Starter,Monthly,14,49.0,4,-21.5,4,0,4,1,1
+EU-02521,United Kingdom,Enterprise,Monthly,12,499.0,7,21.4,1,1,4,1,0
+EU-02522,Germany,Growth,Annual,27,126.65,22,-24.3,1,0,5,1,0
+EU-02523,Luxembourg,Starter,Monthly,8,49.0,2,-29.1,2,2,6,0,1
+EU-02524,Germany,Starter,Monthly,1,69.0,11,-11.5,1,0,7,1,0
+EU-02525,Netherlands,Growth,Monthly,12,149.0,18,-21.7,2,0,6,1,0
+EU-02526,United Kingdom,Starter,Monthly,13,49.0,2,30.3,3,0,4,1,1
+EU-02527,Luxembourg,Enterprise,Annual,19,424.15,45,38.1,0,1,6,1,0
+EU-02528,Luxembourg,Enterprise,Annual,15,424.15,38,0.4,1,0,4,1,0
+EU-02529,United Kingdom,Starter,Monthly,2,99.0,8,-58.7,2,0,5,1,1
+EU-02530,Ireland,Starter,Monthly,1,49.0,6,-6.4,1,0,7,1,0
+EU-02531,Germany,Starter,Monthly,8,49.0,8,-20.6,0,0,5,1,1
+EU-02532,United Kingdom,Enterprise,Annual,24,424.15,20,48.0,0,1,4,1,0
+EU-02533,Netherlands,Enterprise,Annual,31,526.15,35,21.1,5,1,1,1,0
+EU-02534,Germany,Starter,Monthly,4,69.0,7,-5.6,3,0,6,0,0
+EU-02535,Ireland,Growth,Annual,8,126.65,21,0.3,2,0,8,1,0
+EU-02536,Luxembourg,Starter,Monthly,19,49.0,10,-39.4,2,3,2,1,1
+EU-02537,Netherlands,Starter,Annual,28,58.65,5,32.9,3,0,3,1,0
+EU-02538,Luxembourg,Growth,Monthly,28,199.0,10,1.3,2,0,4,1,0
+EU-02539,Germany,Starter,Annual,30,84.15,12,7.7,2,0,5,1,0
+EU-02540,Netherlands,Starter,Monthly,5,49.0,13,-13.2,2,0,8,1,0
+EU-02541,Ireland,Growth,Annual,18,126.65,7,43.5,2,0,7,1,0
+EU-02542,Luxembourg,Starter,Monthly,5,49.0,7,2.1,1,0,8,1,1
+EU-02543,Ireland,Starter,Monthly,6,69.0,9,3.4,4,0,1,1,1
+EU-02544,Netherlands,Starter,Annual,13,41.65,14,-1.2,2,0,3,1,1
+EU-02545,United Kingdom,Starter,Monthly,18,99.0,10,-34.8,3,0,7,1,1
+EU-02546,United Kingdom,Growth,Annual,13,169.15,20,-63.1,1,1,7,1,0
+EU-02547,Germany,Starter,Monthly,10,49.0,13,10.7,1,0,4,1,0
+EU-02548,Ireland,Growth,Annual,16,169.15,10,3.9,1,1,7,1,0
+EU-02549,Ireland,Growth,Annual,20,126.65,17,31.3,2,0,8,1,0
+EU-02550,Ireland,Growth,Monthly,30,199.0,14,20.7,1,0,10,1,0
+EU-02551,United Kingdom,Growth,Monthly,38,149.0,17,-22.1,4,0,5,1,1
+EU-02552,Netherlands,Starter,Annual,3,84.15,9,-39.1,2,0,5,1,0
+EU-02553,Luxembourg,Starter,Monthly,11,49.0,7,-33.8,3,0,7,1,1
+EU-02554,Netherlands,Starter,Monthly,6,69.0,9,-22.9,1,0,6,1,0
+EU-02555,Netherlands,Starter,Annual,56,84.15,6,-8.7,3,3,5,1,0
+EU-02556,United Kingdom,Starter,Annual,8,41.65,9,-35.5,1,1,9,1,0
+EU-02557,Netherlands,Growth,Monthly,1,169.0,13,-41.2,1,0,7,1,0
+EU-02558,United Kingdom,Growth,Monthly,4,149.0,28,-41.2,0,0,4,1,0
+EU-02559,Germany,Growth,Annual,18,126.65,22,-45.6,2,0,9,1,0
+EU-02560,Ireland,Growth,Monthly,15,199.0,4,37.7,1,1,1,1,0
+EU-02561,Luxembourg,Starter,Monthly,7,49.0,10,-28.7,0,0,6,1,1
+EU-02562,Germany,Growth,Annual,17,126.65,9,-36.6,1,1,8,1,0
+EU-02563,Germany,Growth,Monthly,4,149.0,16,-17.7,2,0,4,1,0
+EU-02564,Luxembourg,Enterprise,Annual,16,466.65,28,32.1,2,0,7,1,0
+EU-02565,Ireland,Starter,Annual,25,41.65,15,6.5,3,0,9,1,0
+EU-02566,Ireland,Enterprise,Annual,21,424.15,11,-13.5,4,0,1,1,0
+EU-02567,Netherlands,Enterprise,Annual,29,424.15,10,-16.9,2,0,4,1,0
+EU-02568,Ireland,Starter,Monthly,6,69.0,7,-1.8,0,0,7,0,0
+EU-02569,United Kingdom,Enterprise,Annual,24,441.15,17,-72.3,3,0,4,1,0
+EU-02570,Germany,Starter,Monthly,46,49.0,8,-7.4,4,0,7,1,0
+EU-02571,Luxembourg,Enterprise,Monthly,11,549.0,14,-47.6,0,0,8,1,0
+EU-02572,United Kingdom,Starter,Annual,26,58.65,0,44.3,0,0,5,1,0
+EU-02573,Netherlands,Growth,Monthly,9,169.0,25,-40.8,1,0,8,1,0
+EU-02574,Ireland,Enterprise,Annual,20,424.15,9,36.4,1,0,5,1,0
+EU-02575,Ireland,Enterprise,Annual,18,424.15,18,39.7,0,2,6,1,0
+EU-02576,Germany,Starter,Monthly,3,49.0,6,37.2,2,0,5,1,0
+EU-02577,Ireland,Growth,Monthly,8,149.0,2,21.7,1,0,4,0,0
+EU-02578,Netherlands,Enterprise,Annual,31,466.65,32,-59.6,0,0,6,1,0
+EU-02579,Netherlands,Starter,Annual,21,41.65,13,-22.7,0,0,2,0,0
+EU-02580,United Kingdom,Starter,Monthly,13,49.0,14,-7.4,3,1,4,1,0
+EU-02581,Germany,Growth,Annual,28,126.65,29,-17.7,1,2,3,1,0
+EU-02582,Luxembourg,Starter,Monthly,5,99.0,10,14.3,2,0,6,1,0
+EU-02583,Netherlands,Starter,Monthly,4,49.0,18,-0.2,4,0,5,1,1
+EU-02584,Germany,Enterprise,Monthly,21,499.0,0,24.0,1,0,3,1,0
+EU-02585,Luxembourg,Growth,Monthly,6,149.0,20,-27.3,1,0,5,0,1
+EU-02586,Netherlands,Starter,Annual,17,58.65,4,-19.2,0,0,7,1,0
+EU-02587,United Kingdom,Starter,Annual,21,84.15,6,-37.1,2,0,5,1,0
+EU-02588,Ireland,Starter,Annual,20,41.65,14,-8.9,3,0,6,1,0
+EU-02589,Netherlands,Starter,Annual,14,41.65,7,7.3,2,0,8,1,0
+EU-02590,Luxembourg,Growth,Monthly,6,199.0,20,-31.9,0,0,4,0,0
+EU-02591,Ireland,Starter,Monthly,22,49.0,13,-51.4,2,0,5,1,0
+EU-02592,Germany,Starter,Monthly,9,49.0,10,-30.4,2,0,6,1,1
+EU-02593,Ireland,Growth,Monthly,7,149.0,14,-39.5,1,0,6,0,1
+EU-02594,Ireland,Starter,Monthly,13,99.0,0,9.5,0,0,8,1,0
+EU-02595,Netherlands,Growth,Annual,16,169.15,15,-33.2,1,0,6,1,0
+EU-02596,Ireland,Growth,Monthly,9,169.0,23,23.8,3,0,6,1,0
+EU-02597,Netherlands,Growth,Annual,38,126.65,18,-19.9,1,3,10,1,0
+EU-02598,Germany,Starter,Monthly,14,49.0,9,1.1,0,1,9,0,0
+EU-02599,Ireland,Growth,Monthly,6,149.0,32,-7.4,1,0,7,1,0
+EU-02600,Netherlands,Growth,Monthly,5,199.0,23,-10.4,1,1,6,1,1
+EU-02601,Germany,Growth,Monthly,8,149.0,13,6.1,2,2,3,0,0
+EU-02602,Ireland,Starter,Monthly,10,49.0,8,-26.4,1,0,5,0,0
+EU-02603,Ireland,Growth,Annual,7,126.65,8,-36.6,1,0,7,1,0
+EU-02604,Ireland,Starter,Monthly,15,49.0,16,37.7,4,0,2,1,0
+EU-02605,Luxembourg,Growth,Monthly,13,149.0,15,-3.3,4,2,2,1,1
+EU-02606,United Kingdom,Growth,Annual,26,126.65,8,-17.6,1,0,6,1,0
+EU-02607,Germany,Growth,Monthly,25,149.0,22,-2.6,1,0,4,1,0
+EU-02608,United Kingdom,Growth,Monthly,2,149.0,12,-3.9,2,0,6,1,0
+EU-02609,Germany,Growth,Monthly,11,149.0,23,7.0,2,0,3,1,0
+EU-02610,Ireland,Starter,Monthly,5,99.0,9,6.4,3,3,2,1,1
+EU-02611,Netherlands,Starter,Annual,14,58.65,6,41.2,0,0,5,1,0
+EU-02612,United Kingdom,Enterprise,Annual,17,424.15,23,58.8,2,0,6,0,0
+EU-02613,Luxembourg,Starter,Monthly,43,49.0,9,34.4,2,0,8,1,0
+EU-02614,Luxembourg,Enterprise,Annual,45,466.65,45,-15.4,1,2,5,1,0
+EU-02615,Germany,Growth,Monthly,13,149.0,12,-31.7,2,1,6,1,0
+EU-02616,United Kingdom,Starter,Annual,19,143.65,9,-22.7,1,0,5,1,0
+EU-02617,Luxembourg,Growth,Monthly,21,199.0,7,-67.2,0,0,7,1,1
+EU-02618,Germany,Growth,Monthly,6,199.0,16,12.1,3,0,8,1,0
+EU-02619,United Kingdom,Starter,Monthly,17,69.0,18,10.5,0,0,6,1,0
+EU-02620,Netherlands,Starter,Monthly,1,49.0,6,-41.8,5,0,3,1,0
+EU-02621,Ireland,Starter,Annual,9,84.15,11,20.7,2,0,7,1,1
+EU-02622,Netherlands,Growth,Monthly,22,169.0,22,-20.5,1,0,4,1,0
+EU-02623,Germany,Starter,Annual,28,84.15,9,-45.1,2,0,3,1,0
+EU-02624,Luxembourg,Starter,Monthly,6,49.0,6,-22.6,0,0,5,1,1
+EU-02625,United Kingdom,Starter,Monthly,6,99.0,4,5.8,2,1,4,0,0
+EU-02626,United Kingdom,Enterprise,Monthly,5,549.0,34,0.9,2,1,6,1,0
+EU-02627,Ireland,Enterprise,Annual,21,526.15,15,1.0,0,0,4,1,0
+EU-02628,United Kingdom,Growth,Monthly,3,149.0,11,-8.7,0,0,9,1,0
+EU-02629,United Kingdom,Starter,Monthly,9,49.0,10,17.3,0,0,9,1,0
+EU-02630,Luxembourg,Growth,Annual,13,228.65,4,-46.8,2,0,3,1,0
+EU-02631,United Kingdom,Starter,Monthly,8,49.0,4,22.1,0,1,10,1,0
+EU-02632,Germany,Starter,Monthly,17,169.0,3,5.1,0,1,6,1,0
+EU-02633,Germany,Growth,Annual,20,126.65,10,60.8,0,0,9,1,0
+EU-02634,United Kingdom,Starter,Annual,22,41.65,11,-11.8,6,1,1,1,1
+EU-02635,Luxembourg,Starter,Monthly,5,69.0,12,1.2,3,0,3,1,0
+EU-02636,Ireland,Enterprise,Annual,9,526.15,44,-15.7,0,0,5,0,0
+EU-02637,Ireland,Enterprise,Annual,23,441.15,27,-10.9,0,0,7,0,0
+EU-02638,Luxembourg,Starter,Monthly,6,49.0,12,44.6,2,0,7,1,0
+EU-02639,Germany,Enterprise,Annual,24,441.15,33,-16.0,0,0,5,1,0
+EU-02640,Germany,Starter,Annual,9,41.65,13,29.4,1,0,3,0,0
+EU-02641,United Kingdom,Growth,Annual,40,126.65,19,-7.4,2,0,7,0,0
+EU-02642,Ireland,Growth,Annual,14,126.65,17,-39.6,3,0,3,1,0
+EU-02643,Netherlands,Growth,Monthly,2,149.0,11,-8.8,0,1,9,1,0
+EU-02644,Ireland,Starter,Monthly,4,49.0,6,14.5,3,0,2,1,1
+EU-02645,Netherlands,Starter,Monthly,22,169.0,6,-23.6,2,0,1,1,1
+EU-02646,United Kingdom,Growth,Monthly,7,169.0,21,46.3,3,0,3,1,0
+EU-02647,Ireland,Growth,Annual,10,126.65,7,0.8,3,1,4,1,0
+EU-02648,Netherlands,Starter,Monthly,1,69.0,10,24.5,2,0,7,1,0
+EU-02649,Germany,Growth,Annual,25,143.65,7,-47.3,1,0,9,1,0
+EU-02650,Netherlands,Starter,Monthly,12,99.0,10,32.0,1,0,4,0,0
+EU-02651,Germany,Enterprise,Annual,10,441.15,21,17.9,1,0,8,0,0
+EU-02652,Netherlands,Growth,Monthly,3,169.0,15,6.6,2,0,8,1,0
+EU-02653,United Kingdom,Starter,Annual,30,58.65,9,-36.6,0,1,5,1,0
+EU-02654,Germany,Starter,Monthly,17,99.0,6,5.5,1,0,3,1,0
+EU-02655,Germany,Starter,Monthly,5,49.0,9,-9.3,3,0,6,1,0
+EU-02656,United Kingdom,Starter,Monthly,1,49.0,7,24.8,3,0,5,1,0
+EU-02657,United Kingdom,Growth,Annual,13,126.65,22,-6.6,2,1,7,1,0
+EU-02658,Netherlands,Starter,Monthly,15,49.0,12,17.4,3,0,3,1,0
+EU-02659,United Kingdom,Growth,Annual,41,126.65,0,28.3,1,0,5,0,0
+EU-02660,Netherlands,Growth,Annual,18,143.65,9,35.7,3,0,5,1,0
+EU-02661,Netherlands,Starter,Monthly,6,49.0,5,24.1,1,1,5,1,1
+EU-02662,Netherlands,Starter,Monthly,11,49.0,7,-39.8,0,0,4,1,0
+EU-02663,Luxembourg,Starter,Monthly,1,69.0,15,65.3,0,0,8,0,0
+EU-02664,United Kingdom,Growth,Annual,5,169.15,9,42.9,0,2,5,1,0
+EU-02665,United Kingdom,Growth,Monthly,3,149.0,19,-6.7,0,0,5,1,0
+EU-02666,United Kingdom,Starter,Annual,8,58.65,14,-2.6,1,0,10,1,0
+EU-02667,Germany,Growth,Annual,20,126.65,4,27.0,2,2,4,1,0
+EU-02668,United Kingdom,Growth,Monthly,10,149.0,25,-54.0,2,0,4,1,0
+EU-02669,Netherlands,Starter,Monthly,10,49.0,2,-0.2,0,0,8,1,0
+EU-02670,Luxembourg,Enterprise,Annual,19,466.65,27,-13.7,1,0,9,1,0
+EU-02671,Ireland,Enterprise,Monthly,8,499.0,5,33.2,1,0,5,0,0
+EU-02672,Ireland,Growth,Annual,43,126.65,19,-11.6,2,0,2,1,0
+EU-02673,Ireland,Growth,Annual,19,126.65,14,27.0,2,0,7,1,0
+EU-02674,Germany,Starter,Annual,8,41.65,10,28.7,3,0,3,1,0
+EU-02675,Ireland,Starter,Monthly,4,49.0,14,23.2,0,1,3,1,1
+EU-02676,United Kingdom,Enterprise,Monthly,27,519.0,23,-53.3,0,0,6,0,0
+EU-02677,Germany,Enterprise,Monthly,3,549.0,27,-53.1,0,0,7,1,0
+EU-02678,Ireland,Starter,Monthly,6,169.0,10,-44.7,3,1,2,1,1
+EU-02679,Netherlands,Growth,Annual,27,126.65,16,-6.6,1,0,6,1,1
+EU-02680,Germany,Growth,Annual,30,143.65,8,-15.6,3,2,6,1,0
+EU-02681,United Kingdom,Starter,Monthly,13,49.0,7,42.1,2,0,5,1,0
+EU-02682,Ireland,Growth,Monthly,8,149.0,6,33.3,4,0,5,1,0
+EU-02683,Germany,Starter,Monthly,30,99.0,8,5.3,1,0,9,1,0
+EU-02684,Netherlands,Starter,Annual,60,41.65,3,1.1,3,0,4,1,0
+EU-02685,United Kingdom,Growth,Monthly,22,149.0,18,6.2,2,0,4,1,0
+EU-02686,Luxembourg,Enterprise,Annual,10,441.15,23,14.4,0,1,7,1,0
+EU-02687,Germany,Starter,Monthly,4,49.0,5,23.1,2,0,2,1,1
+EU-02688,United Kingdom,Starter,Monthly,22,49.0,12,10.3,0,0,10,1,0
+EU-02689,United Kingdom,Starter,Monthly,2,49.0,2,6.1,3,0,5,1,0
+EU-02690,Ireland,Starter,Annual,21,41.65,1,-0.8,1,0,5,1,0
+EU-02691,Germany,Starter,Annual,19,41.65,3,14.1,0,0,10,1,0
+EU-02692,Ireland,Starter,Monthly,11,169.0,8,8.6,2,0,8,1,0
+EU-02693,United Kingdom,Starter,Monthly,9,49.0,11,-32.6,1,3,6,0,1
+EU-02694,Luxembourg,Growth,Monthly,2,199.0,22,18.9,2,3,4,1,1
+EU-02695,United Kingdom,Starter,Monthly,2,49.0,3,-1.7,1,2,8,1,0
+EU-02696,United Kingdom,Enterprise,Annual,25,424.15,14,28.1,2,1,8,1,0
+EU-02697,Luxembourg,Growth,Monthly,7,149.0,7,-13.7,1,0,6,1,0
+EU-02698,Ireland,Starter,Annual,30,41.65,15,-16.1,1,0,8,1,0
+EU-02699,Germany,Growth,Monthly,15,169.0,14,-10.1,3,0,3,1,0
+EU-02700,Germany,Growth,Monthly,11,149.0,5,56.6,4,0,6,1,0
+EU-02701,Ireland,Growth,Annual,52,126.65,19,15.7,1,1,2,1,0
+EU-02702,United Kingdom,Starter,Annual,52,41.65,8,39.9,0,0,8,1,0
+EU-02703,Ireland,Enterprise,Annual,25,424.15,41,-12.7,2,2,4,1,0
+EU-02704,Luxembourg,Starter,Monthly,19,99.0,3,-37.0,4,0,9,1,1
+EU-02705,Ireland,Starter,Monthly,24,69.0,6,-42.6,1,0,6,1,1
+EU-02706,Germany,Starter,Monthly,17,69.0,4,5.5,1,0,6,1,0
+EU-02707,Luxembourg,Starter,Monthly,5,169.0,9,-60.8,0,0,7,1,1
+EU-02708,Germany,Growth,Monthly,10,269.0,13,-6.9,3,0,7,1,0
+EU-02709,Netherlands,Starter,Monthly,15,69.0,7,8.3,1,0,7,1,0
+EU-02710,Ireland,Starter,Annual,20,41.65,8,-42.7,2,0,3,0,0
+EU-02711,Germany,Starter,Monthly,10,99.0,3,-43.1,1,2,6,1,0
+EU-02712,Germany,Growth,Annual,13,169.15,15,-26.6,3,0,5,1,0
+EU-02713,United Kingdom,Growth,Monthly,16,169.0,16,-10.5,0,0,7,1,0
+EU-02714,United Kingdom,Starter,Monthly,21,169.0,3,-6.1,0,0,2,1,0
+EU-02715,Netherlands,Starter,Monthly,19,49.0,12,-51.3,3,0,4,1,1
+EU-02716,United Kingdom,Growth,Annual,17,143.65,14,-8.4,2,0,6,0,0
+EU-02717,United Kingdom,Enterprise,Monthly,25,549.0,12,-15.6,1,0,6,0,0
+EU-02718,United Kingdom,Growth,Annual,14,126.65,21,-2.4,3,0,2,1,0
+EU-02719,United Kingdom,Starter,Monthly,6,49.0,8,28.7,0,0,6,0,0
+EU-02720,Ireland,Starter,Monthly,4,49.0,10,43.5,0,0,4,1,0
+EU-02721,Netherlands,Growth,Monthly,7,149.0,7,40.4,2,0,5,0,0
+EU-02722,United Kingdom,Growth,Monthly,3,149.0,13,-28.5,2,0,5,1,0
+EU-02723,Ireland,Starter,Monthly,16,69.0,7,-15.0,2,0,7,1,0
+EU-02724,Ireland,Enterprise,Annual,36,441.15,31,-44.0,1,0,5,1,0
+EU-02725,Germany,Growth,Annual,22,143.65,25,18.9,1,0,6,1,0
+EU-02726,Ireland,Growth,Monthly,31,149.0,23,-7.8,1,1,5,1,0
+EU-02727,United Kingdom,Starter,Monthly,8,49.0,14,18.8,1,0,6,1,0
+EU-02728,Ireland,Starter,Monthly,6,49.0,8,31.4,0,0,3,0,0
+EU-02729,United Kingdom,Growth,Annual,30,126.65,19,-3.2,1,0,9,1,0
+EU-02730,Germany,Starter,Annual,14,84.15,7,-47.3,0,0,6,1,0
+EU-02731,Netherlands,Growth,Annual,28,126.65,15,-75.7,1,0,3,1,1
+EU-02732,United Kingdom,Growth,Monthly,4,169.0,8,-21.1,1,3,4,1,0
+EU-02733,Ireland,Growth,Monthly,15,149.0,31,25.1,1,2,5,1,0
+EU-02734,Germany,Enterprise,Annual,6,441.15,36,-23.0,2,0,7,1,0
+EU-02735,Germany,Growth,Monthly,11,149.0,8,12.5,1,0,4,1,0
+EU-02736,Germany,Starter,Annual,4,84.15,1,7.8,2,0,4,1,1
+EU-02737,Luxembourg,Enterprise,Annual,18,424.15,27,22.1,1,0,10,1,0
+EU-02738,United Kingdom,Starter,Monthly,6,49.0,11,-21.5,0,0,7,1,0
+EU-02739,Germany,Starter,Annual,15,41.65,8,-3.5,1,1,8,0,0
+EU-02740,Ireland,Growth,Annual,20,126.65,17,46.6,1,0,2,1,0
+EU-02741,Netherlands,Starter,Annual,21,143.65,10,11.2,1,1,6,1,0
+EU-02742,United Kingdom,Starter,Monthly,9,49.0,1,15.8,1,0,6,1,1
+EU-02743,Luxembourg,Starter,Monthly,12,49.0,11,-9.4,0,0,2,1,0
+EU-02744,Ireland,Enterprise,Annual,23,441.15,38,22.0,0,0,4,1,0
+EU-02745,Ireland,Starter,Monthly,23,69.0,7,-27.3,0,0,8,1,0
+EU-02746,Netherlands,Enterprise,Annual,46,424.15,26,-41.8,4,0,2,1,0
+EU-02747,United Kingdom,Growth,Monthly,21,149.0,21,-0.6,0,0,5,0,0
+EU-02748,Netherlands,Growth,Annual,10,126.65,9,15.9,2,0,2,1,0
+EU-02749,Ireland,Enterprise,Monthly,5,549.0,35,-1.0,1,0,5,1,0
+EU-02750,Ireland,Growth,Annual,10,126.65,22,16.9,1,0,5,0,0
+EU-02751,Netherlands,Growth,Monthly,9,149.0,17,23.8,1,0,8,0,0
+EU-02752,United Kingdom,Growth,Annual,10,126.65,17,-40.0,1,0,7,1,0
+EU-02753,Netherlands,Starter,Monthly,3,49.0,11,31.6,1,1,5,1,1
+EU-02754,Ireland,Growth,Annual,11,143.65,18,-40.6,2,2,3,1,0
+EU-02755,Luxembourg,Starter,Monthly,8,49.0,9,-19.6,2,1,5,1,0
+EU-02756,Ireland,Growth,Monthly,6,169.0,29,62.1,2,0,5,1,0
+EU-02757,United Kingdom,Growth,Annual,20,126.65,14,0.1,2,0,6,0,0
+EU-02758,Luxembourg,Starter,Annual,36,41.65,6,-38.2,2,0,5,1,0
+EU-02759,United Kingdom,Growth,Annual,4,143.65,6,-30.3,2,3,4,1,1
+EU-02760,Ireland,Growth,Monthly,20,199.0,0,-39.0,2,3,4,0,1
+EU-02761,Germany,Starter,Monthly,5,69.0,9,-18.8,1,0,3,0,1
+EU-02762,United Kingdom,Enterprise,Annual,26,441.15,42,41.1,1,0,6,0,0
+EU-02763,Ireland,Growth,Monthly,8,149.0,15,14.5,1,0,8,1,0
+EU-02764,Netherlands,Starter,Monthly,8,49.0,12,-27.0,3,0,4,0,1
+EU-02765,Luxembourg,Starter,Monthly,5,49.0,5,-0.2,1,0,6,0,1
+EU-02766,Germany,Starter,Monthly,13,49.0,17,-60.8,2,0,7,1,0
+EU-02767,Germany,Growth,Monthly,4,149.0,14,-47.1,2,0,5,1,1
+EU-02768,United Kingdom,Growth,Annual,13,143.65,17,7.2,1,1,1,0,0
+EU-02769,Germany,Growth,Annual,29,126.65,6,27.3,1,0,5,0,0
+EU-02770,Germany,Growth,Annual,28,126.65,16,13.2,3,0,6,0,0
+EU-02771,United Kingdom,Enterprise,Monthly,6,499.0,18,50.0,0,0,6,1,0
+EU-02772,Germany,Growth,Monthly,5,269.0,16,39.5,2,0,2,0,0
+EU-02773,Ireland,Growth,Annual,12,143.65,24,7.6,2,0,7,1,0
+EU-02774,Ireland,Starter,Monthly,3,49.0,7,8.5,1,0,6,1,1
+EU-02775,United Kingdom,Growth,Monthly,13,269.0,10,-1.6,1,0,5,1,0
+EU-02776,Germany,Growth,Annual,16,169.15,22,1.2,1,0,5,1,0
+EU-02777,Germany,Growth,Annual,31,169.15,16,33.4,3,2,4,1,0
+EU-02778,United Kingdom,Growth,Monthly,8,199.0,13,-5.7,3,1,1,1,1
+EU-02779,Netherlands,Growth,Annual,10,126.65,26,-29.5,0,2,4,1,0
+EU-02780,Ireland,Starter,Monthly,6,99.0,3,-20.7,3,1,1,1,1
+EU-02781,Ireland,Starter,Monthly,1,49.0,4,-0.5,3,0,5,1,0
+EU-02782,Germany,Starter,Annual,28,84.15,4,19.0,3,0,7,0,0
+EU-02783,Netherlands,Starter,Annual,22,41.65,3,-66.2,2,0,6,1,0
+EU-02784,Ireland,Growth,Annual,12,143.65,15,13.8,2,0,3,1,0
+EU-02785,Germany,Starter,Annual,31,143.65,5,29.2,1,1,7,1,0
+EU-02786,Netherlands,Growth,Monthly,12,199.0,26,-36.8,0,1,9,1,0
+EU-02787,Netherlands,Starter,Monthly,5,49.0,8,-64.9,1,1,8,1,1
+EU-02788,Germany,Starter,Monthly,1,49.0,9,32.0,1,1,4,1,1
+EU-02789,Ireland,Enterprise,Annual,33,424.15,4,59.3,0,0,3,1,0
+EU-02790,Netherlands,Starter,Monthly,1,49.0,15,-1.7,3,0,7,1,0
+EU-02791,Netherlands,Growth,Annual,19,143.65,17,3.3,0,3,5,1,0
+EU-02792,Netherlands,Growth,Annual,20,126.65,16,50.9,2,0,7,1,0
+EU-02793,Luxembourg,Growth,Monthly,1,199.0,19,-72.7,2,0,6,1,0
+EU-02794,Germany,Growth,Monthly,15,149.0,23,24.8,1,0,8,1,0
+EU-02795,United Kingdom,Growth,Annual,44,143.65,14,38.2,0,0,5,1,0
+EU-02796,Germany,Starter,Annual,38,84.15,5,-2.3,4,0,2,1,0
+EU-02797,Ireland,Growth,Annual,9,126.65,17,-19.9,0,0,9,1,0
+EU-02798,Ireland,Starter,Monthly,9,49.0,13,15.5,2,1,7,1,1
+EU-02799,Ireland,Starter,Monthly,24,49.0,4,-20.4,3,0,4,0,1
+EU-02800,Ireland,Starter,Monthly,3,49.0,13,-27.1,1,1,4,1,1
+EU-02801,United Kingdom,Starter,Monthly,2,99.0,16,2.5,1,0,5,1,0
+EU-02802,Ireland,Starter,Monthly,1,49.0,6,-24.3,0,2,6,1,1
+EU-02803,Ireland,Enterprise,Annual,12,424.15,21,-44.6,1,2,9,0,1
+EU-02804,Germany,Growth,Annual,18,169.15,18,-4.1,0,3,6,1,0
+EU-02805,Germany,Starter,Monthly,1,49.0,10,24.4,2,0,8,1,1
+EU-02806,Germany,Starter,Monthly,1,69.0,12,-41.8,1,1,5,1,0
+EU-02807,Ireland,Growth,Monthly,3,169.0,16,38.7,0,2,8,1,0
+EU-02808,Ireland,Growth,Annual,43,169.15,10,-15.1,1,0,4,1,0
+EU-02809,Netherlands,Enterprise,Annual,6,424.15,30,-11.2,0,1,8,1,0
+EU-02810,United Kingdom,Growth,Monthly,10,199.0,15,-41.1,2,0,4,1,0
+EU-02811,United Kingdom,Enterprise,Monthly,11,499.0,29,20.2,4,0,6,1,0
+EU-02812,Netherlands,Growth,Monthly,17,169.0,22,35.2,0,2,5,0,0
+EU-02813,United Kingdom,Enterprise,Annual,26,424.15,35,33.6,3,1,4,0,0
+EU-02814,United Kingdom,Starter,Monthly,10,49.0,7,14.2,2,0,7,1,0
+EU-02815,Ireland,Starter,Monthly,17,69.0,6,-28.4,1,0,3,1,0
+EU-02816,Ireland,Enterprise,Annual,27,466.65,43,22.5,3,1,5,1,0
+EU-02817,Netherlands,Growth,Annual,27,126.65,10,-6.5,3,0,4,1,0
+EU-02818,United Kingdom,Enterprise,Annual,54,466.65,22,-31.4,3,1,6,1,0
+EU-02819,Germany,Starter,Annual,31,41.65,1,-17.3,1,0,3,1,0
+EU-02820,Ireland,Growth,Monthly,25,169.0,11,-10.8,1,0,8,1,0
+EU-02821,Germany,Enterprise,Annual,4,441.15,31,17.2,3,0,5,1,0
+EU-02822,Netherlands,Growth,Annual,32,126.65,16,17.3,0,1,8,1,0
+EU-02823,Ireland,Starter,Annual,20,41.65,12,11.9,0,0,6,1,0
+EU-02824,Netherlands,Enterprise,Annual,22,424.15,28,-29.5,3,0,7,0,0
+EU-02825,Luxembourg,Starter,Annual,22,84.15,10,14.7,1,0,7,0,0
+EU-02826,Ireland,Growth,Annual,40,126.65,19,11.2,1,0,6,1,0
+EU-02827,Germany,Starter,Annual,34,58.65,4,-15.9,2,0,5,1,0
+EU-02828,Germany,Starter,Monthly,3,49.0,10,7.0,2,1,4,1,1
+EU-02829,Ireland,Enterprise,Annual,26,466.65,42,-54.7,1,0,5,1,0
+EU-02830,United Kingdom,Growth,Annual,33,228.65,10,31.2,0,0,7,0,0
+EU-02831,Ireland,Starter,Monthly,4,69.0,6,-52.4,2,0,4,0,1
+EU-02832,Netherlands,Starter,Monthly,18,49.0,16,5.9,3,3,1,1,1
+EU-02833,Netherlands,Growth,Annual,25,126.65,20,-5.0,3,0,4,1,0
+EU-02834,United Kingdom,Starter,Monthly,10,69.0,4,52.8,4,1,5,1,1
+EU-02835,Netherlands,Starter,Annual,22,41.65,10,-51.5,1,2,6,1,1
+EU-02836,United Kingdom,Growth,Annual,53,126.65,15,-14.8,3,3,2,1,1
+EU-02837,United Kingdom,Enterprise,Annual,11,526.15,22,-9.6,3,0,7,0,0
+EU-02838,Ireland,Enterprise,Annual,32,441.15,41,-31.3,1,0,2,1,0
+EU-02839,United Kingdom,Growth,Monthly,6,149.0,18,0.8,5,0,3,1,0
+EU-02840,Germany,Growth,Monthly,18,199.0,13,13.2,3,0,9,1,0
+EU-02841,Netherlands,Starter,Annual,6,41.65,12,9.9,2,0,5,1,0
+EU-02842,Ireland,Growth,Monthly,8,149.0,12,10.2,2,0,6,1,1
+EU-02843,Luxembourg,Starter,Monthly,4,69.0,0,25.5,1,0,8,1,0
+EU-02844,Germany,Starter,Annual,19,58.65,8,7.3,0,0,6,1,0
+EU-02845,United Kingdom,Growth,Annual,3,126.65,16,-16.7,1,1,8,1,0
+EU-02846,United Kingdom,Growth,Annual,17,143.65,22,-44.7,0,1,2,1,0
+EU-02847,Germany,Starter,Annual,8,41.65,8,13.2,0,0,10,1,0
+EU-02848,Ireland,Growth,Monthly,25,169.0,8,3.8,1,2,4,1,1
+EU-02849,United Kingdom,Starter,Monthly,27,169.0,7,17.7,5,1,4,1,0
+EU-02850,United Kingdom,Starter,Annual,13,41.65,8,-8.9,3,3,5,0,0
+EU-02851,Ireland,Growth,Monthly,6,169.0,18,-12.4,4,0,4,1,0
+EU-02852,Netherlands,Growth,Monthly,4,169.0,26,8.2,0,0,4,1,0
+EU-02853,Ireland,Growth,Annual,14,169.15,9,36.2,1,0,4,1,0
+EU-02854,Netherlands,Starter,Monthly,7,69.0,9,-59.9,2,0,4,1,1
+EU-02855,Germany,Starter,Annual,21,143.65,10,-34.3,5,0,2,0,1
+EU-02856,United Kingdom,Growth,Monthly,15,169.0,12,-20.2,0,0,9,1,0
+EU-02857,Netherlands,Enterprise,Annual,37,424.15,10,-38.4,3,0,1,1,0
+EU-02858,Luxembourg,Enterprise,Annual,15,441.15,36,21.7,0,1,10,1,0
+EU-02859,United Kingdom,Enterprise,Annual,6,424.15,0,-25.9,1,0,8,1,0
+EU-02860,United Kingdom,Growth,Annual,18,126.65,15,-30.4,4,0,3,0,1
+EU-02861,United Kingdom,Enterprise,Annual,37,424.15,30,38.4,0,0,5,0,0
+EU-02862,Germany,Starter,Monthly,9,69.0,8,-1.8,2,1,6,1,0
+EU-02863,Luxembourg,Starter,Monthly,2,49.0,1,-90.0,3,0,4,1,1
+EU-02864,United Kingdom,Growth,Annual,14,126.65,10,46.9,0,1,4,1,0
+EU-02865,Germany,Starter,Monthly,1,99.0,12,-7.3,0,2,7,1,1
+EU-02866,Germany,Starter,Monthly,7,49.0,9,8.8,0,2,10,1,0
+EU-02867,Luxembourg,Growth,Monthly,15,149.0,7,14.8,2,0,10,0,0
+EU-02868,Germany,Growth,Monthly,8,149.0,22,12.6,1,1,7,1,0
+EU-02869,Luxembourg,Enterprise,Annual,40,441.15,21,-30.8,1,3,7,0,0
+EU-02870,United Kingdom,Growth,Monthly,15,149.0,14,-35.9,1,2,7,1,1
+EU-02871,Ireland,Growth,Annual,23,126.65,12,3.3,0,0,5,1,0
+EU-02872,Germany,Growth,Monthly,10,169.0,15,-3.3,1,0,10,1,0
+EU-02873,Netherlands,Growth,Monthly,9,169.0,16,-11.9,3,0,6,1,1
+EU-02874,Netherlands,Starter,Monthly,8,69.0,10,-4.1,3,2,6,0,1
+EU-02875,Ireland,Growth,Monthly,11,199.0,33,-13.6,3,0,2,1,1
+EU-02876,Ireland,Starter,Monthly,13,99.0,12,-66.5,2,0,6,1,1
+EU-02877,United Kingdom,Starter,Monthly,3,69.0,19,-10.7,0,0,9,0,0
+EU-02878,Ireland,Growth,Monthly,1,149.0,10,-21.8,1,1,6,1,1
+EU-02879,Ireland,Growth,Monthly,19,149.0,14,20.4,1,0,6,0,0
+EU-02880,Ireland,Growth,Monthly,1,199.0,18,38.8,1,0,5,1,0
+EU-02881,United Kingdom,Starter,Monthly,21,49.0,10,4.4,0,0,7,0,0
+EU-02882,United Kingdom,Growth,Annual,5,143.65,7,-15.7,5,1,4,1,1
+EU-02883,Germany,Starter,Annual,14,84.15,6,-2.6,1,0,6,1,0
+EU-02884,United Kingdom,Growth,Monthly,9,169.0,14,-44.9,3,0,3,1,0
+EU-02885,Luxembourg,Enterprise,Annual,12,466.65,32,-25.9,1,0,7,1,0
+EU-02886,Netherlands,Growth,Monthly,12,199.0,0,-0.6,2,2,5,1,1
+EU-02887,Germany,Growth,Monthly,5,149.0,24,-13.1,1,0,4,1,0
+EU-02888,United Kingdom,Growth,Monthly,2,169.0,14,-46.3,1,0,1,1,1
+EU-02889,Ireland,Growth,Monthly,10,149.0,16,-15.0,1,2,3,0,1
+EU-02890,United Kingdom,Starter,Monthly,4,49.0,7,-53.0,2,1,4,1,1
+EU-02891,Luxembourg,Enterprise,Monthly,6,499.0,39,7.5,3,0,2,1,0
+EU-02892,Luxembourg,Growth,Annual,21,126.65,13,36.2,0,0,2,0,0
+EU-02893,United Kingdom,Growth,Annual,34,126.65,20,5.6,1,0,5,1,0
+EU-02894,Germany,Starter,Monthly,7,49.0,2,5.5,1,3,7,1,1
+EU-02895,United Kingdom,Starter,Monthly,13,49.0,3,6.6,0,1,6,1,0
+EU-02896,United Kingdom,Starter,Monthly,7,99.0,9,29.7,2,0,5,0,0
+EU-02897,United Kingdom,Starter,Monthly,13,49.0,9,13.4,2,0,4,1,1
+EU-02898,Germany,Enterprise,Monthly,18,499.0,11,-3.3,0,0,7,1,0
+EU-02899,Germany,Growth,Monthly,5,149.0,10,47.5,2,0,5,1,0
+EU-02900,Germany,Growth,Annual,12,126.65,4,-14.8,1,2,7,1,0
+EU-02901,Netherlands,Starter,Monthly,5,99.0,13,-30.9,0,0,4,1,0
+EU-02902,Netherlands,Growth,Monthly,22,169.0,12,-8.1,4,0,7,0,0
+EU-02903,Netherlands,Growth,Annual,15,126.65,12,56.5,1,0,7,1,0
+EU-02904,United Kingdom,Starter,Monthly,16,69.0,12,1.1,2,0,3,1,0
+EU-02905,Ireland,Starter,Monthly,1,49.0,9,1.2,2,2,8,1,0
+EU-02906,United Kingdom,Starter,Annual,9,41.65,10,-8.4,2,0,9,0,0
+EU-02907,Germany,Enterprise,Annual,16,466.65,32,-25.0,0,0,6,1,0
+EU-02908,Ireland,Enterprise,Annual,17,441.15,17,15.8,1,0,6,1,0
+EU-02909,United Kingdom,Starter,Monthly,3,49.0,7,-46.0,2,1,2,1,1
+EU-02910,Netherlands,Enterprise,Annual,14,424.15,14,2.2,1,0,9,1,0
+EU-02911,United Kingdom,Starter,Monthly,6,49.0,9,-22.1,0,0,7,1,0
+EU-02912,Netherlands,Starter,Monthly,18,49.0,12,-39.2,4,0,4,1,1
+EU-02913,Ireland,Growth,Annual,12,143.65,11,-48.8,0,0,4,1,0
+EU-02914,Germany,Enterprise,Annual,13,424.15,19,-17.3,4,0,7,1,0
+EU-02915,Netherlands,Growth,Annual,12,126.65,19,50.4,2,1,6,1,0
+EU-02916,Ireland,Growth,Monthly,13,169.0,17,22.9,0,0,1,1,0
+EU-02917,Luxembourg,Starter,Annual,6,41.65,9,-24.3,1,2,6,1,1
+EU-02918,Luxembourg,Growth,Monthly,15,169.0,7,23.9,2,0,7,1,0
+EU-02919,Ireland,Starter,Annual,11,41.65,3,30.3,3,1,9,0,0
+EU-02920,United Kingdom,Starter,Monthly,33,99.0,7,-28.1,0,0,7,1,0
+EU-02921,Ireland,Growth,Annual,7,126.65,13,13.7,2,1,4,1,0
+EU-02922,United Kingdom,Growth,Annual,22,126.65,11,-19.3,6,0,5,0,0
+EU-02923,United Kingdom,Starter,Monthly,12,99.0,6,-77.0,3,0,3,0,1
+EU-02924,Ireland,Growth,Annual,30,143.65,13,-42.9,0,0,7,1,0
+EU-02925,Germany,Enterprise,Annual,8,424.15,29,26.6,1,0,6,1,0
+EU-02926,Germany,Starter,Monthly,17,49.0,9,-68.0,2,0,5,1,0
+EU-02927,United Kingdom,Growth,Monthly,1,149.0,17,22.3,2,0,6,0,1
+EU-02928,United Kingdom,Starter,Monthly,3,49.0,7,1.4,0,0,7,1,0
+EU-02929,United Kingdom,Growth,Annual,26,126.65,15,-10.8,1,0,3,1,0
+EU-02930,Luxembourg,Starter,Monthly,6,49.0,6,-59.9,1,1,6,1,1
+EU-02931,United Kingdom,Starter,Monthly,2,69.0,9,48.8,2,0,8,1,0
+EU-02932,United Kingdom,Growth,Annual,15,169.15,15,-12.9,2,0,6,1,0
+EU-02933,Netherlands,Growth,Annual,34,126.65,24,40.3,2,0,5,1,0
+EU-02934,Netherlands,Starter,Monthly,30,49.0,13,6.7,0,0,5,1,0
+EU-02935,Ireland,Growth,Annual,45,126.65,23,3.5,0,0,7,1,0
+EU-02936,Germany,Starter,Monthly,13,69.0,8,-13.6,2,0,2,1,0
+EU-02937,Netherlands,Starter,Monthly,22,49.0,9,10.7,2,1,3,0,0
+EU-02938,United Kingdom,Starter,Monthly,10,69.0,9,-27.3,4,2,3,1,1
+EU-02939,Germany,Starter,Monthly,8,49.0,16,-4.8,1,0,2,1,0
+EU-02940,Netherlands,Growth,Monthly,3,149.0,19,-7.8,1,0,8,0,0
+EU-02941,Netherlands,Starter,Monthly,5,49.0,11,-29.8,1,0,8,1,0
+EU-02942,Netherlands,Growth,Annual,10,143.65,28,-52.1,2,0,3,0,1
+EU-02943,Ireland,Growth,Annual,20,126.65,10,-18.9,0,0,9,1,0
+EU-02944,United Kingdom,Starter,Annual,27,58.65,6,13.1,0,0,4,1,0
+EU-02945,Ireland,Growth,Monthly,14,199.0,24,22.3,2,0,5,1,0
+EU-02946,Germany,Growth,Annual,60,126.65,9,12.7,0,1,7,1,0
+EU-02947,Luxembourg,Enterprise,Annual,53,424.15,14,5.6,3,0,4,1,0
+EU-02948,Ireland,Starter,Annual,8,41.65,7,6.7,1,0,6,1,0
+EU-02949,United Kingdom,Enterprise,Monthly,2,499.0,31,-25.5,0,0,6,1,0
+EU-02950,Ireland,Growth,Annual,3,126.65,29,25.8,1,2,8,1,0
+EU-02951,United Kingdom,Growth,Annual,34,228.65,14,-16.3,0,0,5,1,0
+EU-02952,United Kingdom,Enterprise,Monthly,6,499.0,36,-10.5,0,0,6,1,0
+EU-02953,Ireland,Starter,Monthly,4,49.0,12,2.6,2,0,6,1,1
+EU-02954,Luxembourg,Starter,Monthly,4,49.0,12,-23.6,2,0,4,0,1
+EU-02955,Netherlands,Starter,Monthly,8,69.0,12,-21.5,2,0,1,0,1
+EU-02956,Germany,Starter,Monthly,4,169.0,10,-5.7,3,0,4,1,0
+EU-02957,Ireland,Enterprise,Annual,22,424.15,35,-8.6,1,0,6,1,0
+EU-02958,United Kingdom,Starter,Monthly,3,49.0,9,-24.8,2,1,3,1,1
+EU-02959,Luxembourg,Starter,Annual,31,41.65,9,-5.9,4,0,4,1,0
+EU-02960,Netherlands,Growth,Annual,26,126.65,11,-52.6,3,2,3,1,0
+EU-02961,United Kingdom,Growth,Annual,36,126.65,12,22.0,3,0,5,1,0
+EU-02962,United Kingdom,Starter,Monthly,21,69.0,5,15.4,4,0,1,1,0
+EU-02963,Germany,Starter,Monthly,11,69.0,5,2.7,0,1,5,1,0
+EU-02964,Germany,Growth,Annual,25,228.65,8,-22.8,0,0,5,1,0
+EU-02965,Germany,Starter,Monthly,42,69.0,4,-4.8,2,0,6,1,0
+EU-02966,United Kingdom,Growth,Monthly,20,149.0,13,3.5,5,0,3,1,1
+EU-02967,Ireland,Starter,Monthly,12,49.0,6,-32.5,0,0,3,1,0
+EU-02968,United Kingdom,Starter,Monthly,13,169.0,1,29.7,1,1,8,1,0
+EU-02969,Ireland,Starter,Monthly,10,169.0,8,-28.4,2,0,8,1,1
+EU-02970,Germany,Growth,Monthly,9,149.0,0,-18.9,1,0,5,1,0
+EU-02971,United Kingdom,Growth,Monthly,5,199.0,17,14.5,1,0,6,1,0
+EU-02972,Ireland,Enterprise,Annual,41,424.15,18,29.6,1,3,6,1,0
+EU-02973,Ireland,Starter,Annual,14,41.65,10,-52.7,1,0,6,1,0
+EU-02974,Ireland,Starter,Monthly,4,99.0,10,12.8,4,1,5,1,1
+EU-02975,Germany,Growth,Annual,41,126.65,0,74.4,0,0,8,1,0
+EU-02976,Ireland,Starter,Monthly,27,69.0,16,-16.2,1,0,8,0,0
+EU-02977,United Kingdom,Growth,Monthly,5,169.0,20,-21.3,0,0,9,1,0
+EU-02978,Ireland,Starter,Monthly,3,49.0,7,17.5,1,0,4,1,0
+EU-02979,United Kingdom,Enterprise,Annual,21,424.15,38,-21.4,3,0,5,1,0
+EU-02980,United Kingdom,Starter,Monthly,7,49.0,6,22.9,1,0,8,0,0
+EU-02981,United Kingdom,Growth,Monthly,7,169.0,9,-23.2,1,1,2,0,0
+EU-02982,United Kingdom,Starter,Monthly,9,49.0,11,16.6,1,0,5,1,0
+EU-02983,Luxembourg,Enterprise,Monthly,16,549.0,51,-18.7,2,0,5,1,0
+EU-02984,United Kingdom,Growth,Annual,11,126.65,7,-41.1,1,0,5,1,0
+EU-02985,United Kingdom,Starter,Annual,49,41.65,7,-8.4,2,0,7,1,0
+EU-02986,Netherlands,Enterprise,Annual,38,441.15,8,-41.2,4,1,2,1,1
+EU-02987,Netherlands,Starter,Monthly,1,69.0,11,45.6,4,0,1,1,0
+EU-02988,Ireland,Growth,Monthly,28,149.0,25,28.6,4,0,5,0,1
+EU-02989,Germany,Starter,Monthly,17,69.0,14,28.2,0,0,8,1,0
+EU-02990,Germany,Starter,Annual,5,58.65,0,16.3,2,0,6,1,0
+EU-02991,Ireland,Starter,Annual,18,41.65,11,-7.6,1,1,5,1,0
+EU-02992,Germany,Enterprise,Annual,13,424.15,0,19.5,1,0,10,1,0
+EU-02993,Netherlands,Starter,Monthly,22,169.0,15,-9.5,0,0,7,1,0
+EU-02994,Netherlands,Starter,Monthly,4,69.0,6,-45.2,0,0,6,1,0
+EU-02995,Germany,Growth,Monthly,7,149.0,9,-1.6,1,0,4,0,1
+EU-02996,Luxembourg,Growth,Monthly,20,149.0,7,-33.7,1,0,4,1,1
+EU-02997,Germany,Starter,Annual,14,41.65,13,25.6,0,0,10,1,0
+EU-02998,Ireland,Starter,Annual,8,41.65,3,-24.6,2,0,6,1,0
+EU-02999,Germany,Growth,Annual,4,126.65,17,18.3,2,1,5,1,0
+EU-03000,Ireland,Growth,Annual,4,143.65,20,-35.9,3,2,3,0,0
